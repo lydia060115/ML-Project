@@ -1,0 +1,256 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "score_column": "score",
+  "primary_budget": 10,
+  "results": {
+    "10": {
+      "alerts": 173334,
+      "alerts_with_unknown_outcome": 560,
+      "identified_late": 6821,
+      "known_late_coverage": 0.9449986145746744,
+      "known_alert_precision": 0.039479319805063265,
+      "median_lead_minutes": 150.0,
+      "rounds_using_all_slots": 15161,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "alerts": 32431,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1121,
+          "known_alert_precision": 0.03456569331812155,
+          "median_lead_minutes": 150.0,
+          "known_late_first_eligible_this_week": 1131,
+          "identified_late_from_these_orders": 1121,
+          "known_late_coverage_by_first_eligible_week": 0.9911582670203359
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "alerts": 32685,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1130,
+          "known_alert_precision": 0.034572433838152054,
+          "median_lead_minutes": 150.0,
+          "known_late_first_eligible_this_week": 1176,
+          "identified_late_from_these_orders": 1130,
+          "known_late_coverage_by_first_eligible_week": 0.9608843537414966
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "alerts": 33693,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1466,
+          "known_alert_precision": 0.04351052147330306,
+          "median_lead_minutes": 150.0,
+          "known_late_first_eligible_this_week": 1527,
+          "identified_late_from_these_orders": 1466,
+          "known_late_coverage_by_first_eligible_week": 0.9600523903077931
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "alerts": 34573,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1764,
+          "known_alert_precision": 0.051022474185057703,
+          "median_lead_minutes": 120.0,
+          "known_late_first_eligible_this_week": 1954,
+          "identified_late_from_these_orders": 1764,
+          "known_late_coverage_by_first_eligible_week": 0.9027635619242579
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "alerts": 34774,
+          "alerts_with_unknown_outcome": 127,
+          "identified_late": 1107,
+          "known_alert_precision": 0.03195081825266257,
+          "median_lead_minutes": 120.0,
+          "known_late_first_eligible_this_week": 1172,
+          "identified_late_from_these_orders": 1107,
+          "known_late_coverage_by_first_eligible_week": 0.9445392491467577
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "alerts": 5178,
+          "alerts_with_unknown_outcome": 433,
+          "identified_late": 233,
+          "known_alert_precision": 0.04910432033719705,
+          "median_lead_minutes": 120.0,
+          "known_late_first_eligible_this_week": 258,
+          "identified_late_from_these_orders": 233,
+          "known_late_coverage_by_first_eligible_week": 0.9031007751937985
+        }
+      ]
+    },
+    "5": {
+      "alerts": 108844,
+      "alerts_with_unknown_outcome": 559,
+      "identified_late": 5626,
+      "known_late_coverage": 0.7794402881684677,
+      "known_alert_precision": 0.0519554878330332,
+      "median_lead_minutes": 120.0,
+      "rounds_using_all_slots": 20520,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "alerts": 20829,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 949,
+          "known_alert_precision": 0.045561476787171734,
+          "median_lead_minutes": 120.0,
+          "known_late_first_eligible_this_week": 1131,
+          "identified_late_from_these_orders": 949,
+          "known_late_coverage_by_first_eligible_week": 0.8390804597701149
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "alerts": 20513,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 938,
+          "known_alert_precision": 0.04572709988787598,
+          "median_lead_minutes": 111.5,
+          "known_late_first_eligible_this_week": 1176,
+          "identified_late_from_these_orders": 938,
+          "known_late_coverage_by_first_eligible_week": 0.7976190476190477
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "alerts": 20941,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1218,
+          "known_alert_precision": 0.05816341148942266,
+          "median_lead_minutes": 120.0,
+          "known_late_first_eligible_this_week": 1527,
+          "identified_late_from_these_orders": 1218,
+          "known_late_coverage_by_first_eligible_week": 0.7976424361493124
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "alerts": 21672,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1417,
+          "known_alert_precision": 0.06538390550018457,
+          "median_lead_minutes": 96.0,
+          "known_late_first_eligible_this_week": 1954,
+          "identified_late_from_these_orders": 1417,
+          "known_late_coverage_by_first_eligible_week": 0.72517911975435
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "alerts": 21740,
+          "alerts_with_unknown_outcome": 126,
+          "identified_late": 919,
+          "known_alert_precision": 0.04251873785509392,
+          "median_lead_minutes": 95.0,
+          "known_late_first_eligible_this_week": 1172,
+          "identified_late_from_these_orders": 919,
+          "known_late_coverage_by_first_eligible_week": 0.7841296928327645
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "alerts": 3149,
+          "alerts_with_unknown_outcome": 433,
+          "identified_late": 185,
+          "known_alert_precision": 0.06811487481590574,
+          "median_lead_minutes": 110.0,
+          "known_late_first_eligible_this_week": 258,
+          "identified_late_from_these_orders": 185,
+          "known_late_coverage_by_first_eligible_week": 0.7170542635658915
+        }
+      ]
+    },
+    "20": {
+      "alerts": 243923,
+      "alerts_with_unknown_outcome": 560,
+      "identified_late": 7183,
+      "known_late_coverage": 0.9951510113604877,
+      "known_alert_precision": 0.029515579607417727,
+      "median_lead_minutes": 180.0,
+      "rounds_using_all_slots": 8961,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "alerts": 44332,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1131,
+          "known_alert_precision": 0.02551204547505188,
+          "median_lead_minutes": 180.0,
+          "known_late_first_eligible_this_week": 1131,
+          "identified_late_from_these_orders": 1131,
+          "known_late_coverage_by_first_eligible_week": 1.0
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "alerts": 45684,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1174,
+          "known_alert_precision": 0.02569827510725856,
+          "median_lead_minutes": 180.0,
+          "known_late_first_eligible_this_week": 1176,
+          "identified_late_from_these_orders": 1174,
+          "known_late_coverage_by_first_eligible_week": 0.9982993197278912
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "alerts": 47626,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1526,
+          "known_alert_precision": 0.03204132196699282,
+          "median_lead_minutes": 180.0,
+          "known_late_first_eligible_this_week": 1527,
+          "identified_late_from_these_orders": 1526,
+          "known_late_coverage_by_first_eligible_week": 0.9993451211525868
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "alerts": 49283,
+          "alerts_with_unknown_outcome": 0,
+          "identified_late": 1926,
+          "known_alert_precision": 0.03908041312420104,
+          "median_lead_minutes": 180.0,
+          "known_late_first_eligible_this_week": 1954,
+          "identified_late_from_these_orders": 1926,
+          "known_late_coverage_by_first_eligible_week": 0.9856704196519959
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "alerts": 49362,
+          "alerts_with_unknown_outcome": 127,
+          "identified_late": 1170,
+          "known_alert_precision": 0.023763582817101656,
+          "median_lead_minutes": 150.0,
+          "known_late_first_eligible_this_week": 1172,
+          "identified_late_from_these_orders": 1170,
+          "known_late_coverage_by_first_eligible_week": 0.9982935153583617
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "alerts": 7636,
+          "alerts_with_unknown_outcome": 433,
+          "identified_late": 256,
+          "known_alert_precision": 0.0355407469110093,
+          "median_lead_minutes": 150.0,
+          "known_late_first_eligible_this_week": 258,
+          "identified_late_from_these_orders": 256,
+          "known_late_coverage_by_first_eligible_week": 0.9922480620155039
+        }
+      ]
+    }
+  }
+}

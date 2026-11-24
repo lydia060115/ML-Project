@@ -1,0 +1,174 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "formal_test_scored": false,
+  "validation_period": {
+    "start_inclusive": "2022-08-20",
+    "end_exclusive": "2022-09-25"
+  },
+  "software_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "lightgbm": "4.6.0"
+  },
+  "weeks_per_model_budget": 6,
+  "verified_prediction_reuse": {
+    "B3": "B2"
+  },
+  "prediction_reuse_check": "Exact decision tree and objective equality, identical original features and categories, and bit-for-bit checks on both full original validation inputs",
+  "planned_scenarios": [
+    {
+      "scenario": "noise_only",
+      "severity": "light",
+      "noise_rate": 0.1,
+      "missing_rate": 0.0,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "random_missing_only",
+      "severity": "light",
+      "noise_rate": 0.0,
+      "missing_rate": 0.05,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "continuous_outage_only",
+      "severity": "light",
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_rate": 0.1,
+      "outage_minutes": 30,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "mixed_corruption",
+      "severity": "light",
+      "noise_rate": 0.1,
+      "missing_rate": 0.05,
+      "outage_rate": 0.1,
+      "outage_minutes": 30,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "noise_only",
+      "severity": "moderate",
+      "noise_rate": 0.2,
+      "missing_rate": 0.0,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "random_missing_only",
+      "severity": "moderate",
+      "noise_rate": 0.0,
+      "missing_rate": 0.1,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "continuous_outage_only",
+      "severity": "moderate",
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_rate": 0.1,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "mixed_corruption",
+      "severity": "moderate",
+      "noise_rate": 0.2,
+      "missing_rate": 0.1,
+      "outage_rate": 0.1,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "noise_only",
+      "severity": "heavy",
+      "noise_rate": 0.4,
+      "missing_rate": 0.0,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "random_missing_only",
+      "severity": "heavy",
+      "noise_rate": 0.0,
+      "missing_rate": 0.2,
+      "outage_rate": 0.0,
+      "outage_minutes": 60,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "continuous_outage_only",
+      "severity": "heavy",
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_rate": 0.1,
+      "outage_minutes": 120,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    },
+    {
+      "scenario": "mixed_corruption",
+      "severity": "heavy",
+      "noise_rate": 0.4,
+      "missing_rate": 0.2,
+      "outage_rate": 0.1,
+      "outage_minutes": 120,
+      "waiting_noise_minutes": 5.0,
+      "workload_noise_fraction": 0.2
+    }
+  ],
+  "seeds": [
+    20261124,
+    20261125,
+    20261126
+  ],
+  "seed_derivation": "NumPy SeedSequence([seed, 1]), matching supplied validation stream",
+  "selection_role": "post-selection validation stress test",
+  "no_outage_duration_note": "The unused outage duration is held at 60 minutes when outage rate is zero.",
+  "realized_rates_note": "Target incidence is sampled at the generator's original unit. Realized counts use candidate rows.",
+  "courier_lookup": "Key-verified courier_id from validation_corruption_flags.parquet, used only for simulation",
+  "waiting_noise": "Fixed per-order Gaussian offset with standard deviation 5 minutes",
+  "workload_noise": "Per courier-round rounded Gaussian offset, standard deviation max(1, 20% of count)",
+  "noise_width_note": "The grid varies noise incidence and holds error widths fixed.",
+  "outage_note": "10% of eligible courier-days, one contiguous block; eligibility depends on requested duration.",
+  "pairing_note": "All models share each generated validation frame. Mixed severities do not guarantee nested masks because outage sampling consumes the shared random stream first.",
+  "input_sha256": {
+    "clean_snapshots": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+    "clean_outcomes": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "eligible_exact_eta_in_candidate_order": "a2700b82eb63e11a893bd9b91eef5303dfadbebf4898d345f68562f41c2e889e",
+    "courier_lookup": "5c3bfafca1236b280ae2429e542b170e439cf8845f2507fcf0561f0d58144b2a",
+    "supplied_generator": "a5781f8cbe9c8ab18bf1dd6131518532fdf673858493e1d807fcf00e5030d1b9",
+    "supplied_replay": "6c78fb1d1addd1985f80a18904e07252b7e9ceb266c3bf381d947433a2372b23",
+    "supplied_replay_helper": "b1af0bfd343ab79663862b025dbd87f93b5897e3eff102e30867af8b071b0a72",
+    "sensitivity_runner": "02ce223d26847ebe072b012e89b4112cb66544d53aad2a2d433308c8546353bf",
+    "model_prediction_helper": "556a044c42d9d3c7c8119c2bd5be3a2666e0d2184d63402072d91452d5c7905d",
+    "evaluator": "5257c2f0e1b8c586d4e3db66b4d5f0666e98ce43cc99b313b30cde8d41251d48"
+  },
+  "model_sha256": {
+    "B0": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+    "B1": "a4754ddfde554a16ddf4f62e4fb7c11090acb08f4c4c26d0463fe1c57422c78a",
+    "B2": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd",
+    "B3": "3bd4c63f71f65d99c271592d104ec471bb4a674cc70eb327f6a5616450801527"
+  }
+}

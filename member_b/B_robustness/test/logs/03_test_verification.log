@@ -1,0 +1,6 @@
+clean: 2,600,831 exact candidate keys and 680 re-predictions per model
+noise_only: 2,600,831 exact candidate keys and 680 re-predictions per model
+missing_only: 2,600,831 exact candidate keys and 680 re-predictions per model
+outage_only: 2,600,831 exact candidate keys and 680 re-predictions per model
+mixed: 2,600,831 exact candidate keys and 680 re-predictions per model
+Test QA passed: {'overall': 30, 'weekly': 180, 'outage': 12}, 10 submissions; original model hashes rechecked.

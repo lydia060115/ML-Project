@@ -1,0 +1,105 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "training_period": {
+    "start_inclusive": "2022-05-03",
+    "end_exclusive": "2022-08-20"
+  },
+  "validation_period": {
+    "start_inclusive": "2022-08-20",
+    "end_exclusive": "2022-09-25"
+  },
+  "formal_test_scored": false,
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "seed": 42,
+  "train_rows": 5453640,
+  "validation_rows": 2568244,
+  "fingerprints": {
+    "train_snapshots.parquet": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+    "validation_snapshots.parquet": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+    "validation_outcomes.parquet": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "A_metrics.json": "6bee6ecfde0f619815ae4779d738ed2e9aca8f4a1a8f971fabbecabce458ae77"
+  },
+  "raw_data_sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+  "versions": {
+    "python": "3.13.14",
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "outcomes_used_for_fit_or_prediction": false,
+  "attempts": [
+    {
+      "model": "B120",
+      "params": {
+        "n_estimators": 120,
+        "learning_rate": 0.08,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "status": "passed",
+      "fit_and_predict_seconds": 13.539964800002053,
+      "negative_eta_predictions": 136
+    },
+    {
+      "model": "B240",
+      "params": {
+        "n_estimators": 240,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1
+      },
+      "status": "passed",
+      "fit_and_predict_seconds": 25.68538159993477,
+      "negative_eta_predictions": 136
+    }
+  ],
+  "region_categories": [
+    0,
+    5,
+    6,
+    8,
+    12,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    28,
+    30,
+    31,
+    35,
+    36,
+    39,
+    42,
+    43,
+    47,
+    49,
+    53,
+    54,
+    56,
+    59,
+    61,
+    62,
+    67
+  ],
+  "c_bundle_sha256": "59e1324bfecee2134bc0e6974c0a5761108438923ea6a5effe8bd82858f33925"
+}

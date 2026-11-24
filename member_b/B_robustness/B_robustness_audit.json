@@ -1,0 +1,164 @@
+{
+  "status": "passed",
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "corruption_dataset": "lade-p-sh-feature-corruption-v1",
+  "formal_test_opened_or_scored": false,
+  "periods": {
+    "training_period": {
+      "start_inclusive": "2022-05-03",
+      "end_exclusive": "2022-08-20"
+    },
+    "validation_period": {
+      "start_inclusive": "2022-08-20",
+      "end_exclusive": "2022-09-25"
+    },
+    "reserved_test_period": {
+      "start_inclusive": "2022-09-25",
+      "end_exclusive": "2022-11-01"
+    }
+  },
+  "corruption_parameters": {
+    "seed": 20261124,
+    "noise_rate": 0.2,
+    "missing_rate": 0.1,
+    "outage_rate": 0.1,
+    "outage_minutes": 60,
+    "waiting_noise_minutes": 5.0,
+    "workload_noise_fraction": 0.2
+  },
+  "model_feature_columns_may_contain_nan": [
+    "waiting",
+    "courier_open_orders"
+  ],
+  "audit_tables_used_for": "Integrity checks and identifying courier slots for shared sensitivity simulation and post-hoc analysis",
+  "files_reviewed_sha256": {
+    "使用说明.txt": "3c5f9b7c0433f691240aa22f8c71fcb9781a50ec5133d25971ae104b2cddd3b7",
+    "corruption_manifest.json": "ccae26522ff4c15e0779b75c90715eae0b932f5bc265a4be75c70a3935d6ed2e",
+    "make_corrupted_pickup_dataset.py": "a5781f8cbe9c8ab18bf1dd6131518532fdf673858493e1d807fcf00e5030d1b9"
+  },
+  "a_replay_sha256": "6c78fb1d1addd1985f80a18904e07252b7e9ceb266c3bf381d947433a2372b23",
+  "splits": {
+    "train": {
+      "rows": 5453640,
+      "unique_orders": 714095,
+      "affected_rows": 2480812,
+      "affected_fraction": 0.4548910452468443,
+      "outage_windows": 4919,
+      "outage_rows": 32478,
+      "features": {
+        "waiting": {
+          "visible_noisy_rows": 974687,
+          "random_missing_rows_before_overlap": 545927,
+          "final_missing_rows": 575219,
+          "final_missing_fraction": 0.10547432540468385
+        },
+        "courier_open_orders": {
+          "visible_noisy_rows": 747859,
+          "random_missing_rows_before_overlap": 548543,
+          "final_missing_rows": 577591,
+          "final_missing_fraction": 0.10590926427120236
+        }
+      },
+      "protected_columns_verified_equal": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "remaining",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "late",
+        "pickup_eta_target"
+      ],
+      "source_sha256": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+      "output_sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+      "candidate_key_columns": [
+        "region_id",
+        "snapshot",
+        "order_id"
+      ],
+      "key_dtypes": {
+        "region_id": "int64",
+        "snapshot": "int64",
+        "order_id": "int64"
+      },
+      "exact_ordered_key_match": true,
+      "duplicate_candidate_keys": 0,
+      "snapshot_min_local": "2022-05-03T08:30:00",
+      "snapshot_max_local": "2022-08-19T19:30:00",
+      "both_features_missing_rows": 87150,
+      "outage_slots": 9838,
+      "example_rows_verified": 40,
+      "flags_sha256": "8b284a05c4b32fd88073823b4d48a58ad5ac38520259150c6985b0ccae2a9a63",
+      "outage_windows_sha256": "3b476ca9026f14b831ec277d7dcdba9240bda095fe9da1006dec3648c909614f",
+      "examples_sha256": "1fb6ba5919746a378222e7f9a7be8b8d694b884382e0f00cc58feb77d0c4886d",
+      "clean_workload_dtype": "int32",
+      "corrupted_workload_dtype": "double",
+      "late_snapshot_rows": 202690
+    },
+    "validation": {
+      "rows": 2568244,
+      "unique_orders": 323731,
+      "affected_rows": 1162748,
+      "affected_fraction": 0.4527404716997295,
+      "outage_windows": 1821,
+      "outage_rows": 13552,
+      "features": {
+        "waiting": {
+          "visible_noisy_rows": 454689,
+          "random_missing_rows_before_overlap": 256956,
+          "final_missing_rows": 269117,
+          "final_missing_fraction": 0.10478638322526987
+        },
+        "courier_open_orders": {
+          "visible_noisy_rows": 355805,
+          "random_missing_rows_before_overlap": 253199,
+          "final_missing_rows": 265385,
+          "final_missing_fraction": 0.10333325026749794
+        }
+      },
+      "protected_columns_verified_equal": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "remaining",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes"
+      ],
+      "source_sha256": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+      "output_sha256": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4",
+      "candidate_key_columns": [
+        "region_id",
+        "snapshot",
+        "order_id"
+      ],
+      "key_dtypes": {
+        "region_id": "int64",
+        "snapshot": "int64",
+        "order_id": "int64"
+      },
+      "exact_ordered_key_match": true,
+      "duplicate_candidate_keys": 0,
+      "snapshot_min_local": "2022-08-20T00:00:00",
+      "snapshot_max_local": "2022-09-24T23:30:00",
+      "both_features_missing_rows": 38670,
+      "outage_slots": 3642,
+      "example_rows_verified": 40,
+      "flags_sha256": "5c3bfafca1236b280ae2429e542b170e439cf8845f2507fcf0561f0d58144b2a",
+      "outage_windows_sha256": "d2ee6f422154f655d2492c1e7980324161d097ec47d0455ba299cd35f4449b76",
+      "examples_sha256": "cb7f8c86700a95c1d68514f8b24735dce646ca382681d397c8e2f06318eb7308",
+      "clean_workload_dtype": "int32",
+      "corrupted_workload_dtype": "double"
+    }
+  },
+  "train_validation_order_overlap": 0,
+  "validation_outcomes": {
+    "orders": 323731,
+    "known_late_orders": 7218,
+    "unknown_outcomes": 560,
+    "byte_identical": true,
+    "first_snapshot_and_region_verified": true,
+    "sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "formal_test_scored": false,
+  "source_sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+  "training_snapshots_checked": 5453640,
+  "candidate_snapshots_checked_per_model": 2568244,
+  "eta_population": {
+    "all_candidate_snapshots": 2568244,
+    "all_candidate_orders": 323731,
+    "exact_eta_snapshots": 2544658,
+    "exact_eta_orders": 323164,
+    "excluded_snapshots": 23586,
+    "excluded_orders": 567,
+    "excluded_but_known_late_orders": 7
+  },
+  "checks": [
+    "Raw labels, exact ETA cutoff, candidate times and first eligible rounds",
+    "All training targets and split boundaries, input hashes, parameter record and seven-feature model interface",
+    "Every saved model prediction and priority score, including original B120 score parity",
+    "Snapshot, first-snapshot and order-equal-weight ETA errors, all segment errors and count/error conservation",
+    "Independent K5/K10/K20 replay with whole-period deduplication, capacity and overall/weekly metrics",
+    "Validation selection rule and cost-grid metric conservation",
+    "Measured-point dominance flags use actual alerts and coverage"
+  ],
+  "models": {
+    "B120": {
+      "trees": 120,
+      "negative_eta_predictions": 136,
+      "eta_summary_rows_checked": 3,
+      "eta_segment_rows_checked": 54,
+      "original_B_score_parity": true,
+      "budgets": {
+        "5": {
+          "alerts": 116733,
+          "alerts_with_unknown_outcome": 557,
+          "identified_late": 5776,
+          "known_alert_precision": 0.04971766974245972,
+          "median_lead_minutes": 120.0,
+          "known_late_coverage": 0.8002216680520919,
+          "rounds_using_all_slots": 22141
+        },
+        "10": {
+          "alerts": 183699,
+          "alerts_with_unknown_outcome": 560,
+          "identified_late": 6896,
+          "known_alert_precision": 0.03765445918127761,
+          "median_lead_minutes": 150.0,
+          "known_late_coverage": 0.9553893045164865,
+          "rounds_using_all_slots": 16350
+        },
+        "20": {
+          "alerts": 253793,
+          "alerts_with_unknown_outcome": 560,
+          "identified_late": 7199,
+          "known_alert_precision": 0.02842836439168671,
+          "median_lead_minutes": 180.0,
+          "known_late_coverage": 0.9973676918814076,
+          "rounds_using_all_slots": 9646
+        }
+      }
+    },
+    "B240": {
+      "trees": 240,
+      "negative_eta_predictions": 136,
+      "eta_summary_rows_checked": 3,
+      "eta_segment_rows_checked": 54,
+      "original_B_score_parity": null,
+      "budgets": {
+        "5": {
+          "alerts": 116711,
+          "alerts_with_unknown_outcome": 557,
+          "identified_late": 5774,
+          "known_alert_precision": 0.049709867933949756,
+          "median_lead_minutes": 120.0,
+          "known_late_coverage": 0.799944582986977,
+          "rounds_using_all_slots": 22132
+        },
+        "10": {
+          "alerts": 183606,
+          "alerts_with_unknown_outcome": 560,
+          "identified_late": 6904,
+          "known_alert_precision": 0.03771729510614818,
+          "median_lead_minutes": 150.0,
+          "known_late_coverage": 0.9564976447769465,
+          "rounds_using_all_slots": 16354
+        },
+        "20": {
+          "alerts": 253734,
+          "alerts_with_unknown_outcome": 560,
+          "identified_late": 7200,
+          "known_alert_precision": 0.028438939227566813,
+          "median_lead_minutes": 180.0,
+          "known_late_coverage": 0.9975062344139651,
+          "rounds_using_all_slots": 9640
+        }
+      }
+    }
+  },
+  "selected_model": "B240",
+  "C_reference_cost_rows_checked": 3
+}

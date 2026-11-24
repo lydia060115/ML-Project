@@ -1,0 +1,5 @@
+Wrote 512 candidate scores to <USER_HOME>\AppData\Local\Temp\b_robust_cli_329ffhhp\clean_scores.parquet
+clean: standalone frozen CLI returned 512 bit-exact Validation scores; mutable NaN present=False
+Wrote 512 candidate scores to <USER_HOME>\AppData\Local\Temp\b_robust_cli_329ffhhp\corrupted_scores.parquet
+corrupted: standalone frozen CLI returned 512 bit-exact Validation scores; mutable NaN present=True
+Protected-column NaN correctly rejected without writing any scores.

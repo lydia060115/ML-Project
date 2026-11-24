@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "candidates_checked": 2568244,
+  "eligible_orders": 323731,
+  "known_eligible_late_orders": 7218,
+  "unknown_outcomes": 560,
+  "checks": [
+    "Exact candidate key coverage and dtypes",
+    "All scores match the saved model",
+    "Independent full-period ordering, deduplication, budget and overall and weekly metrics"
+  ],
+  "budgets": {
+    "5": {
+      "alerts_checked": 116733,
+      "identified_late": 5776,
+      "weekly_rows_checked": 6
+    },
+    "10": {
+      "alerts_checked": 183699,
+      "identified_late": 6896,
+      "weekly_rows_checked": 6
+    },
+    "20": {
+      "alerts_checked": 253793,
+      "identified_late": 7199,
+      "weekly_rows_checked": 6
+    }
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "candidate_models": {
+    "B0": "Existing clean-trained model, loaded only",
+    "B1": "100% corrupted training view",
+    "B2_c25": 0.25,
+    "B2_c50": 0.5,
+    "B2_c75": 0.75,
+    "B3": "Selected B2 mix plus three missing indicators"
+  },
+  "B2_ratios_are_corrupted_fractions": true,
+  "B2_assignment": "Use exact-size nested prefixes of one seeded permutation of aligned candidate keys in original A row order",
+  "B2_seed": 42,
+  "fit_parameters": {
+    "n_estimators": 120,
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "primary_ranking_budget": 10,
+  "clean_K10_coverage_max_loss_pp": 1.0,
+  "selection_data": "One finite comparison on the existing Validation split; no scenario scores used for tuning",
+  "B2_choice": "Among the three predeclared ratios, maximize the selection tuple under the clean loss limit. If none pass, first maximize clean K10 coverage.",
+  "deployment_choice": "Compare B0, B1, the chosen B2, and B3 under the clean loss limit",
+  "selection_tuple_descending": [
+    "corrupted K10 coverage",
+    "corrupted K5 coverage",
+    "corrupted K10 known precision",
+    "corrupted K10 median lead",
+    "lower corrupted MAE",
+    "lower corrupted RMSE",
+    "fewer corrupted K10 alerts",
+    "clean K10 coverage"
+  ],
+  "exact_ties": "Fixed candidate order B0, B1, B2, B3 and 25%, 50%, 75% within B2",
+  "formal_test_scored": false
+}

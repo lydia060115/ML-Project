@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "checks": {
+    "B120_metrics.json": "byte-identical",
+    "B120_model.txt": "byte-identical",
+    "B120_scores.parquet": "byte-identical",
+    "B240_metrics.json": "byte-identical",
+    "B240_model.txt": "byte-identical",
+    "B240_scores.parquet": "byte-identical",
+    "B_C_budget_points.csv": "byte-identical",
+    "B_error_by_segment.csv": "identical values after row sorting",
+    "B_eta_errors.csv": "byte-identical",
+    "B_eta_plot_sample.csv": "byte-identical",
+    "B_eta_population.json": "byte-identical",
+    "B_experiment_plan.json": "byte-identical",
+    "B_parameter_grid.csv": "byte-identical",
+    "B_selected_config.json": "byte-identical",
+    "B_validation_predictions.parquet": "byte-identical",
+    "C_reference_metrics.json": "byte-identical",
+    "C_reference_training_record.json": "byte-identical"
+  },
+  "training_record_note": "Fit durations vary; model parameters, data and versions are recorded separately"
+}

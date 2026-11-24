@@ -1,0 +1,82 @@
+{
+  "smoke": true,
+  "formal_test_scored": false,
+  "versions": {
+    "python": "3.13.14",
+    "lightgbm": "4.6.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.5",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "validation_rows": 120532,
+  "eta_population": {
+    "all_candidate_snapshots": 120532,
+    "all_candidate_orders": 16434,
+    "exact_eta_snapshots": 120532,
+    "exact_eta_orders": 16434,
+    "excluded_snapshots": 0,
+    "excluded_orders": 0,
+    "excluded_but_known_late_orders": 0,
+    "cutoff_exclusive": "2022-09-25 00:00:00",
+    "time_units": "minutes, source local wall clock, anchor year 2022"
+  },
+  "fit": {
+    "B1": {
+      "fit_seconds": 0.4623461998999119,
+      "training_rows": 166127,
+      "corrupted_view_rows": 166127,
+      "corrupted_view_target_fraction": 1.0,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "b0f32388ea03b6822079492d8176a3339708c0be5d52ecea234324ccc4e0151f"
+    },
+    "B2_c50": {
+      "fit_seconds": 0.2821470000781119,
+      "training_rows": 166127,
+      "corrupted_view_rows": 83064,
+      "corrupted_view_target_fraction": 0.5,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "79f02bd59ba6166736d30f3605121ac95d91a1bc78292725bc75c672d4f0bdf0"
+    },
+    "B3": {
+      "fit_seconds": 0.260192200075835,
+      "training_rows": 166127,
+      "corrupted_view_rows": 83064,
+      "corrupted_view_target_fraction": 0.5,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders",
+        "waiting_is_missing",
+        "workload_is_missing",
+        "both_features_missing"
+      ],
+      "model_sha256": "db03cc5f5987ca9d947ab07202efbdb6773e3c9149fca6691d6e3ca285094bc3"
+    }
+  },
+  "training_rows": 166127,
+  "selected_model": "B0",
+  "selected_variant": "B0",
+  "B2_variant": "B2_c50",
+  "status": "passed"
+}

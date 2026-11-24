@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "data_sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+  "checks": [
+    "Raw source SHA-256, order ID uniqueness, full-minute timestamps and time ordering",
+    "Train snapshot count and label cutoff, with no order overlap with either evaluation week",
+    "All candidate windows, all saved model predictions used for ranking, and both complete alert histories",
+    "Alert capacity, order deduplication, daily counts, coverage, precision and deadline lead time",
+    "Reference eligible-late and EDF hit counts match both weeks"
+  ],
+  "weeks": {
+    "june": {
+      "candidate_snapshots_checked": 638185,
+      "edf_alert_rows_checked": 24356,
+      "eta_alert_rows_checked": 24050,
+      "eta_additional_hits_vs_edf": 244,
+      "eta_coverage_change_vs_edf_percentage_points": 4.949290060851929,
+      "eta_hit_count_difference_from_reference": -46
+    },
+    "july": {
+      "candidate_snapshots_checked": 470495,
+      "edf_alert_rows_checked": 23181,
+      "eta_alert_rows_checked": 22846,
+      "eta_additional_hits_vs_edf": 21,
+      "eta_coverage_change_vs_edf_percentage_points": 2.0076481835563986,
+      "eta_hit_count_difference_from_reference": -45
+    }
+  }
+}

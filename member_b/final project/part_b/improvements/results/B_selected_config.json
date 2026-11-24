@@ -1,0 +1,15 @@
+{
+  "selected_model": "B240",
+  "selection_rule": "Maximum validation K10 known_late_coverage; ties: fewer alerts, longer median lead, then smaller model",
+  "formal_test_scored": false,
+  "joint_B_C_grid_confirmation": "pending",
+  "params": {
+    "n_estimators": 240,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1
+  }
+}

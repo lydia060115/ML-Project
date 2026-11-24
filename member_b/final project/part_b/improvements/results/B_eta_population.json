@@ -1,0 +1,11 @@
+{
+  "all_candidate_snapshots": 2568244,
+  "all_candidate_orders": 323731,
+  "exact_eta_snapshots": 2544658,
+  "exact_eta_orders": 323164,
+  "excluded_snapshots": 23586,
+  "excluded_orders": 567,
+  "excluded_but_known_late_orders": 7,
+  "cutoff_exclusive": "2022-09-25 00:00:00",
+  "time_units": "minutes, source local wall clock, anchor year 2022"
+}
