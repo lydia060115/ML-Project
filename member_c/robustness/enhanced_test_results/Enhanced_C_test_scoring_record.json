@@ -1,0 +1,27 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "model_path": "member_c\\robustness\\Improved_C_model.txt",
+  "model_sha256": "f27d4592a1f6e170cdd4e9edade2a881aa106879149bdd5159712dc508983f51",
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "scenarios": [
+    "clean",
+    "noise_only",
+    "missing_only",
+    "outage_only",
+    "mixed"
+  ],
+  "model_retrained": false,
+  "test_outcomes_read_for_prediction": false
+}
