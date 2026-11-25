@@ -117,7 +117,7 @@ exactly: 94.50 / 94.75 / 93.61 / 94.39 at K=10, and 77.94 / 78.54 / 77.13 / 77.7
 | `run_robustness.py` | The script that produced all of the above |
 
 The eighteen score tables (270 MB) are **not** in this repository: the same reason the ten Test tables
-travel as a Release asset applies here. They ship as `D_robustness_scores.zip` on the group release,
+travel as a Release asset applies here. They ship as `D_robustness_scores.zip` in the [`v1.0` release](https://github.com/lydia060115/ML-Project/releases/tag/v1.0),
 with the same `region_id, snapshot, order_id, score` interface, and every metric JSON above can be
 reproduced from them with the command below.
 
