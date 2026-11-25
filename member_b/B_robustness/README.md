@@ -4,11 +4,13 @@
 
 冻结交付模型为 B2。它在原有训练键中使用 25% 干净视图和 75% 受干扰视图，具体选择依据见[研究报告](B_robustness_report.md)。
 
+后续 B4 实验以每区域每半小时 10 个预警名额选模，并在同一批 Test 订单上逐单比较 B0、B2 和 B4。模型配置、结果与打分命令见 [B4 取件时间预测与限额预警](top10/README.md)。
+
 ## 输入和环境
 
-- `inputs/clean/` 保存 A 的干净训练快照、验证快照、验证结果、协议清单和统一回放代码。`inputs/corrupted/` 保存干扰包原始文件，包括脚本、说明、审计记录和示例。两套输入可通过下方命令准备。请从 [main 分支的数据集目录](https://github.com/lydia060115/ML-Project/tree/main/datasets/noise_outage) 下载噪音中断压缩包。
+- `inputs/clean/` 保存 A 的干净训练快照、验证快照、验证结果、协议清单和统一回放代码。`inputs/corrupted/` 保存干扰包原始文件，包括脚本、说明、审计记录和示例。两个目录已准备好。
 - 原 B 模型及其已发布 Validation 结果位于 `final project/part_b/group_validation/results/`。原始上海 Parquet `final project/0000 (1).parquet` 用于离线计算验证 ETA 误差。评估阶段限取验证结束前已真实取件的候选订单，训练和打分仅读取特征及训练目标。
-- 下列 PowerShell 命令从包含 `B_robustness` 和 `final project` 的 `member_b/` 目录运行。实验使用 Python 3.13 和 `requirements.txt` 记录的依赖版本。
+- 下列 PowerShell 命令从包含 `B_robustness` 和 `final project` 的工作区根目录运行。实验使用 Python 3.13 和 `requirements.txt` 记录的依赖版本。
 
 ```powershell
 python -m pip install -r B_robustness/requirements.txt
