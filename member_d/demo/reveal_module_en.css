@@ -1,0 +1,66 @@
+/* D's reveal module styles: colours and type scale follow C's quota_module, all classes use the .rv- prefix so the host page stays untouched */
+.rv-wrap {
+  box-sizing: border-box;
+  max-width: 1100px;
+  margin: auto;
+  color: #e5f2f4;
+  font: 15px/1.55 system-ui, "Microsoft YaHei", sans-serif;
+  padding: 4px 0 0;
+}
+.rv-wrap * { box-sizing: border-box; }
+
+/* header */
+.rv-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 20px; }
+.rv-eyebrow { font-size: 12px; letter-spacing: .18em; color: #48d9bc; margin-bottom: 6px; }
+.rv-title { font-size: 32px; font-weight: 700; margin: 0 0 6px; }
+.rv-sub { color: #9fb4c1; font-size: 14px; margin: 4px 0; }
+.rv-badge {
+  padding: 8px 13px; border: 1px solid #2b786c; border-radius: 30px;
+  color: #7fe1ce; white-space: nowrap; font-size: 12px;
+}
+
+/* the three stat cards */
+.rv-cards { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 18px 0 12px; }
+.rv-card {
+  background: #122637; border: 1px solid #294257; border-radius: 13px; padding: 17px 20px;
+}
+.rv-k { display: block; color: #9fb4c1; font-size: 13px; }
+.rv-num { display: block; font-size: 25px; font-weight: 700; margin-top: 5px; font-variant-numeric: tabular-nums; }
+.rv-num.hit { color: #27b29b; }
+.rv-num.miss { color: #ffae80; }
+.rv-num.lead { color: #6d91c2; }
+.rv-num.out { color: #8b95a6; }
+.rv-num small { font-size: 13px; font-weight: 400; color: #9fb4c1; }
+.rv-m { display: block; color: #9fb4c1; font-size: 12px; margin-top: 6px; line-height: 1.55; }
+
+/* chart */
+.rv-charts { background: #122637; border: 1px solid #294257; border-radius: 13px; padding: 18px; margin-bottom: 12px; }
+.rv-charts h2 { font-size: 17px; margin: 0 0 12px; font-weight: 600; }
+.rv-charts svg { width: 100%; height: 150px; }
+
+/* shortlist table */
+.rv-list { background: #122637; border: 1px solid #294257; border-radius: 13px; padding: 18px; }
+.rv-list h2 { font-size: 17px; margin: 0 0 4px; font-weight: 600; }
+.rv-list p { color: #9fb4c1; font-size: 13px; margin: 0 0 10px; }
+.rv-table { width: 100%; border-collapse: collapse; }
+.rv-table th, .rv-table td { text-align: left; padding: 10px 12px; border-bottom: 1px solid #294257; }
+.rv-table th { font-size: 12px; color: #9fb4c1; font-weight: 500; }
+.rv-table td { font-variant-numeric: tabular-nums; }
+.rv-late { color: #ffae80; }
+.rv-ok { color: #9fb4c1; }
+.rv-wait { color: #5d7688; }
+
+/* verdict strip */
+.rv-sum {
+  margin: 12px 0 0; padding: 14px 18px; background: #122637;
+  border: 1px solid #294257; border-left: 3px solid #27b29b; border-radius: 8px;
+  font-size: 14px;
+}
+.rv-sum.dim { border-left-color: #416071; color: #9fb4c1; }
+.rv-lift { margin: 10px 2px 0; font-size: 12px; color: #9fb4c1; }
+
+@media (max-width: 700px) {
+  .rv-cards { grid-template-columns: 1fr; }
+  .rv-head { display: block; }
+  .rv-title { font-size: 24px; }
+}

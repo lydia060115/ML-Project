@@ -1,0 +1,163 @@
+# D — Quota Control, Workload Ablation, Result Reveal
+
+**DS4023 · LaDe-P pickup data · validation window 2022-08-20 → 09-24 (36 days) · test window 2022-09-25 → 11-01**
+
+## Open it
+
+Double-click `demo/combined_demo.html`. It is a single file: no install, no network, no data folder to keep next to it — the numbers are embedded in the page itself.
+
+- Drop-down at the top right switches between models **A / B / C / D**.
+- Inside the "Alerts vs …" chart, three buttons switch the metric: **coverage / hit rate / lead time**.
+- Press **Reveal results** in C's panel; the block below shows hits, missed, lead time and out-of-pool orders.
+- The ablation section carries six tables: the validation result, where in the calendar the gain sits, where in the workload it sits, an **Independent Test** block with the held-out result on 2022-09-25 → 11-01, and two Test bucket tables - where the Test gain sits by workload and by week.
+- The page is entirely in English, including the comments in its source.
+
+## What is in the folder
+
+Laid out the way member C's folder is (`member_c/`): one member folder at the repo root, scripts at
+the top, and `results/` / `test_results/` / `demo/` underneath.
+
+```
+member_d/
+├─ README.md                    this file
+├─ requirements.txt             what a re-run needs (pandas / numpy / pyarrow / lightgbm / scikit-learn / duckdb); the page needs none
+├─ METRICS.md                   the group's metric definitions on one page (coverage, the two alert ratios, weeks, workload, clock)
+├─ PARITY.md                    step-by-step table: what B did, what C did, what D does, and the file that proves each step
+├─ ABLATION.md                  the full experiment write-up: question, data flow, result, checks, limits, reproduction
+├─ run_c_ablation.py            retrains both runs through C's own trainer, then replays and splits by week and by workload
+├─ run_eta_ablation.py          supplementary ETA ablation
+├─ run_test_ablation.py         held-out run: scores both frozen models on A's five Test views, graded by A's grader
+├─ verify_test_submission.py    audit: interface, key order, 1,000-row re-prediction, SHA-256, quantiles
+├─ run_test_bucket_ablation.py  Test split by workload / clock / first eligible week, on A's own replay
+├─ results/                     validation numbers and both frozen models
+│  ├─ D_metrics.json            official D numbers, features, params, split, replay rule, weekly buckets, workload buckets, cut-point sensitivity
+│  ├─ D_supplemental_eta.json   supplementary numbers and B's replay
+│  ├─ D_two_week.json           three contiguous two-week blocks that tile the 36 validation days, plus the stored first/last pair
+│  ├─ D_scores_with_workload.parquet     17.5 MB - one score per validation candidate, keys in A's order
+│  ├─ D_scores_without_workload.parquet  11.7 MB - the same rows, feature dropped
+│  ├─ model_with_workload/      D_model.txt, D_model.joblib, D_training_record.json
+│  └─ model_without_workload/   the same three files, with courier_open_orders dropped
+├─ test_results/                held-out Test numbers, and the score tables A collects
+│  ├─ D_{with,without}_test_{clean,noise_only,missing_only,outage_only,mixed}_scores.parquet
+│  │                            ten tables, 2,600,831 rows x 4 columns each (21 MB for the with-model, 11 MB for the without-model)
+│  ├─ D_{with,without}_test_<view>_metrics.json   A's grader output, one per view and model, untouched (ten files)
+│  ├─ D_test_report.md          the read-me-first summary: five views, clean-to-view drift, three bucket tables
+│  ├─ D_test_metrics.json       five Test views × both models × three quotas, with B0's published row and C's rows
+│  ├─ D_test_weekly.csv         the 180 weekly records behind those numbers, flattened
+│  ├─ D_test_buckets.json       the same Test run split by workload (4), clock (5) and week (6)
+│  ├─ D_test_audit.json         per-file SHA-256, key order, re-prediction residual, score quantiles
+│  └─ D_test_qa.json            the ten checks that passed
+├─ robustness/                  corrupted-telemetry experiment, laid out like member_c/robustness/
+│  ├─ README.md                 design, four cells, the eight validation rows, the Test rows, the caveats
+│  ├─ D_{Original,Improved}_{with,without}_{clean,corrupted}_metrics.json   eight grader outputs
+│  ├─ D_Improved_{with,without}_test_<view>_metrics.json                    ten grader outputs
+│  ├─ D_Improved_{with,without}_model.txt / .joblib                         models retrained on corrupted data
+│  ├─ D_Improved_{with,without}_training_record.json                       rows, labels, features, parameters
+│  ├─ D_robustness_summary.json                                            all eighteen metric blocks in one file
+│  ├─ D_robustness_test_comparison.json                                   the ten Test rows against the shipped models
+│  ├─ D_robustness_scoring_record.json                                    SHA-256 of models, records, inputs and all score tables
+│  └─ run_robustness.py                                                    trains, scores, grades, files the results
+└─ demo/                        what the page is built from
+   ├─ combined_demo.html        the demo page (English UI, data embedded)
+   ├─ build_combined.py         rebuilds the page from the files beside it
+   ├─ c_module_en.*             C's quota module (JS/CSS) and its data, English
+   ├─ reveal_module_en.*        my reveal module (JS/CSS), English
+   ├─ rounds.json               per-round pool / lists / outcomes
+   ├─ strategy_compare.json     full-period and per-round metrics, five strategies
+   ├─ model_lists.json          4 models × 4 rounds × 3 quotas, every shortlist entry
+   └─ case_round.json, case_candidates.json   the case I picked, and the pool behind it
+```
+
+`ABLATION.md` is the full experiment write-up: question, data flow, features and parameters, the three-quota result table, the weekly and two-week breakdowns, the workload breakdown with its boundary check, the comparability check against C's own scores, the metric definitions (two alert ratios kept strictly separate, only one of which is Precision), the held-out Test table with its five views, conclusions, limitations, a file-by-file table and the reproduction steps.
+
+**Rebuilding the page** needs nothing but this folder:
+
+```powershell
+python demo\build_combined.py            # rewrites demo\combined_demo.html
+```
+
+The builder reads only the English module resources and the four data files shipped beside it, plus `results/D_metrics.json`, `results/D_two_week.json` and `test_results/D_test_*.json` for the tables and the red curve. No absolute path is hard-coded anywhere.
+
+**Size.** The folder is 88 files / 199 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records. The largest single file is 21.6 MB, so every file stays under GitHub's 25 MB browser-upload limit.
+
+**Everything that produced a number ships with the folder, scores included.** `D_training_record.json` carries the feature list, the region categories and the hyper-parameters, so a run can be re-scored *without retraining*: read `features` from the record, load `D_model.joblib` (`D_model.txt` is the same booster in LightGBM's own text format, readable with `Booster(model_file=...)`), and call `predict_proba` over the 2,568,244 validation snapshots — that reproduces 94.50% (with `courier_open_orders`) and 91.95% (without) exactly. The two intermediate validation score tables (`results/D_scores_*.parquet`, 27.9 MB together, `region_id, snapshot, order_id, score`) are committed next to the models, and the ten Test tables in `test_results/` are the exact files handed to A — so a reader can join key for key and check any number in this folder, not just trust it.
+
+Inputs are course/group material, not mine to redistribute: `validation_snapshots.parquet` (2,568,244 rows), `validation_outcomes.parquet` (323,731 orders) and `train_snapshots.parquet`, all produced by member A from the shared LaDe-P dataset (`0000 (1).parquet`, 93.6 MB). They are kept in the group folder rather than in this repository — which is why the two `.py` scripts take the folders as `--c-dir` / `--a-dir` / `--b-dir` arguments instead of pointing at anyone's local disk.
+
+## My two deliverables
+
+**1. Workload ablation.** Same model, same data, same hyper-parameters (240 trees / 0.05 / 31 leaves / seed 42); the only change is dropping `courier_open_orders` (the courier's current open-order count) from the feature list, then replaying the validation set under identical rules.
+
+| quota | coverage (with → without) | hits | alerts | median lead |
+|---|---|---|---|---|
+| K=5 | 77.94% → 74.05% (−3.89 pp) | 5,626 → 5,345 | 108,844 → 108,695 | 120 → 90 min |
+| K=10 | 94.50% → 91.95% (−2.55 pp) | 6,821 → 6,637 | 173,334 → 174,501 (+1,167) | 150 → 120 min |
+| K=20 | 99.52% → 98.97% (−0.55 pp) | 7,183 → 7,144 | 243,923 → 246,846 | 180 → 150 min |
+
+Reading: the tighter the quota, the more the feature is worth; at K=20 the gain is essentially nil. At K=10 removing it costs 184 hits *and* issues 1,167 more alerts than before — coverage, alert hit rate, lead time and alert volume all degrade together, so there is no accuracy-for-volume trade-off. The feature is worth 2.55 pp at K=10, against 1.04 pp gained by switching to ETA regression.
+
+Precision is quoted the way A, B and C quote it: **overdue hits ÷ alerts whose outcome is known** — 3.95% with the column and 3.82% without at K=10, with the 560 unknown-outcome alerts excluded from both sides. Using every alert as the denominator instead would read 3.94% / 3.80%; that ratio is kept in `D_metrics.json` as `confirmed_hit_share_all_alerts`, is labelled a *share* everywhere, and is never called precision in this package.
+
+**Two-week blocks (K = 10).** The 36 validation days cut into three consecutive blocks, same orders in numerator and denominator, nothing dropped or double counted:
+
+| block | days | overdue orders | with | without | Δ coverage |
+|---|---:|---:|---:|---:|---:|
+| 08-20 → 09-02 | 14 | 2,307 | 97.57% | 97.66% | −0.09 pp |
+| 09-03 → 09-16 | 14 | 3,481 | 92.79% | 88.48% | **+4.31 pp** |
+| 09-17 → 09-24 | 8 | 1,430 | 93.71% | 91.19% | **+2.52 pp** |
+
+So the first fortnight is flat, the second carries the whole gain, and the closing eight days hold most of it. The stored pair (first two weeks −0.09 pp, last two weeks +3.62 pp) says the same thing from a different cut; both live in `results/D_two_week.json`.
+
+**Where the gain comes from.** Splitting the window by the day an order first entered the pool (the same orders in the numerator and the denominator; the six buckets sum to 7,218): the column is neutral over the light first two weeks (−0.09 pp) and worth +3.62 pp over the last two weeks, peaking at +5.53 pp in the week with the largest overdue count (09-10..09-16) and +6.20 pp on 09-24. The gain is therefore **conditional on courier load**, not a flat improvement, and the report states it that way. The full table is in `ABLATION.md`; all three quotas are in `D_metrics.json` → `weekly`.
+
+**Where in the workload, specifically (K = 10).** Workload here is the number of open candidate orders in that region at that half-hour — a business quantity that no model consumes and that is *not* the column removed by the ablation. Each order is attributed to the half-hour it first entered the pool:
+
+| open orders in the half-hour | overdue orders | with feature | without | Δ |
+|---|---:|---:|---:|---:|
+| 1–20 (quota covers the whole pool) | 431 | 100.00% | 100.00% | +0.00 pp |
+| 21–50 | 894 | 99.78% | 100.00% | −0.22 pp |
+| 51–100 | 2,116 | 98.58% | 99.91% | −1.32 pp |
+| 101+ | 3,777 | 90.34% | 84.67% | **+5.67 pp** |
+
+The reading is sharper than the weekly one: where the pool fits inside the quota both models find every overdue order, so the column cannot help; in the 21–100 range it is a few dozen orders *worse*; and the entire net +184 comes from the 101+ bucket (+214 there, −30 everywhere else). At K=5 the same bucket is worth +9.90 pp. Cut-point choice does not drive this — coarser, finer and quartile-based edges reproduce the same shape (up to +15.54 pp in the most crowded quarter), and the check ships in `D_metrics.json` → `workload.boundary_sensitivity`. Bucketing by the dropped column itself (`courier_open_orders`, above 30 open orders) reaches +22.52 pp, which is consistent with the mechanism but reported only as an illustration, since that split is self-referential.
+
+Scope of the claim: the ablation is run only on C's classifier. The with-feature row reproduces C's nine delivered numbers exactly, which is the evidence that the two runs are comparable.
+
+**Held-out check on the Test window (2022-09-25 → 11-01).** Same two models, no retraining, on member A's shipped `DS4023_test_A`: five views over the same 2,600,831 candidate rows, 332,319 orders and 8,170 known overdue orders, differing only in `waiting` and `courier_open_orders`. Each score table was graded by A's own `pickup_benchmark.py score … --split test`.
+
+| K=10 view | B0 (B's published row) | D with | D without | gap |
+|---|---|---|---|---|
+| clean | 95.25% / 7,782 | 93.04% / 7,601 | 90.99% / 7,434 | **+2.05 pp** |
+| noise only | 95.23% / 7,780 | 92.99% / 7,597 | 90.99% / 7,434 | +2.00 pp |
+| missing only | 95.25% / 7,782 | 93.02% / 7,600 | 91.13% / 7,445 | +1.89 pp |
+| outage only | 95.18% / 7,776 | 93.00% / 7,598 | 90.95% / 7,431 | +2.05 pp |
+| mixed | 94.90% / 7,753 | 92.40% / 7,549 | 91.24% / 7,454 | **+1.16 pp** |
+
+Coverage / hits at K=10. Three things the table says: the +2.55 pp validation gap reappears as **+2.05 pp on clean Test orders** (167 more overdue orders, 959 fewer alerts than the same model without the column), so the result is not a validation artefact; the gap is still **+2.00 / +1.89 / +2.05 pp** under noise, missing and outage, but shrinks to **+1.16 pp** when all three hit at once, because the column that carries the signal is also the one that degrades — D with it loses 0.64 pp against its own clean row in the mixed view, D without it *gains* 0.25 pp; and the gap never reverses, so dropping the column is still the losing move on dirty data. D with the column is C's classifier retrained, so its rows reproduce C's published ones to the digit (93.04% clean, 92.40% mixed), and B0's row is quoted from B's own report on the same views.
+
+That reproduction is exact, not approximate: the two serialised models differ as files, but on all 2,600,831 clean Test candidates they return bit-identical predictions (max absolute difference 0.0). So the five `D_with` score tables are C's row re-derived, shipped as the equal-footing check; the new information in the handoff is the five `D_without` tables and the gap between the rows. See `PARITY.md`.
+
+The ten score tables (`D_with_test_*_scores.parquet`, `D_without_test_*_scores.parquet`) and A's ten metrics files are the deliverable to A; `run_test_ablation.py` regenerates them from the frozen models. `verify_test_submission.py` audits them the way member B audits his own: interface and dtypes, row count, key order against A's `test_snapshots.parquet`, a 1,000-row re-prediction from the frozen model (largest absolute difference **0** on all ten files), SHA-256 of every score file, of both models and of A's inputs, and score quantiles. Result: `test_results/D_test_audit.json` and `D_test_qa.json` (10/10 files, 30 summary rows, 180 weekly records, no failures).
+
+**Where the gain sits on Test.** `run_test_bucket_ablation.py` replays A's own `select_alerts` on the five shipped views and attributes every hit to a cohort - by workload (candidates in the order's first half-hour), by clock, and by first eligible week. The replay returns the grader's ten figures exactly, so the attribution sits on the official replay. Two things come out: **4,553 of the 8,170 known late orders start in a half-hour holding more than 100 candidates, and that bucket alone is worth +4.33 pp clean and +3.14 pp under mixed**, while the 21-50 and 51-100 buckets are slightly *negative* because there the quota is not binding; and the gain is an **evening effect** - 18-22 carries 1,742 late orders and +6.72 pp clean, +4.82 mixed, against +0.77 afternoon. Weeks: five of six positive, 10-23 flat at -0.09 pp. The six week groups are C's own definition (half-open Sunday weeks, last group two days), and D_with returns C's published 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76 there; the clock and workload cuts are D's declared extension because B and C publish neither. `PARITY.md` lists, quantity by quantity, which definitions were traced to B's report or C's json and which numbers may be quoted side by side. All three splits are printed as separate tables on the page and stored per view and per model in `D_test_buckets.json`. `METRICS.md` is the one-page definition sheet this all follows, so a number quoted by A, B, C or D means the same thing.
+
+**Robustness under corrupted telemetry (new).** `robustness/` runs the experiment C ships there, in the same four-cell shape, and repeats it for both feature sets: Original × Clean, Original × Corrupted, Improved × Clean, Improved × Corrupted, all on the 2022-08-20 → 09-24 validation window and all graded by A's `--split validation`. The Improved models are trained only on `pickup_corrupted_v1`'s 5,453,640 rows (2% noise and 10% missing per input, 60-minute outages on 10% of courier days), with the shipped budget and no clean rows mixed in. At K=10, with the column, corruption costs **0.89 pp** (94.50% → 93.61%) and retraining recovers **0.78 pp** (→ 94.39%, residual −0.11 pp), while the retrained model is **+0.25 pp better** on clean input; without the column, corruption costs only **0.12 pp** and retraining does **not** help (91.59%, i.e. 0.24 pp *below* the shipped model on the same input). The feature is therefore the only channel the corruption can damage and the only one retraining can repair. On Test the retrained models sit above the shipped ones (93.21% clean and 93.05% mixed with the column, against 93.04% and 92.40%). The eighteen score tables (270 MB) ship as the Release asset `D_robustness_scores.zip`, the same arrangement the ten Test tables would need if the branch grew further; `robustness/README.md` carries the full tables and the caveats.
+
+**2. Result reveal module.** Hits / missed / lead time / out-of-pool orders plus the priority list, replayed round by round. `DReveal.render(container, roundData, k, revealed)`; the implementation sits inside `combined_demo.html` and can be copied out as a whole.
+
+## Data interfaces
+
+- `rounds.json` — per round: `region, snapshot, pool, pool_late, day_known_late, out_of_pool_late, lists{5,10,20}`
+- `model_lists.json` — 4 models × 4 rounds × 3 quotas; each entry `{rank, order_id, score_text, remain_min, outcome, lead_min}`
+- `strategy_compare.json` — full-period and per-round metrics for all five ranking strategies
+
+Verification: all 12 coverage values match the four delivered result files digit for digit, and C's per-order lists match `rounds.json` entry by entry. The 12 checks are re-runnable from `demo/`.
+
+## Caveats
+
+- The main table is on the **validation set**; the reserved test period (2022-09-25 → 11-01) is reported in the held-out section above. That section uses A's shipped `DS4023_test_A` five views and A's grader; B's published row is quoted for comparison, and the equality with C's rows is the calibration check.
+- The ten score tables that A needs (163.8 MB) are generated by `run_test_ablation.py` rather than shipped inside this repository; the metrics they produce are included as `test_results/D_test_metrics.json`.
+- Member A's task panel and member B's side-by-side comparison are **not** wired into this page yet; the page contains C's module plus my additions.
+- No candidate-pool boundary-sensitivity analysis was done (the workload cut-point check above is a different question and it is done).
+- Snapshot timestamps in the raw data need −8 h to read as local time.
+- Everything in this folder is English and no file in it contains CJK characters: page UI and page source comments, `README.md`, `ABLATION.md`, the two scripts and their console output, and the text inside every json. The only non-ASCII characters left are typographic ones (dashes, `×`, `Δ`, the box-drawing tree above); Chinese working copies were kept out of the delivered material.

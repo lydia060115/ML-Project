@@ -1,0 +1,1719 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "split": "test",
+  "budget": 10,
+  "period": {
+    "start": "2022-09-25",
+    "end": "2022-11-01"
+  },
+  "replay": "A's pickup_pilot.select_alerts: per region half-hour, one alert per order per strategy",
+  "attribution": "coverage by cohort (order's first eligible bucket); alerts_issued by issuing bucket",
+  "volume_buckets": [
+    "1-20",
+    "21-50",
+    "51-100",
+    "101+"
+  ],
+  "clock_buckets": [
+    "22-06 night",
+    "06-10 morning",
+    "10-14 midday",
+    "14-18 afternoon",
+    "18-22 evening"
+  ],
+  "weeks": [
+    "2022-09-25",
+    "2022-10-02",
+    "2022-10-09",
+    "2022-10-16",
+    "2022-10-23",
+    "2022-10-30"
+  ],
+  "views": {
+    "clean": {
+      "known_late_orders": 8170,
+      "D_with": {
+        "identified_late": 7601,
+        "alerts": 176302,
+        "rounds_using_all_slots": 15178,
+        "coverage": 93.0355,
+        "precision_known_alerts": 4.3114,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7103
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1259,
+            "coverage": 99.7623,
+            "alerts_issued": 34380
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1834,
+            "coverage": 98.1799,
+            "alerts_issued": 61059
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 4021,
+            "coverage": 88.3154,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 814,
+            "coverage": 99.511,
+            "alerts_issued": 58427
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5114,
+            "coverage": 91.5503,
+            "alerts_issued": 48799
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1649,
+            "coverage": 94.6613,
+            "alerts_issued": 68444
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1434,
+            "coverage": 94.8413,
+            "alerts_issued": 35720
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1292,
+            "coverage": 97.3625,
+            "alerts_issued": 32808
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 2076,
+            "coverage": 92.9691,
+            "alerts_issued": 37441
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1659,
+            "coverage": 90.1141,
+            "alerts_issued": 30000
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 982,
+            "coverage": 89.9267,
+            "alerts_issued": 31002
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 158,
+            "coverage": 95.7576,
+            "alerts_issued": 9331
+          }
+        ]
+      },
+      "D_without": {
+        "identified_late": 7434,
+        "alerts": 177261,
+        "rounds_using_all_slots": 15358,
+        "coverage": 90.9914,
+        "precision_known_alerts": 4.1938,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7092
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1262,
+            "coverage": 100.0,
+            "alerts_issued": 35061
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1861,
+            "coverage": 99.6253,
+            "alerts_issued": 61348
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3824,
+            "coverage": 83.9886,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 807,
+            "coverage": 98.6553,
+            "alerts_issued": 59189
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5071,
+            "coverage": 90.7805,
+            "alerts_issued": 48811
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1532,
+            "coverage": 87.9449,
+            "alerts_issued": 68629
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1404,
+            "coverage": 92.8571,
+            "alerts_issued": 35903
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1263,
+            "coverage": 95.1771,
+            "alerts_issued": 32979
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 1984,
+            "coverage": 88.8491,
+            "alerts_issued": 37498
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1647,
+            "coverage": 89.4622,
+            "alerts_issued": 30222
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 983,
+            "coverage": 90.0183,
+            "alerts_issued": 31268
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 153,
+            "coverage": 92.7273,
+            "alerts_issued": 9391
+          }
+        ]
+      },
+      "delta": {
+        "workload": [
+          {
+            "bucket": "1-20",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 11
+          },
+          {
+            "bucket": "21-50",
+            "gap_pp": -0.2377,
+            "hits": -3,
+            "alerts": -681
+          },
+          {
+            "bucket": "51-100",
+            "gap_pp": -1.4454,
+            "hits": -27,
+            "alerts": -289
+          },
+          {
+            "bucket": "101+",
+            "gap_pp": 4.3268,
+            "hits": 197,
+            "alerts": 0
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "gap_pp": 0.8557,
+            "hits": 7,
+            "alerts": -762
+          },
+          {
+            "bucket": "06-10 morning",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "10-14 midday",
+            "gap_pp": null,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "gap_pp": 0.7698,
+            "hits": 43,
+            "alerts": -12
+          },
+          {
+            "bucket": "18-22 evening",
+            "gap_pp": 6.7164,
+            "hits": 117,
+            "alerts": -185
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "gap_pp": 1.9842,
+            "hits": 30,
+            "alerts": -183
+          },
+          {
+            "bucket": "2022-10-02",
+            "gap_pp": 2.1854,
+            "hits": 29,
+            "alerts": -171
+          },
+          {
+            "bucket": "2022-10-09",
+            "gap_pp": 4.12,
+            "hits": 92,
+            "alerts": -57
+          },
+          {
+            "bucket": "2022-10-16",
+            "gap_pp": 0.6519,
+            "hits": 12,
+            "alerts": -222
+          },
+          {
+            "bucket": "2022-10-23",
+            "gap_pp": -0.0916,
+            "hits": -1,
+            "alerts": -266
+          },
+          {
+            "bucket": "2022-10-30",
+            "gap_pp": 3.0303,
+            "hits": 5,
+            "alerts": -60
+          }
+        ]
+      }
+    },
+    "noise_only": {
+      "known_late_orders": 8170,
+      "D_with": {
+        "identified_late": 7597,
+        "alerts": 176268,
+        "rounds_using_all_slots": 15164,
+        "coverage": 92.9865,
+        "precision_known_alerts": 4.3099,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7101
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1258,
+            "coverage": 99.683,
+            "alerts_issued": 34385
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1831,
+            "coverage": 98.0193,
+            "alerts_issued": 61022
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 4021,
+            "coverage": 88.3154,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 815,
+            "coverage": 99.6333,
+            "alerts_issued": 58392
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5122,
+            "coverage": 91.6935,
+            "alerts_issued": 48796
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1636,
+            "coverage": 93.915,
+            "alerts_issued": 68448
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1435,
+            "coverage": 94.9074,
+            "alerts_issued": 35737
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1292,
+            "coverage": 97.3625,
+            "alerts_issued": 32811
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 2072,
+            "coverage": 92.79,
+            "alerts_issued": 37423
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1661,
+            "coverage": 90.2227,
+            "alerts_issued": 29984
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 979,
+            "coverage": 89.652,
+            "alerts_issued": 30998
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 158,
+            "coverage": 95.7576,
+            "alerts_issued": 9315
+          }
+        ]
+      },
+      "D_without": {
+        "identified_late": 7434,
+        "alerts": 177255,
+        "rounds_using_all_slots": 15362,
+        "coverage": 90.9914,
+        "precision_known_alerts": 4.194,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7093
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1262,
+            "coverage": 100.0,
+            "alerts_issued": 35061
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1861,
+            "coverage": 99.6253,
+            "alerts_issued": 61341
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3824,
+            "coverage": 83.9886,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 805,
+            "coverage": 98.4108,
+            "alerts_issued": 59184
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5075,
+            "coverage": 90.8521,
+            "alerts_issued": 48811
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1530,
+            "coverage": 87.8301,
+            "alerts_issued": 68628
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1403,
+            "coverage": 92.791,
+            "alerts_issued": 35891
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1266,
+            "coverage": 95.4032,
+            "alerts_issued": 32980
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 1981,
+            "coverage": 88.7147,
+            "alerts_issued": 37498
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1649,
+            "coverage": 89.5709,
+            "alerts_issued": 30227
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 982,
+            "coverage": 89.9267,
+            "alerts_issued": 31263
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 153,
+            "coverage": 92.7273,
+            "alerts_issued": 9396
+          }
+        ]
+      },
+      "delta": {
+        "workload": [
+          {
+            "bucket": "1-20",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 8
+          },
+          {
+            "bucket": "21-50",
+            "gap_pp": -0.317,
+            "hits": -4,
+            "alerts": -676
+          },
+          {
+            "bucket": "51-100",
+            "gap_pp": -1.606,
+            "hits": -30,
+            "alerts": -319
+          },
+          {
+            "bucket": "101+",
+            "gap_pp": 4.3268,
+            "hits": 197,
+            "alerts": 0
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "gap_pp": 1.2225,
+            "hits": 10,
+            "alerts": -792
+          },
+          {
+            "bucket": "06-10 morning",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "10-14 midday",
+            "gap_pp": null,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "gap_pp": 0.8414,
+            "hits": 47,
+            "alerts": -15
+          },
+          {
+            "bucket": "18-22 evening",
+            "gap_pp": 6.0849,
+            "hits": 106,
+            "alerts": -180
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "gap_pp": 2.1164,
+            "hits": 32,
+            "alerts": -154
+          },
+          {
+            "bucket": "2022-10-02",
+            "gap_pp": 1.9593,
+            "hits": 26,
+            "alerts": -169
+          },
+          {
+            "bucket": "2022-10-09",
+            "gap_pp": 4.0753,
+            "hits": 91,
+            "alerts": -75
+          },
+          {
+            "bucket": "2022-10-16",
+            "gap_pp": 0.6518,
+            "hits": 12,
+            "alerts": -243
+          },
+          {
+            "bucket": "2022-10-23",
+            "gap_pp": -0.2747,
+            "hits": -3,
+            "alerts": -265
+          },
+          {
+            "bucket": "2022-10-30",
+            "gap_pp": 3.0303,
+            "hits": 5,
+            "alerts": -81
+          }
+        ]
+      }
+    },
+    "missing_only": {
+      "known_late_orders": 8170,
+      "D_with": {
+        "identified_late": 7600,
+        "alerts": 176584,
+        "rounds_using_all_slots": 15159,
+        "coverage": 93.0233,
+        "precision_known_alerts": 4.3039,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7089
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1255,
+            "coverage": 99.4453,
+            "alerts_issued": 34609
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1830,
+            "coverage": 97.9657,
+            "alerts_issued": 61126
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 4028,
+            "coverage": 88.4691,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 811,
+            "coverage": 99.1443,
+            "alerts_issued": 58850
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5104,
+            "coverage": 91.3713,
+            "alerts_issued": 48795
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1661,
+            "coverage": 95.3502,
+            "alerts_issued": 68307
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1442,
+            "coverage": 95.3704,
+            "alerts_issued": 35722
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1288,
+            "coverage": 97.061,
+            "alerts_issued": 32803
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 2072,
+            "coverage": 92.79,
+            "alerts_issued": 37574
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1662,
+            "coverage": 90.277,
+            "alerts_issued": 30117
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 979,
+            "coverage": 89.652,
+            "alerts_issued": 31052
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 157,
+            "coverage": 95.1515,
+            "alerts_issued": 9316
+          }
+        ]
+      },
+      "D_without": {
+        "identified_late": 7445,
+        "alerts": 178048,
+        "rounds_using_all_slots": 15436,
+        "coverage": 91.1261,
+        "precision_known_alerts": 4.1815,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7092
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1262,
+            "coverage": 100.0,
+            "alerts_issued": 35564
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1860,
+            "coverage": 99.5717,
+            "alerts_issued": 61632
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3836,
+            "coverage": 84.2521,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 811,
+            "coverage": 99.1443,
+            "alerts_issued": 59995
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5047,
+            "coverage": 90.3509,
+            "alerts_issued": 48804
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1563,
+            "coverage": 89.7245,
+            "alerts_issued": 68617
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1414,
+            "coverage": 93.5185,
+            "alerts_issued": 36138
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1257,
+            "coverage": 94.7249,
+            "alerts_issued": 33090
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 1981,
+            "coverage": 88.7147,
+            "alerts_issued": 37737
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1643,
+            "coverage": 89.245,
+            "alerts_issued": 30333
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 996,
+            "coverage": 91.2088,
+            "alerts_issued": 31346
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 154,
+            "coverage": 93.3333,
+            "alerts_issued": 9404
+          }
+        ]
+      },
+      "delta": {
+        "workload": [
+          {
+            "bucket": "1-20",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": -3
+          },
+          {
+            "bucket": "21-50",
+            "gap_pp": -0.5547,
+            "hits": -7,
+            "alerts": -955
+          },
+          {
+            "bucket": "51-100",
+            "gap_pp": -1.606,
+            "hits": -30,
+            "alerts": -506
+          },
+          {
+            "bucket": "101+",
+            "gap_pp": 4.217,
+            "hits": 192,
+            "alerts": 0
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": -1145
+          },
+          {
+            "bucket": "06-10 morning",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "10-14 midday",
+            "gap_pp": null,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "gap_pp": 1.0204,
+            "hits": 57,
+            "alerts": -9
+          },
+          {
+            "bucket": "18-22 evening",
+            "gap_pp": 5.6257,
+            "hits": 98,
+            "alerts": -310
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "gap_pp": 1.8519,
+            "hits": 28,
+            "alerts": -416
+          },
+          {
+            "bucket": "2022-10-02",
+            "gap_pp": 2.3361,
+            "hits": 31,
+            "alerts": -287
+          },
+          {
+            "bucket": "2022-10-09",
+            "gap_pp": 4.0753,
+            "hits": 91,
+            "alerts": -163
+          },
+          {
+            "bucket": "2022-10-16",
+            "gap_pp": 1.032,
+            "hits": 19,
+            "alerts": -216
+          },
+          {
+            "bucket": "2022-10-23",
+            "gap_pp": -1.5568,
+            "hits": -17,
+            "alerts": -294
+          },
+          {
+            "bucket": "2022-10-30",
+            "gap_pp": 1.8182,
+            "hits": 3,
+            "alerts": -88
+          }
+        ]
+      }
+    },
+    "outage_only": {
+      "known_late_orders": 8170,
+      "D_with": {
+        "identified_late": 7598,
+        "alerts": 176259,
+        "rounds_using_all_slots": 15162,
+        "coverage": 92.9988,
+        "precision_known_alerts": 4.3107,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7098
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1259,
+            "coverage": 99.7623,
+            "alerts_issued": 34369
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1833,
+            "coverage": 98.1263,
+            "alerts_issued": 61032
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 4019,
+            "coverage": 88.2715,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 814,
+            "coverage": 99.511,
+            "alerts_issued": 58396
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5108,
+            "coverage": 91.4429,
+            "alerts_issued": 48799
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1652,
+            "coverage": 94.8335,
+            "alerts_issued": 68432
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1433,
+            "coverage": 94.7751,
+            "alerts_issued": 35699
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1293,
+            "coverage": 97.4378,
+            "alerts_issued": 32797
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 2073,
+            "coverage": 92.8348,
+            "alerts_issued": 37447
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1661,
+            "coverage": 90.2227,
+            "alerts_issued": 29995
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 980,
+            "coverage": 89.7436,
+            "alerts_issued": 30995
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 158,
+            "coverage": 95.7576,
+            "alerts_issued": 9326
+          }
+        ]
+      },
+      "D_without": {
+        "identified_late": 7431,
+        "alerts": 177296,
+        "rounds_using_all_slots": 15368,
+        "coverage": 90.9547,
+        "precision_known_alerts": 4.1913,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7088
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1262,
+            "coverage": 100.0,
+            "alerts_issued": 35081
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1861,
+            "coverage": 99.6253,
+            "alerts_issued": 61367
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3821,
+            "coverage": 83.9227,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 807,
+            "coverage": 98.6553,
+            "alerts_issued": 59225
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5066,
+            "coverage": 90.691,
+            "alerts_issued": 48810
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1534,
+            "coverage": 88.0597,
+            "alerts_issued": 68629
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1402,
+            "coverage": 92.7249,
+            "alerts_issued": 35925
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1264,
+            "coverage": 95.2524,
+            "alerts_issued": 32977
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 1983,
+            "coverage": 88.8043,
+            "alerts_issued": 37497
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1644,
+            "coverage": 89.2993,
+            "alerts_issued": 30234
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 985,
+            "coverage": 90.2015,
+            "alerts_issued": 31273
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 153,
+            "coverage": 92.7273,
+            "alerts_issued": 9390
+          }
+        ]
+      },
+      "delta": {
+        "workload": [
+          {
+            "bucket": "1-20",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 10
+          },
+          {
+            "bucket": "21-50",
+            "gap_pp": -0.2377,
+            "hits": -3,
+            "alerts": -712
+          },
+          {
+            "bucket": "51-100",
+            "gap_pp": -1.499,
+            "hits": -28,
+            "alerts": -335
+          },
+          {
+            "bucket": "101+",
+            "gap_pp": 4.3488,
+            "hits": 198,
+            "alerts": 0
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "gap_pp": 0.8557,
+            "hits": 7,
+            "alerts": -829
+          },
+          {
+            "bucket": "06-10 morning",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "10-14 midday",
+            "gap_pp": null,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "gap_pp": 0.7519,
+            "hits": 42,
+            "alerts": -11
+          },
+          {
+            "bucket": "18-22 evening",
+            "gap_pp": 6.7738,
+            "hits": 118,
+            "alerts": -197
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "gap_pp": 2.0502,
+            "hits": 31,
+            "alerts": -226
+          },
+          {
+            "bucket": "2022-10-02",
+            "gap_pp": 2.1854,
+            "hits": 29,
+            "alerts": -180
+          },
+          {
+            "bucket": "2022-10-09",
+            "gap_pp": 4.0305,
+            "hits": 90,
+            "alerts": -50
+          },
+          {
+            "bucket": "2022-10-16",
+            "gap_pp": 0.9234,
+            "hits": 17,
+            "alerts": -239
+          },
+          {
+            "bucket": "2022-10-23",
+            "gap_pp": -0.4579,
+            "hits": -5,
+            "alerts": -278
+          },
+          {
+            "bucket": "2022-10-30",
+            "gap_pp": 3.0303,
+            "hits": 5,
+            "alerts": -64
+          }
+        ]
+      }
+    },
+    "mixed": {
+      "known_late_orders": 8170,
+      "D_with": {
+        "identified_late": 7549,
+        "alerts": 176514,
+        "rounds_using_all_slots": 15155,
+        "coverage": 92.399,
+        "precision_known_alerts": 4.2767,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7095
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1257,
+            "coverage": 99.6038,
+            "alerts_issued": 34619
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1817,
+            "coverage": 97.2698,
+            "alerts_issued": 61040
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3988,
+            "coverage": 87.5906,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 814,
+            "coverage": 99.511,
+            "alerts_issued": 58802
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5063,
+            "coverage": 90.6373,
+            "alerts_issued": 48798
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1648,
+            "coverage": 94.6039,
+            "alerts_issued": 68282
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1411,
+            "coverage": 93.3201,
+            "alerts_issued": 35790
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1293,
+            "coverage": 97.4378,
+            "alerts_issued": 32788
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 2065,
+            "coverage": 92.4765,
+            "alerts_issued": 37558
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1649,
+            "coverage": 89.5709,
+            "alerts_issued": 30046
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 973,
+            "coverage": 89.1026,
+            "alerts_issued": 31024
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 158,
+            "coverage": 95.7576,
+            "alerts_issued": 9308
+          }
+        ]
+      },
+      "D_without": {
+        "identified_late": 7454,
+        "alerts": 178173,
+        "rounds_using_all_slots": 15452,
+        "coverage": 91.2362,
+        "precision_known_alerts": 4.1836,
+        "workload": [
+          {
+            "bucket": "1-20",
+            "known_late_orders": 487,
+            "hits": 487,
+            "coverage": 100.0,
+            "alerts_issued": 7087
+          },
+          {
+            "bucket": "21-50",
+            "known_late_orders": 1262,
+            "hits": 1262,
+            "coverage": 100.0,
+            "alerts_issued": 35619
+          },
+          {
+            "bucket": "51-100",
+            "known_late_orders": 1868,
+            "hits": 1860,
+            "coverage": 99.5717,
+            "alerts_issued": 61707
+          },
+          {
+            "bucket": "101+",
+            "known_late_orders": 4553,
+            "hits": 3845,
+            "coverage": 84.4498,
+            "alerts_issued": 73760
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "known_late_orders": 818,
+            "hits": 808,
+            "coverage": 98.7775,
+            "alerts_issued": 60085
+          },
+          {
+            "bucket": "06-10 morning",
+            "known_late_orders": 24,
+            "hits": 24,
+            "coverage": 100.0,
+            "alerts_issued": 579
+          },
+          {
+            "bucket": "10-14 midday",
+            "known_late_orders": 0,
+            "hits": 0,
+            "coverage": null,
+            "alerts_issued": 53
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "known_late_orders": 5586,
+            "hits": 5058,
+            "coverage": 90.5478,
+            "alerts_issued": 48807
+          },
+          {
+            "bucket": "18-22 evening",
+            "known_late_orders": 1742,
+            "hits": 1564,
+            "coverage": 89.7819,
+            "alerts_issued": 68649
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "known_late_orders": 1512,
+            "hits": 1408,
+            "coverage": 93.1217,
+            "alerts_issued": 36153
+          },
+          {
+            "bucket": "2022-10-02",
+            "known_late_orders": 1327,
+            "hits": 1260,
+            "coverage": 94.951,
+            "alerts_issued": 33127
+          },
+          {
+            "bucket": "2022-10-09",
+            "known_late_orders": 2233,
+            "hits": 1994,
+            "coverage": 89.2969,
+            "alerts_issued": 37748
+          },
+          {
+            "bucket": "2022-10-16",
+            "known_late_orders": 1841,
+            "hits": 1647,
+            "coverage": 89.4622,
+            "alerts_issued": 30355
+          },
+          {
+            "bucket": "2022-10-23",
+            "known_late_orders": 1092,
+            "hits": 991,
+            "coverage": 90.7509,
+            "alerts_issued": 31395
+          },
+          {
+            "bucket": "2022-10-30",
+            "known_late_orders": 165,
+            "hits": 154,
+            "coverage": 93.3333,
+            "alerts_issued": 9395
+          }
+        ]
+      },
+      "delta": {
+        "workload": [
+          {
+            "bucket": "1-20",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 8
+          },
+          {
+            "bucket": "21-50",
+            "gap_pp": -0.3962,
+            "hits": -5,
+            "alerts": -1000
+          },
+          {
+            "bucket": "51-100",
+            "gap_pp": -2.3019,
+            "hits": -43,
+            "alerts": -667
+          },
+          {
+            "bucket": "101+",
+            "gap_pp": 3.1408,
+            "hits": 143,
+            "alerts": 0
+          }
+        ],
+        "clock": [
+          {
+            "bucket": "22-06 night",
+            "gap_pp": 0.7335,
+            "hits": 6,
+            "alerts": -1283
+          },
+          {
+            "bucket": "06-10 morning",
+            "gap_pp": 0.0,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "10-14 midday",
+            "gap_pp": null,
+            "hits": 0,
+            "alerts": 0
+          },
+          {
+            "bucket": "14-18 afternoon",
+            "gap_pp": 0.0895,
+            "hits": 5,
+            "alerts": -9
+          },
+          {
+            "bucket": "18-22 evening",
+            "gap_pp": 4.822,
+            "hits": 84,
+            "alerts": -367
+          }
+        ],
+        "week": [
+          {
+            "bucket": "2022-09-25",
+            "gap_pp": 0.1984,
+            "hits": 3,
+            "alerts": -363
+          },
+          {
+            "bucket": "2022-10-02",
+            "gap_pp": 2.4868,
+            "hits": 33,
+            "alerts": -339
+          },
+          {
+            "bucket": "2022-10-09",
+            "gap_pp": 3.1796,
+            "hits": 71,
+            "alerts": -190
+          },
+          {
+            "bucket": "2022-10-16",
+            "gap_pp": 0.1087,
+            "hits": 2,
+            "alerts": -309
+          },
+          {
+            "bucket": "2022-10-23",
+            "gap_pp": -1.6483,
+            "hits": -18,
+            "alerts": -371
+          },
+          {
+            "bucket": "2022-10-30",
+            "gap_pp": 2.4243,
+            "hits": 4,
+            "alerts": -87
+          }
+        ]
+      }
+    }
+  }
+}
