@@ -1,0 +1,175 @@
+{
+  "meta": {
+    "title": "Retrained (corrupted-training) models on A's five Test views, side by side with the shipped models",
+    "split": "test",
+    "period": [
+      "2022-09-25",
+      "2022-11-01"
+    ],
+    "k": 10,
+    "note": "Improved models were trained on pickup_corrupted_v1 only; the shipped models were trained on clean data. Test rows were scored once, after the design was fixed, and never used for model selection.",
+    "metric_definitions": "same as ../METRICS.md; known_alert_precision uses the known-outcome denominator, never all alerts"
+  },
+  "views": {
+    "clean": {
+      "D_Improved_with": {
+        "known_late_coverage": 93.21,
+        "identified_late": 7615,
+        "alerts": 176267,
+        "known_alert_precision": 4.32,
+        "median_lead_minutes": 120.0
+      },
+      "D_Improved_without": {
+        "known_late_coverage": 90.98,
+        "identified_late": 7433,
+        "alerts": 177389,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "D_with": {
+        "known_late_coverage": 93.04,
+        "identified_late": 7601,
+        "alerts": 176302,
+        "known_alert_precision": 4.31,
+        "median_lead_minutes": 120.0
+      },
+      "D_without": {
+        "known_late_coverage": 90.99,
+        "identified_late": 7434,
+        "alerts": 177261,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "delta_improved_minus_shipped_with_pp": 0.17,
+      "delta_improved_minus_shipped_without_pp": -0.01
+    },
+    "noise_only": {
+      "D_Improved_with": {
+        "known_late_coverage": 92.91,
+        "identified_late": 7591,
+        "alerts": 176262,
+        "known_alert_precision": 4.31,
+        "median_lead_minutes": 120.0
+      },
+      "D_Improved_without": {
+        "known_late_coverage": 90.93,
+        "identified_late": 7429,
+        "alerts": 177407,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "D_with": {
+        "known_late_coverage": 92.99,
+        "identified_late": 7597,
+        "alerts": 176268,
+        "known_alert_precision": 4.31,
+        "median_lead_minutes": 120.0
+      },
+      "D_without": {
+        "known_late_coverage": 90.99,
+        "identified_late": 7434,
+        "alerts": 177255,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "delta_improved_minus_shipped_with_pp": -0.08,
+      "delta_improved_minus_shipped_without_pp": -0.06
+    },
+    "missing_only": {
+      "D_Improved_with": {
+        "known_late_coverage": 93.4,
+        "identified_late": 7631,
+        "alerts": 176536,
+        "known_alert_precision": 4.32,
+        "median_lead_minutes": 120.0
+      },
+      "D_Improved_without": {
+        "known_late_coverage": 91.2,
+        "identified_late": 7451,
+        "alerts": 177494,
+        "known_alert_precision": 4.2,
+        "median_lead_minutes": 120.0
+      },
+      "D_with": {
+        "known_late_coverage": 93.02,
+        "identified_late": 7600,
+        "alerts": 176584,
+        "known_alert_precision": 4.3,
+        "median_lead_minutes": 120.0
+      },
+      "D_without": {
+        "known_late_coverage": 91.13,
+        "identified_late": 7445,
+        "alerts": 178048,
+        "known_alert_precision": 4.18,
+        "median_lead_minutes": 120.0
+      },
+      "delta_improved_minus_shipped_with_pp": 0.38,
+      "delta_improved_minus_shipped_without_pp": 0.07
+    },
+    "outage_only": {
+      "D_Improved_with": {
+        "known_late_coverage": 93.21,
+        "identified_late": 7615,
+        "alerts": 176298,
+        "known_alert_precision": 4.32,
+        "median_lead_minutes": 120.0
+      },
+      "D_Improved_without": {
+        "known_late_coverage": 90.87,
+        "identified_late": 7424,
+        "alerts": 177387,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "D_with": {
+        "known_late_coverage": 93.0,
+        "identified_late": 7598,
+        "alerts": 176259,
+        "known_alert_precision": 4.31,
+        "median_lead_minutes": 120.0
+      },
+      "D_without": {
+        "known_late_coverage": 90.95,
+        "identified_late": 7431,
+        "alerts": 177296,
+        "known_alert_precision": 4.19,
+        "median_lead_minutes": 120.0
+      },
+      "delta_improved_minus_shipped_with_pp": 0.21,
+      "delta_improved_minus_shipped_without_pp": -0.08
+    },
+    "mixed": {
+      "D_Improved_with": {
+        "known_late_coverage": 93.05,
+        "identified_late": 7602,
+        "alerts": 176483,
+        "known_alert_precision": 4.31,
+        "median_lead_minutes": 120.0
+      },
+      "D_Improved_without": {
+        "known_late_coverage": 90.91,
+        "identified_late": 7427,
+        "alerts": 177509,
+        "known_alert_precision": 4.18,
+        "median_lead_minutes": 120.0
+      },
+      "D_with": {
+        "known_late_coverage": 92.4,
+        "identified_late": 7549,
+        "alerts": 176514,
+        "known_alert_precision": 4.28,
+        "median_lead_minutes": 120.0
+      },
+      "D_without": {
+        "known_late_coverage": 91.24,
+        "identified_late": 7454,
+        "alerts": 178173,
+        "known_alert_precision": 4.18,
+        "median_lead_minutes": 120.0
+      },
+      "delta_improved_minus_shipped_with_pp": 0.65,
+      "delta_improved_minus_shipped_without_pp": -0.33
+    }
+  }
+}
