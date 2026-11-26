@@ -1,0 +1,341 @@
+{
+  "schema_version": 1,
+  "status": "frozen_before_new_candidate_results",
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "date": "2026-11-26",
+  "timezone": "Asia/Shanghai (local wall-clock epoch seconds in A files)",
+  "data_year": 2022,
+  "sources": {
+    "c_commit": "d3ce5b8edf3ed5e870052e7c5a128237c92fffaa",
+    "b_commit": "b825d8fa185d1a02f9b2ccfbe24f3fb1933be6ac",
+    "a_validation_scorer": "DS4023_test_A/code/pickup_benchmark.py --split validation for historical parity; use the same pinned A functions with explicit window dates for time validation",
+    "a_test_scorer": "DS4023_test_A/code/pickup_benchmark.py --split test after score sealing"
+  },
+  "environments": {
+    "corruption": {
+      "python": "3.13.13",
+      "packages": {
+        "numpy": "2.5.3",
+        "pandas": "3.0.6",
+        "pyarrow": "25.0.1"
+      },
+      "note": "Pinned compatibility environment; release criterion is exact moderate Mixed seed 20261124 parity including the outage mask. The individual dependency responsible for the difference across environments has not been isolated."
+    },
+    "model": {
+      "python": "3.13.13",
+      "packages": {
+        "lightgbm": "4.6.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "pyarrow": "25.0.1",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      }
+    }
+  },
+  "layout": {
+    "candidate_key": [
+      "region_id",
+      "snapshot",
+      "order_id"
+    ],
+    "order_key": "order_id in the checked Shanghai extract; reassert non-null unique raw order IDs and one region per order",
+    "score_schema": [
+      "region_id",
+      "snapshot",
+      "order_id",
+      "score"
+    ],
+    "features": [
+      "remaining",
+      "waiting",
+      "clock_sin",
+      "clock_cos",
+      "window_minutes",
+      "region_id",
+      "courier_open_orders"
+    ],
+    "model_input": "Use the seven features only. Courier ID and corruption flags are for simulation/audit. pickup_eta_target can reconstruct completion time for a cutoff check only."
+  },
+  "phase_1": {
+    "run": "Load the two original text Boosters and score the entire archived Mixed validation pool without fitting. Compare with keyed archived scores; use A's unchanged scorer for all budgets, with first-alert lead and event comparisons as additional audits.",
+    "reference_view": {
+      "scenario": "mixed_corruption",
+      "severity": "moderate",
+      "seed": 20261124
+    },
+    "coverage_denominator": "Count A validation outcome rows where label_known and late are true."
+  },
+  "windows": [
+    {
+      "id": "window_1",
+      "train_start_inclusive": "2022-05-03T00:00:00",
+      "train_cutoff_exclusive": "2022-07-16T00:00:00",
+      "validation_start_inclusive": "2022-07-16T00:00:00",
+      "validation_end_exclusive": "2022-08-20T00:00:00",
+      "mixed_training": "Build the eligible clean training pool before generating Mixed inside that pool. Use the original Moderate parameters, seed 20261124 and training stream SeedSequence([seed,0]). B early fitting uses a projection of the full pre-shared-window disturbance table. This is a difference in simulation scope, without evidence of label leakage."
+    },
+    {
+      "id": "window_2",
+      "train_start_inclusive": "2022-05-03T00:00:00",
+      "train_cutoff_exclusive": "2022-08-20T00:00:00",
+      "validation_start_inclusive": "2022-08-20T00:00:00",
+      "validation_end_exclusive": "2022-09-25T00:00:00",
+      "mixed_training": "Use fingerprinted historical Mixed train Parquet, aligned to historical Clean before applying the common stable row order."
+    }
+  ],
+  "training": {
+    "label_rule": "Strictly later pickup than deadline is positive. Train only on A-eligible orders completed before the corresponding training cutoff; derive the category mapping from that training window alone.",
+    "boundary_rule": "Follow A prepare_period/build_candidates. Preserve eligible carry-ins and unknowns in the main evaluation and reset the alert history at each validation period. Check training and validation order IDs are disjoint within each period.",
+    "row_order": {
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id"
+      ],
+      "ascending": true,
+      "stable": true
+    },
+    "region_category_mapping": "Keep first appearance in the source clean eligible training order before applying the common stable row sort; use same mapping for all four fits and resulting scores.",
+    "common_params": {
+      "n_estimators": 240,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "n_jobs": 4,
+      "random_state": 42,
+      "verbosity": -1
+    },
+    "early_stopping": false,
+    "missing": "Use native LightGBM NaN branches. No class weights or additional features. Missing training values are restricted to the two perturbed features.",
+    "models": [
+      {
+        "id": "original",
+        "view": "clean",
+        "objective": "binary",
+        "weight": "uniform"
+      },
+      {
+        "id": "enhanced",
+        "view": "mixed",
+        "objective": "binary",
+        "weight": "uniform"
+      },
+      {
+        "id": "order_weighted",
+        "view": "mixed",
+        "objective": "binary",
+        "weight": "N/(M*n_i) within the eligible current training window, mean one and equal total per order"
+      },
+      {
+        "id": "lambdarank",
+        "view": "mixed",
+        "objective": "lambdarank",
+        "weight": "uniform",
+        "query_group": [
+          "region_id",
+          "snapshot"
+        ],
+        "group_policy": "Keep all training groups; confirm group sizes sum to rows and keys and labels stay aligned. Report single, all-negative, all-positive, mixed relevance, and >10 mixed relevance counts.",
+        "metric": "ndcg",
+        "eval_at": [
+          10
+        ],
+        "label_gain": [
+          0,
+          1
+        ],
+        "lambdarank_truncation_level": 13,
+        "validation_metric_policy": "Use only known 0/1 validation outcomes for auxiliary NDCG and report excluded rows and groups; leave all candidates eligible in business replay.",
+        "score": "unbounded finite raw priority score"
+      }
+    ]
+  },
+  "selection": {
+    "budget": 10,
+    "severity": "moderate",
+    "scenarios": [
+      "noise_only",
+      "mixed_corruption"
+    ],
+    "seeds": {
+      "window_1": [
+        20261127,
+        20261128
+      ],
+      "window_2": [
+        20261124,
+        20261125,
+        20261126
+      ]
+    },
+    "comparison": "Within each window and scenario compute the arithmetic mean for each model across those exact paired seeds. Subtract the greater of the two baseline means. Compute from unrounded integer hits and denominators.",
+    "constraints": {
+      "clean_coverage_min_delta_vs_original_pp": -1,
+      "clean_scope": "each window",
+      "mixed_early_coverage_min_delta_vs_enhanced_pp": 0,
+      "mixed_scope": "mean across the fixed seeds in each window",
+      "early_lead_minutes_inclusive": 60
+    },
+    "ranking": [
+      "constraints pass first",
+      "maximize minimum of four Coverage differences",
+      "maximize mean of four differences",
+      "minimize mean alerts across four cells after averaging seeds within cell",
+      "fixed model order"
+    ],
+    "final_tie_order": [
+      "original",
+      "enhanced",
+      "order_weighted",
+      "lambdarank"
+    ],
+    "new_candidate_gate": {
+      "minimum_delta_pp_gte": 0,
+      "mean_delta_pp_gt": 0,
+      "note": "C's additional conservative criterion, fixed before viewing results."
+    },
+    "fallback": "If no new candidate clears guardrails and gate, choose the highest-ranked feasible baseline; if neither baseline is feasible, retain Original and explicitly report the violated guardrails.",
+    "report": "Publish all four ranks, cell differences, guardrails and exclusion reasons, including unsuccessful or degraded candidates."
+  },
+  "stress_test": {
+    "window": "window_2",
+    "seed_stream": "SeedSequence([seed,1])",
+    "seeds": [
+      20261124,
+      20261125,
+      20261126
+    ],
+    "scenarios": [
+      "noise_only",
+      "random_missing_only",
+      "continuous_outage_only",
+      "mixed_corruption"
+    ],
+    "severity": {
+      "light": {
+        "noise_rate": 0.1,
+        "missing_rate": 0.05,
+        "outage_rate": 0.1,
+        "outage_minutes": 30
+      },
+      "moderate": {
+        "noise_rate": 0.2,
+        "missing_rate": 0.1,
+        "outage_rate": 0.1,
+        "outage_minutes": 60
+      },
+      "heavy": {
+        "noise_rate": 0.4,
+        "missing_rate": 0.2,
+        "outage_rate": 0.1,
+        "outage_minutes": 120
+      }
+    },
+    "noise_scales": {
+      "waiting_noise_minutes": 5,
+      "workload_noise_fraction": 0.2
+    },
+    "inactive_components": "Zero each inactive disturbance rate; B keeps duration at 60 when outage is inactive.",
+    "views": 36,
+    "clean_control": true,
+    "pairing": "Every model shares a realized view and candidate keys. Store per-view hashes, counts, per-seed and weekly outputs and mean/min/max summary as in B; flag worst scenario and week. Keep severity/seed results descriptive within this shared time period. Stress outcomes do not alter model selection."
+  },
+  "replay": {
+    "primary_budget": 10,
+    "supplemental_budgets": [
+      5,
+      20
+    ],
+    "selection": "Use pinned A Grader, order rounds by time then region, sort by descending finite score and ascending order_id, globally deduplicate already alerted orders and backfill when possible. No score threshold.",
+    "metrics": [
+      "Hit Count",
+      "Alert Count",
+      "Coverage",
+      "Precision",
+      "Median Lead Time",
+      "Early Coverage@60min",
+      "Outage Window Hits"
+    ],
+    "early": "Number of first alerts of known late eligible orders with remaining >= 60 minutes divided by all known late eligible orders.",
+    "outage": "Count hits whose selected snapshot is marked as in outage. Also report the exposed known-late cohort size and its ever-hit count separately.",
+    "weekly": "Coverage by first eligibility; alerts and their lead time by alert issue week; retain terminal partial week."
+  },
+  "case_analysis": {
+    "primary_window": "window_2",
+    "primary_view": "moderate mixed_corruption",
+    "seed": 20261124,
+    "budget": 10,
+    "comparison": "Enhanced and selected new model when one qualifies. Retain all allocation switches, their later alerts and eventual hit status. If fallback or absent gain/loss type, report that outcome.",
+    "fields": [
+      "region and time",
+      "available candidate count for each policy",
+      "ranks and scores for both policies",
+      "remaining lead",
+      "known lateness",
+      "first alert time and selection in the round",
+      "later alert and final hit"
+    ],
+    "sensitivity": "Remove all eligible carry-in orders symmetrically from each window, then rerank, deduplicate and backfill with A. Examine K=5 median lead, Noise and worst week."
+  },
+  "paired_analysis": {
+    "population": "Same known-late eligible orders; report both-hit, both-miss, gains, losses and net, and assert the exact count identity.",
+    "date": "first eligible snapshot in the replay window, local date",
+    "method": "Paired circular moving block bootstrap on daily first-eligibility cohorts, uniform start day with replacement, wrap modulo total days, concatenate and truncate to original duration. Recalculate paired Coverage delta from resampled counts and total denominators.",
+    "days_per_block": 7,
+    "replicates": 5000,
+    "seed": 42,
+    "quantiles": [
+      0.025,
+      0.975
+    ],
+    "report": "Use percentage points. Include per-week cohort size and delta, tail partial week, worst week, lead, and limits due to temporal dependence and few effective blocks. Do not pool seeds as independent order samples."
+  },
+  "historical_test": {
+    "start_inclusive": "2022-09-25T00:00:00",
+    "end_exclusive": "2022-11-01T00:00:00",
+    "final_training_cutoff_exclusive": "2022-08-20T00:00:00",
+    "reuse": "A Window 2 artifact can become the final model if recipe, environment, inputs, code/config and model hashes all match the locked final fit.",
+    "scenarios": [
+      "clean",
+      "noise_only",
+      "missing_only",
+      "outage_only",
+      "mixed"
+    ],
+    "budgets": [
+      5,
+      10,
+      20
+    ],
+    "steps": [
+      "freeze model and selection, code, data and evaluator fingerprints",
+      "score all candidate views without outcomes",
+      "verify unique complete finite scores and matching keys across the views; write score-file hashes",
+      "read outcomes only after valid score seal; replay with A",
+      "publish Historical Test results, archived comparisons, and fixed paired analyses"
+    ],
+    "interpretation": "Previously viewed retrospective period; no tuning, model or seed selection, threshold or feature changes from its results."
+  },
+  "benchmark": {
+    "historical_or_frozen_mixed_rows": 100000,
+    "threads": 4,
+    "warmup_rows": 2048,
+    "repeats": 3,
+    "order": "equally spaced row indices, rotate model order",
+    "timing": "Include feature processing and inference; exclude disk I/O and validation; report median and throughput, versions, hardware, tree counts, size and hashes."
+  },
+  "resume": {
+    "cache_signature": [
+      "code",
+      "plan",
+      "environment",
+      "input content",
+      "ordered candidate keys",
+      "model"
+    ],
+    "outputs": "Use new or hash-verified run directories and atomic checkpoints. Keep historical artifacts immutable. Never train on Test data."
+  }
+}

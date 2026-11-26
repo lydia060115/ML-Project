@@ -1,0 +1,10 @@
+__pycache__/
+/runs/**/*.parquet
+/runs/**/validation_examples.csv
+
+# Local data paths, model runs and caches
+/runs/
+/.venv/
+/input_manifest.json
+/input_manifest.sha256
+/delivery/checkpoint.json

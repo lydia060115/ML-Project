@@ -1,0 +1,48 @@
+{
+  "outcome_members_sha256": {
+    "clean/test_outcomes.parquet": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "noise_only/test_outcomes.parquet": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "missing_only/test_outcomes.parquet": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "outage_only/test_outcomes.parquet": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "mixed/test_outcomes.parquet": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+  },
+  "outcomes_byte_identical": true,
+  "candidate_rows_per_scene": 2600831,
+  "eligible_orders": 332319,
+  "known_late": 8170,
+  "unknown_outcomes": 0,
+  "a_manifest": {
+    "protocol": "lade-p-sh-pickup-alert-v1",
+    "test_period": {
+      "start_inclusive": "2022-09-25",
+      "end_exclusive": "2022-11-01"
+    },
+    "training_period": {
+      "start_inclusive": "2022-05-03",
+      "end_exclusive": "2022-08-20"
+    },
+    "validation_period": {
+      "start_inclusive": "2022-08-20",
+      "end_exclusive": "2022-09-25"
+    },
+    "model_scores_computed": false,
+    "test": {
+      "missing_candidate_fields": 0,
+      "invalid_time_order": 0,
+      "rows_with_duplicate_order_id": 0,
+      "eligible_orders": 332319,
+      "eligible_late_orders": 8170,
+      "unknown_outcomes": 0,
+      "eligible_orders_accepted_before_start": 560,
+      "eligible_orders_without_pickup_observed_before_end": 0,
+      "region_rounds_with_candidates": 51372,
+      "candidate_rows": 2600831
+    },
+    "replay_rule": "Reset alert history at test start; include pending carry-in orders; one alert per order per strategy within test.",
+    "outcome_rule": "At cutoff, completed orders have known outcomes; uncompleted orders past deadline are late; other outcomes are unknown."
+  },
+  "outcomes_opened_at_utc": "2026-11-26T06:19:59.497+00:00",
+  "score_sealed_at_utc": "2026-11-26T06:19:58.972+00:00",
+  "score_seal_sha256_verified": "2ec7defbee7b2e9e2153d0509812daa5f8eeaae58628065663a7fc0c4aca69cf",
+  "all_score_files_verified_before_outcomes": 20
+}

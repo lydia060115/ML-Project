@@ -1,0 +1,104 @@
+{
+  "models": [
+    {
+      "model": "original",
+      "trees": 240,
+      "model_bytes": 845131,
+      "model_sha256": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1",
+      "training_seconds": 14.929014899767935,
+      "measurement_1_seconds": 0.2667539999820292,
+      "measurement_2_seconds": 0.23024290008470416,
+      "measurement_3_seconds": 0.23634580010548234,
+      "median_seconds": 0.23634580010548234,
+      "snapshots_per_second": 423108.85133295995
+    },
+    {
+      "model": "enhanced",
+      "trees": 240,
+      "model_bytes": 847433,
+      "model_sha256": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d",
+      "training_seconds": 15.50984640000388,
+      "measurement_1_seconds": 0.2429619999602437,
+      "measurement_2_seconds": 0.22323689982295036,
+      "measurement_3_seconds": 0.23482140013948083,
+      "median_seconds": 0.23482140013948083,
+      "snapshots_per_second": 425855.564870158
+    },
+    {
+      "model": "order_weighted",
+      "trees": 240,
+      "model_bytes": 849437,
+      "model_sha256": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9",
+      "training_seconds": 15.805927900131792,
+      "measurement_1_seconds": 0.25540649984031916,
+      "measurement_2_seconds": 0.2600787002593279,
+      "measurement_3_seconds": 0.2601851997897029,
+      "median_seconds": 0.2600787002593279,
+      "snapshots_per_second": 384498.9993424632
+    },
+    {
+      "model": "lambdarank",
+      "trees": 240,
+      "model_bytes": 848670,
+      "model_sha256": "df80ec3ff8d4171f9fa69d12152e77046db817565a5fa328c1ab89a3f8767ecc",
+      "training_seconds": 28.07545239990577,
+      "measurement_1_seconds": 0.20120180025696754,
+      "measurement_2_seconds": 0.19807710032910109,
+      "measurement_3_seconds": 0.19812730001285672,
+      "median_seconds": 0.19812730001285672,
+      "snapshots_per_second": 504726.001886216
+    }
+  ],
+  "period": "Historical Test",
+  "hardware": {
+    "cpu": "Intel(R) Core(TM) Ultra 5 125H",
+    "logical_processors": 18,
+    "physical_memory_bytes": 33945935872,
+    "os": "Windows-11-10.0.26200-SP0",
+    "architecture": "AMD64"
+  },
+  "environment": {
+    "python_version": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "packages": {
+      "lightgbm": "4.6.0",
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "pyarrow": "25.0.1",
+      "scikit-learn": "1.9.1",
+      "joblib": "1.6.0",
+      "scipy": "1.18.1",
+      "threadpoolctl": "3.8.0"
+    }
+  },
+  "rows": 100000,
+  "threads": 4,
+  "warmup_rows": 2048,
+  "rotation": [
+    [
+      "original",
+      "enhanced",
+      "order_weighted",
+      "lambdarank"
+    ],
+    [
+      "enhanced",
+      "order_weighted",
+      "lambdarank",
+      "original"
+    ],
+    [
+      "order_weighted",
+      "lambdarank",
+      "original",
+      "enhanced"
+    ]
+  ],
+  "mixed_source_sha256": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+  "sample_parquet_sha256": "7ebdc0f788990d0a62183206ded817cd7617f4749e0bac18ef1d407931a68252",
+  "sample_keys_sha256": "5dbaa8d6ea4585519cf6031ca4e8524ceb13a67c59fbaf09645810e0b8075e4c",
+  "indices_sha256": "187a9496d2ecf8f15eb1edc89cc0eb92b3d8277c030df4a6cb66c815c4d35204",
+  "timed_operations": "Feature projection, native missing-value validation, categorical conversion, and LightGBM predict call.",
+  "untimed_operations": "File I/O, model loading, sampling and post-predict finite score check.",
+  "sample_weight": "Order weights were applied at fit time. All four inference paths use the same seven features."
+}
