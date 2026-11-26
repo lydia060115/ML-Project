@@ -19,7 +19,7 @@ Double-click `demo/combined_demo.html`. It is a single file: no install, no netw
 - The ablation section carries six tables: the validation result, where in the calendar the gain sits, where in the region's candidate volume it sits, an **Independent Test** block with the held-out result on 2022-09-25 → 11-01, and two Test bucket tables - where the Test gain sits by region candidate volume and by week.
 - The page is entirely in English, including the comments in its source.
 
-The paper is `report/D_report.pdf` (four pages, two columns) and the deck is `report/D_slides.pdf` (twelve slides); both are printed from the HTML in the same folder, so a number that changes in the json can be re-rendered rather than retyped.
+The paper and the deck are not shipped in this repository; the write-up they were printed from is `ABLATION.md`.
 
 ## What is in the folder
 
@@ -82,11 +82,6 @@ member_d/
 │  ├─ D_group_cross_validation_both_corrupted.json / .csv      validation double-corrupted, K=10 paired
 **Five views at three budgets.** `results/D_five_view_three_budget.md` puts the five supplied Test views side by side at K=5, 10 and 20. The paired gap is +4.03 to +4.82 pp at K=5, +1.16 to +2.04 at K=10 and +0.13 to +0.38 at K=20: as the budget widens, twenty slots per round start covering the late orders regardless of ranking, so the input choice matters most exactly where it is cheapest to act, and least where the queue is already wide. The mixed view gives the smallest gain at every budget, which is what a feed that is noisy, incomplete and interrupted at once should do.
 
-├─ report/                      the paper and the deck, both generated from the shipped JSON
-│  ├─ D_report.pdf              four pages, two-column: abstract, protocol, design, six result sections, threats, references
-│  ├─ D_slides.pdf              twelve 16:9 slides for the presentation slot
-│  ├─ D_experiment_plan.md      the plan locked before scoring, with what would have falsified the conclusion
-│  └─ *.html                    the sources the two PDFs are printed from
 ├─ figures/                     the two figures, drawn from the shipped JSON: the load gain by region volume and courier load, and the single-column contrast
 │  ├─ README.md                 what each panel shows
 │  ├─ make_figures.py           regenerates both PNGs
@@ -142,7 +137,7 @@ python demo\build_combined.py            # rewrites demo\combined_demo.html
 
 The builder reads only the English module resources and the four data files shipped beside it, plus `results/D_metrics.json`, `results/D_two_week.json` and `test_results/D_test_*.json` for the tables and the red curve. No absolute path is hard-coded anywhere.
 
-**Size.** The folder is 183 files / 203.0 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, 1.7 MB of models in `latest_c/`, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
+**Size.** The folder is 177 files / 202.1 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, 1.7 MB of models in `latest_c/`, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
 
 **Everything that produced a number ships with the folder, scores included.** `D_training_record.json` carries the feature list, the region categories and the hyper-parameters, so a run can be re-scored *without retraining*: read `features` from the record, load `D_model.joblib` (`D_model.txt` is the same booster in LightGBM's own text format, readable with `Booster(model_file=...)`), and call `predict_proba` over the 2,568,244 validation snapshots — that reproduces 94.50% (with `courier_open_orders`) and 91.95% (without) exactly. The two intermediate validation score tables (`results/D_scores_*.parquet`, 27.9 MB together, `region_id, snapshot, order_id, score`) are committed next to the models, and the ten Test tables in `test_results/` are the exact files handed to A — so a reader can join key for key and check any number in this folder, not just trust it.
 
