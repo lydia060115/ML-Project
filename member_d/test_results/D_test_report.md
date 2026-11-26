@@ -3,6 +3,13 @@
 This is the held-out half of D's work: both frozen models are scored on A's five Test views, and
 A's own grader decides every number. Nothing here is a validation or demo number.
 
+**Naming.** Two different quantities appear below and are never interchanged. `courier_open_orders` is
+the courier's **own** open-order count at decision time - the column the `without` arm drops. *Region
+candidate volume* is the number of candidate orders competing in the same region at the same half-hour;
+no model consumes it, so a cut on it cannot re-import the dropped column. Internal names
+`with_workload` / `without_workload` and the `workload` bucket block are shorthand: the first pair means
+the column, the bucket block means the region candidate volume.
+
 ```bash
 python "code/pickup_benchmark.py" score <view> <scores.parquet> <metrics.json> --split test
 ```
@@ -41,13 +48,13 @@ python "code/pickup_benchmark.py" score <view> <scores.parquet> <metrics.json> -
 
 ## 2. Drift from clean to each simulated failure mode
 
-| View | with | without | with: clean -> view | without: clean -> view |
+| View | with (coverage) | without (coverage) | with: clean -> view | without: clean -> view |
 |---|---|---|---|---|
-| clean | 0.93% | 0.91% | +0.00 pp | +0.00 pp |
-| noise_only | 0.93% | 0.91% | -0.05 pp | +0.00 pp |
-| missing_only | 0.93% | 0.91% | -0.02 pp | +0.14 pp |
-| outage_only | 0.93% | 0.91% | -0.04 pp | -0.04 pp |
-| mixed | 0.92% | 0.91% | -0.64 pp | +0.25 pp |
+| clean | 93.04% | 90.99% | +0.00 pp | +0.00 pp |
+| noise_only | 92.99% | 90.99% | -0.05 pp | +0.00 pp |
+| missing_only | 93.02% | 91.13% | -0.02 pp | +0.14 pp |
+| outage_only | 93.00% | 90.95% | -0.04 pp | -0.04 pp |
+| mixed | 92.40% | 91.24% | -0.64 pp | +0.25 pp |
 
 The feature carries the same sign in every view; `mixed` is the hardest because it stacks all three
 failures, and there the two models separate the least (see the gap row above).
@@ -55,9 +62,11 @@ failures, and there the two models separate the least (see the gap row above).
 ## 3. Where the difference sits (K = 10, clean vs mixed)
 
 Coverage per bucket, with and without the feature. A bucket with no overdue order prints n/a;
-its alerts still exist, so it is a real bucket, only without a denominator.
+its alerts still exist, so it is a real bucket, only without a denominator. This axis is the region's
+candidate volume, not the courier's own open-order count (`courier_open_orders`, the column removed in
+the ablation); the two are different quantities and are never mixed in one table.
 
-### Workload: overdue orders already open on the courier at decision time
+### Region candidate volume: candidate orders competing in the same region in the same half-hour
 
 | Bucket | Overdue orders | with | without | gap |
 |---|---|---|---|---|
@@ -97,7 +106,7 @@ the weekly series that the grader emits is `D_test_weekly.csv`.
 | `D_{with,without}_test_{clean,noise_only,missing_only,outage_only,mixed}_scores.parquet` | Ten score tables, 2,600,831 rows x 4 columns each, in A's key order. This is what goes to A. |
 | `D_{with,without}_test_<view>_metrics.json` | A's grader output, one file per view and model, untouched. |
 | `D_test_metrics.json` | The same results summarised, plus the delta block and the metric definitions. |
-| `D_test_buckets.json` | Workload / clock / week breakdowns for every view. |
+| `D_test_buckets.json` | Region candidate volume / clock / week breakdowns for every view. |
 | `D_test_weekly.csv` | Weekly coverage and precision for every view and model. |
 | `D_test_audit.json`, `D_test_qa.json` | Verification: 10/10 files, key order, re-prediction, SHA-256, quantiles. |
 

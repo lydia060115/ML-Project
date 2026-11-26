@@ -38,11 +38,11 @@ back to B's report and C's own json before it was used.
 | Week buckets | six week groups, cohort by first eligible week | six groups, `start_inclusive` / `end_exclusive`, `known_late_first_eligible_this_week`, `known_late_coverage_by_first_eligible_week` | identical: Sunday→Saturday, half-open, order assigned to the week its first eligible snapshot falls in, last group two days | validation denominators 1,131 / 1,176 / 1,527 / 1,954 / 1,172 / 258 and coverage 99.12 / 96.09 / 96.01 / 90.28 / 94.45 / 90.31 are C's values, not approximations; on Test D_with returns C's 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76 |
 | Two-week blocks | not published | not published | three contiguous blocks that tile the 36 validation days | pure sums of C's weekly buckets (1,131+1,176 = 2,307; 1,527+1,954 = 3,481; 1,172+258 = 1,430): no extra replay, so no definition drift |
 | Clock buckets | not published; nearest analogue is the outage subgroup (14,457 snapshots, 209 late orders) | not published | five local-hour windows, order assigned by its first eligible snapshot | D-only axis, declared as such; denominators sum to 8,170 and never compared with a B or C figure |
-| Workload buckets | not published | not published | four buckets by candidates in the order's first eligible half-hour | D-only axis, declared as such; sums to 8,170; the mechanism check by `courier_open_orders` is reported separately as illustration only |
+| Region candidate volume buckets | not published | not published | four buckets by candidates in the order's first eligible half-hour | D-only axis, declared as such; sums to 8,170; the mechanism check by `courier_open_orders` is reported separately as illustration only |
 | Pool-boundary variant | not reported | `C_boundary_sensitivity.json`: drops 566 orders accepted before validation start | main numbers stay on C's **main** configuration (boundary orders included), which is why they match C's delivered digits; D did not rerun the variant | `README.md` caveat states the variant was not run |
 
 **What may be set side by side with B or C:** coverage, `known_alert_precision`, alert count and median
-lead time, on the same view and the same quota. **What may not:** the clock, workload and two-week
+lead time, on the same view and the same quota. **What may not:** the clock, region candidate volume and two-week
 numbers, because B and C publish no such cut - those are only ever compared D-with against D-without,
 inside the same cohort.
 
@@ -64,7 +64,7 @@ inside the same cohort.
    reproduced C row described in point 0.
 2. **No ETA error.** B reports MAE / RMSE and an outage subgroup because B's model is a regressor
    for pickup time. D's models are classifiers for overdue risk, where an ETA error is undefined;
-   the analogue of B's subgroup table in D is the workload / clock / week split.
+   the analogue of B's subgroup table in D is the region-candidate-volume / clock / week split.
 3. **One extra split.** The group asked D for "different time periods, different workload"; that
    split is `run_test_bucket_ablation.py` and `D_test_buckets.json`. It does not replace anything
    above - it replays A's `select_alerts` and first proves it returns A's grader's ten figures

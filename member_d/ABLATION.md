@@ -1,4 +1,6 @@
-# DS4023 Member D — Workload Ablation · Quota Control · Result Reveal
+# DS4023 Member D — `courier_open_orders` Ablation · Quota Control · Result Reveal
+
+**Naming.** `courier_open_orders` is the courier's own open-order count at decision time - the column dropped in the ablation. *Region candidate volume* is the number of candidate orders competing in the same region in the same half-hour - a business-side quantity no model consumes. Where a key name in this file or in `results/D_metrics.json` still says `workload`, `with_workload` / `without_workload` mean the column and the `workload` bucket block means the region candidate volume.
 
 This folder is member D's ablation experiment plus the pages built on it. The experiment follows A/B/C's `lade-p-sh-pickup-alert-v1` protocol, data year **2022**, and every number in the first half of this file comes from the **2022-08-20 → 2022-09-24 validation window**. The reserved test period (**2022-09-25 → 2022-11-01**) is scored separately, at the end of the file, on member A's shipped Test views.
 
@@ -87,9 +89,9 @@ Reading: the column is worth nothing in the first fortnight, worth +4.31 pp acro
 
 Reading: the gain is not uniform. In the light first two weeks the column is **neutral** (accuracy costs nothing, but it buys nothing either); from 2022-09-03 it becomes positive and peaks in the busiest week (09-10..09-16, the largest denominator, 1,954 orders) and on the final day. That matches the mechanism: `courier_open_orders` only carries information when the courier is actually short of capacity. All three quotas (K=5, 10, 20) are stored in `D_metrics.json` → `weekly.buckets`; at K=5 the busiest week reads 72.52% vs 64.84% (+7.68 pp).
 
-## Workload split (K = 10) — the gain is conditional on congestion
+## Region candidate volume split (K = 10) — the gain is conditional on congestion
 
-The weekly table answers *when* the column pays off. This table answers *under what load*. Workload is the number of open candidate orders in that region at that half-hour: a business-side quantity that **no model consumes and that is not the column removed in the ablation**, so splitting by it does not re-import the dropped feature. Each order is attributed to the workload of the half-hour in which it first entered the pool, exactly as in the weekly table: numerator and denominator always cover the same orders, and the four denominators add up to 7,218.
+The weekly table answers *when* the column pays off. This table answers *under what load*. Region candidate volume is the number of candidate orders competing in that region at that half-hour: a business-side quantity that **no model consumes and that is not the column removed in the ablation** (`courier_open_orders`, the courier's own open-order count, is a different quantity), so splitting by it does not re-import the dropped feature. Each order is attributed to the candidate volume of the half-hour in which it first entered the pool, exactly as in the weekly table: numerator and denominator always cover the same orders, and the four denominators add up to 7,218.
 
 | Open orders in the half-hour | Half-hours | Overdue orders | with feature | without feature | Δ |
 |---|---:|---:|---:|---:|---:|
@@ -98,7 +100,7 @@ The weekly table answers *when* the column pays off. This table answers *under w
 | 51–100 | 7,939 | 2,116 | 98.58% | 99.91% | −1.32 pp |
 | 101+ | 7,149 | 3,777 | 90.34% | 84.67% | **+5.67 pp** |
 
-The same split at the other quotas (`D_metrics.json` → `workload.buckets`):
+The same split at the other quotas (`D_metrics.json` → `workload` block → `buckets`):
 
 | Open orders | Δ at K=5 | Δ at K=10 | Δ at K=20 |
 |---|---:|---:|---:|
@@ -112,7 +114,7 @@ Two facts follow, and both belong in the report:
 1. **Almost nothing outside congestion.** Where the half-hour holds no more orders than the quota can follow, both models identify *every* overdue order (100.00% each) — there is nothing left to discriminate, so the column cannot help. In the 21–100 range the with-feature model is *very slightly worse* (−2 and −28 hits at K=10, −77 and −16 at K=5). The plausible mechanism is that the column pulls rank toward regions whose couriers are loaded but whose orders are not in fact going to be late; the cost is a few dozen orders, i.e. small but consistent in sign.
 2. **The whole net gain comes from the crowded end.** At K=10 the 101+ bucket contributes +214 hits while the other three buckets together contribute −30: the headline +184 is entirely earned where the region genuinely cannot keep up. At K=5 the same bucket earns +374 against −93 elsewhere.
 
-**Boundary check.** The edges above are a business choice, so `D_metrics.json` → `workload.boundary_sensitivity` recomputes the split under coarser, finer and data-driven edges. Only the grouping changes — the two rankings are untouched:
+**Boundary check.** The edges above are a business choice, so `D_metrics.json` → `workload` block → `boundary_sensitivity` recomputes the split under coarser, finer and data-driven edges. Only the grouping changes — the two rankings are untouched:
 
 | Scheme (K=10) | smallest bucket | middle | middle | largest |
 |---|---:|---:|---:|---:|
@@ -163,8 +165,8 @@ Two rounding notes: K=20 coverage 7,183 / 7,218 = 99.52% where C's README record
 2. **At K=10 the feature strictly dominates:** with it back, 184 more overdue orders found, 1,167 fewer alerts sent, and 30 more minutes of lead time. Coverage, alert cost and timeliness all improve together — there is no "more alerts for more coverage" trade-off.
 3. **It is worth more than a better model:** at the same quota the column is worth 2.55 pp, whereas switching C for B's ETA regression is worth 1.04 pp (94.50% → 95.54%) and costs 10,365 extra alerts.
 4. **The gain is concentrated in the busiest days:** neutral in the light first two weeks (−0.09 pp), +3.62 pp over the last two weeks, peaking at +5.53 pp in the week with the largest overdue count. This is a conditional gain, and the report must state it that way.
-5. **It is also concentrated in the busiest half-hours, and the plane is steeper there.** Split by workload, the column is worth nothing where the pool fits inside the quota (+0.00 pp on 431 overdue orders), roughly nothing in the 21–100 range (−0.22 and −1.32 pp), and +5.67 pp where the half-hour holds more than 100 open orders (3,777 overdue orders) — that single bucket supplies the entire net +184. At the extreme courier load (more than 30 open orders) the gap reaches +22.52 pp. The correct claim is therefore **conditional and convex in congestion**, not a flat 2.55 pp everywhere; the report must also note the small, consistently negative cost outside the congested regime rather than hide it.
-6. **The effect has a boundary:** at K=20 it is essentially nil in every workload bucket except the most crowded (+1.03 pp), so the feature addresses information scarcity in the most urgent hours.
+5. **It is also concentrated in the busiest half-hours, and the plane is steeper there.** Split by region candidate volume, the column is worth nothing where the pool fits inside the quota (+0.00 pp on 431 overdue orders), roughly nothing in the 21–100 range (−0.22 and −1.32 pp), and +5.67 pp where the half-hour holds more than 100 open orders (3,777 overdue orders) — that single bucket supplies the entire net +184. At the extreme courier load (more than 30 open orders) the gap reaches +22.52 pp. The correct claim is therefore **conditional and convex in congestion**, not a flat 2.55 pp everywhere; the report must also note the small, consistently negative cost outside the congested regime rather than hide it.
+6. **The effect has a boundary:** at K=20 it is essentially nil in every region-candidate-volume bucket except the most crowded (+1.03 pp), so the feature addresses information scarcity in the most urgent hours.
 7. Scope: **C's binary classifier only.** The effect is not extrapolated to A's rankers or B's regressor as a main claim.
 
 ## Supplementary experiment (same ablation on ETA regression, labelled supplementary)
@@ -219,7 +221,7 @@ python run_test_ablation.py `
 
 `--views clean` runs a single view; the default runs all five. The script writes the ten four-column score tables (`submissions/D_{with,without}_test_<view>_scores.parquet`), the ten grader outputs (`metrics/...`), and `summary.json`. Nothing in the script is machine-specific: every folder above is an argument.
 
-### Where the gain sits on Test: workload, clock, week
+### Where the gain sits on Test: region candidate volume, clock, week
 
 The group's comment on D's part was "add the ablation over different time periods and different
 workloads". Both are now done on the Test window, not on validation: `run_test_bucket_ablation.py`
@@ -231,7 +233,7 @@ ten figures identical to the metrics files, and D_with's weekly rows reproduce A
 digit for digit (94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76). So the attribution below sits on
 exactly the replay the official numbers come from.
 
-**By workload** - bucket = candidates in the order's first eligible region half-hour; coverage %, K=10:
+**By region candidate volume** - bucket = candidates in the order's first eligible region half-hour (not the courier's own open-order count); coverage %, K=10:
 
 | bucket | known late | clean | noise | missing | outage | mixed |
 |---|---|---|---|---|---|---|
@@ -283,7 +285,7 @@ Five of six weeks are positive; the 10-23 week is flat at -0.09 pp (-2 hits) - n
 the claim, but the honest statement is "positive in five weeks, level in one", not "positive
 everywhere". The loader week (10-30) has only two days and 165 orders, so it carries little weight.
 
-All three tables (workload, clock, week) are printed on the page and stored in
+All three tables (region candidate volume, clock, week) are printed on the page and stored in
 `test_results/D_test_buckets.json`, which holds every bucket for all five views and both models, plus each
 bucket's `alerts_issued` so a bucket's volume cost is visible next to its coverage.
 
@@ -305,7 +307,7 @@ The versions this was last run with: Python 3.13.5, pandas 2.2.3, lightgbm 4.7.0
 
 - Main table on validation, held-out check on Test. The Test views are A's shipped `DS4023_test_A` folders, not a pool D cut for itself.
 - The ablation is run on C's classifier alone; A's rankers and B's regressor serve as supplementary checks, not as the main claim.
-- **No candidate-pool boundary-sensitivity analysis.** The main experiment keeps A's unified candidate pool, which retains 566 orders accepted before 2022-08-20 and still pending at the boundary (absent from the training set). C's `C_boundary_sensitivity.json` repeats the replay without them; I did not. (This is a different question from the workload cut-point check above, which *is* done.)
+- **No candidate-pool boundary-sensitivity analysis.** The main experiment keeps A's unified candidate pool, which retains 566 orders accepted before 2022-08-20 and still pending at the boundary (absent from the training set). C's `C_boundary_sensitivity.json` repeats the replay without them; I did not. (This is a different question from the region-candidate-volume cut-point check above, which *is* done.)
 - Historical replay measures early *identification* only. It cannot show that the alerts actually prevented overdue pickups; proving that needs an intervention experiment.
 - **This folder is not self-contained for re-running.** It ships D's models, scores and metrics, but not A's parquet tables nor C's `train_classifier.py`; those must be supplied through `--a-dir` and `--c-dir`. The Test run also needs A's `DS4023_test_A` (its five view folders plus `code/pickup_benchmark.py`). The demo page, by contrast, opens with no external data at all.
 - Every deliverable is in English and no file in this folder contains CJK characters: script comments, console logs, the text inside the json files, the UI, the READMEs. Folders arrive as command-line arguments rather than as hard-coded paths. (The Chinese working copies `README_zh.md` and `combined_demo_zh.html` were kept out of the delivered zip.)
@@ -314,24 +316,24 @@ The versions this was last run with: Python 3.13.5, pandas 2.2.3, lightgbm 4.7.0
 
 | File | Contents | Size |
 |---|---|---|
-| `run_c_ablation.py` | Main experiment: two trainings + scoring + replay + weekly buckets + workload buckets + boundary sensitivity + metrics | 25,455 B |
+| `run_c_ablation.py` | Main experiment: two trainings + scoring + replay + weekly buckets + region-candidate-volume buckets + boundary sensitivity + metrics | 25,455 B |
 | `run_eta_ablation.py` | Supplementary experiment (ETA regression) | 6,736 B |
 | `run_test_ablation.py` | Held-out run: scores both frozen models on A's five Test views and grades them with A's `pickup_benchmark.py --split test` | 7,195 B |
 | `verify_test_submission.py` | Audit of the ten score tables: interface, key order, 1,000-row re-prediction, SHA-256, quantiles | 8,080 B |
-| `run_test_bucket_ablation.py` | Test-window bucket ablation: A's replay, hits attributed by workload / clock / first eligible week | 9,531 B |
-| `results/D_metrics.json` | Main result: both runs × three quotas × seven fields, C's replay, deltas, metric definitions, **weekly buckets, two-week windows, workload buckets (K=5/10/20), the mechanism check and the workload boundary sensitivity**, parameters, features, split, replay rule | 52,763 B |
+| `run_test_bucket_ablation.py` | Test-window bucket ablation: A's replay, hits attributed by region candidate volume / clock / first eligible week | 9,531 B |
+| `results/D_metrics.json` | Main result: both runs × three quotas × seven fields, C's replay, deltas, metric definitions, **weekly buckets, two-week windows, region-candidate-volume buckets (K=5/10/20), the mechanism check and the region-candidate-volume boundary sensitivity**, parameters, features, split, replay rule | 52,763 B |
 | `results/D_two_week.json` | Two-week comparison for all three quotas: three contiguous blocks that tile the 36 validation days, plus the stored first-two-weeks / last-two-weeks pair | 5,355 B |
 | `results/D_supplemental_eta.json` | Supplementary numbers and B's replay | 2,684 B |
 | `test_results/D_test_metrics.json` | Held-out result: five Test views × both models × K=5/10/20, B0's and C's published rows, per-view deltas, weekly bucket blocks | 115,365 B |
 | `test_results/D_test_weekly.csv` | The 180 weekly records behind the same numbers, one row per view / model / quota / week | 14,496 B |
 | `test_results/D_test_audit.json` | Per-file SHA-256, key order, re-prediction residual, score quantiles; model and input hashes | 11,408 B |
 | `test_results/D_test_qa.json` | Pass/fail summary of the ten checks (10 files, 30 summaries, 180 weekly records, no failures) | 251 B |
-| `test_results/D_test_buckets.json` | Test-window bucket ablation: workload four buckets, clock five buckets and first-eligible weeks × five views × both models, with gaps and alert volume per bucket | 45,345 B |
+| `test_results/D_test_buckets.json` | Test-window bucket ablation: region-candidate-volume four buckets, clock five buckets and first-eligible weeks × five views × both models, with gaps and alert volume per bucket | 45,345 B |
 | `results/D_scores_with_workload.parquet` | 2,568,244 rows × 4 columns (with-feature scores) | 17,548,578 B |
 | `results/D_scores_without_workload.parquet` | Same (without-feature scores) | 11,671,324 B |
 | `test_results/D_{with,without}_test_{clean,noise_only,missing_only,outage_only,mixed}_scores.parquet` | Ten score tables handed to A: 2,600,831 rows × 4 columns each, keys in A's order (21.2 MB each for the with-model, 11.5-12.2 MB for the without-model) | 139,045,000 B |
 | `test_results/D_{with,without}_test_<view>_metrics.json` | A's grader output for each view and each model, untouched (ten files) | ~5,000 B each |
-| `test_results/D_test_report.md` | Read-me-first summary of the Test half: five-view table, clean-to-view drift, workload / clock / week bucket tables, reproduce commands | 5,806 B |
+| `test_results/D_test_report.md` | Read-me-first summary of the Test half: five-view table, clean-to-view drift, region-candidate-volume / clock / week bucket tables, reproduce commands | 5,806 B |
 | `results/model_with_workload/D_model.txt` / `D_model.joblib` | LightGBM text format / joblib model, 7 features | 844,845 / 846,950 B |
 | `results/model_with_workload/D_training_record.json` | Feature list, 30 region categories, hyper-parameters, row counts | 1,961 B |
 | `results/model_without_workload/D_model.txt` / `D_model.joblib` | Same, 6 features | 843,774 / 845,878 B |
@@ -347,4 +349,4 @@ Both models were produced by C's `train_classifier.py` (original filenames `C_mo
 4. To verify without retraining: `joblib.load("D_model.joblib")`, read `features` from `D_training_record.json`, run `predict_proba` over the snapshot table — that returns 94.50% and 91.95%.
 5. For the held-out run: `run_test_ablation.py` with the arguments listed under "Independent Test set". Both models ship with the folder, so this needs no training - only A's `DS4023_test_A` folder (five views plus `code/`).
 6. To audit what came out: `python verify_test_submission.py --a-dir "<A folder>" --score-dir "<the --out folder from step 5>" --model-dir "results" --out "test_results"`. It rewrites `test_results/D_test_audit.json` and `test_results/D_test_qa.json`, and prints one line per score file; the expected ending is `QA passed: True`.
-7. For the workload / clock / week split on Test: `python run_test_bucket_ablation.py --a-dir "<A folder>" --score-dir "<the --out folder from step 5>" --out "test_results"`. It rewrites `test_results/D_test_buckets.json` and prints the clean-view check, which must read 7,601 hits and 93.04% for D_with.
+7. For the region-candidate-volume / clock / week split on Test: `python run_test_bucket_ablation.py --a-dir "<A folder>" --score-dir "<the --out folder from step 5>" --out "test_results"`. It rewrites `test_results/D_test_buckets.json` and prints the clean-view check, which must read 7,601 hits and 93.04% for D_with.

@@ -485,7 +485,7 @@
     }
   },
   "workload": {
-    "definition": "Each order is attributed to the workload of the half-hour (region, snapshot) in which it first entered the candidate pool, so the numerator and the denominator always cover the same orders. Workload = number of open candidate orders in that region at that moment: a business-side quantity that no model consumes and that is NOT the feature removed in the ablation. Buckets 1-20 / 21-50 / 51-100 / 101+. 'rounds' is the number of half-hour rounds whose pool size falls in that bucket. delta_pp = with_workload minus without_workload.",
+    "definition": "Each order is attributed to the region candidate volume of the half-hour (region, snapshot) in which it first entered the candidate pool, so the numerator and the denominator always cover the same orders. Region candidate volume = number of candidate orders competing in that region at that moment: a business-side quantity that no model consumes and that is NOT the feature removed in the ablation (the courier's own open-order count, courier_open_orders, is a different quantity). Buckets 1-20 / 21-50 / 51-100 / 101+. 'rounds' is the number of half-hour rounds whose pool size falls in that bucket. delta_pp = with_workload minus without_workload, i.e. with minus without the column courier_open_orders.",
     "note": "The buckets partition the same 7,218 known-outcome late orders, so each row is a slice of the overall result, not an independent experiment. Rows with a small denominator are marked by their known_late_orders value and should not be over-read.",
     "buckets": {
       "5": [
@@ -843,7 +843,7 @@
       }
     },
     "boundary_sensitivity": {
-      "note": "The workload split recomputed under coarser, finer and data-driven edges. Only the grouping changes: both rankings are identical to the ones behind the main table, and every scheme partitions the same 7,218 known-outcome late orders.",
+      "note": "The region-candidate-volume split recomputed under coarser, finer and data-driven edges. Only the grouping changes: both rankings are identical to the ones behind the main table, and every scheme partitions the same 7,218 known-outcome late orders.",
       "buckets": {
         "5": {
           "primary 20/50/100": [
@@ -1464,6 +1464,7 @@
           ]
         }
       }
-    }
+    },
+    "namespace_note": "The JSON key that holds this block is still named 'workload', and the row keys 'with_workload_*' / 'without_workload_*' mean with / without the column courier_open_orders. The block itself is the region candidate volume."
   }
 }

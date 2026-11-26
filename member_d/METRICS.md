@@ -56,7 +56,7 @@ Worked example, K=10, with `courier_open_orders`: 6,821 hits over 172,774 alerts
 the hits only, not over all alerts. It is a median, not a mean, and it is never averaged across
 quotas.
 
-## 6. Sub-windows: weeks, workload, clock
+## 6. Sub-windows: weeks, region candidate volume, clock
 
 - **Week**: an order belongs to the week its **first eligible snapshot** falls in, six buckets of
   seven days, Sunday to Saturday, half-open (`[start_inclusive, end_exclusive)`), last group two days
@@ -67,10 +67,12 @@ quotas.
   `known_late_first_eligible_this_week`, `known_late_coverage_by_first_eligible_week`): D's validation
   buckets return C's six denominators and coverage exactly, and on Test D_with returns C's six
   published values.
-- **Workload**: the bucket is the number of candidates in the order's first eligible region
-  half-hour, cut at **20 / 50 / 100** (`1-20 / 21-50 / 51-100 / 101+`). Cut-point sensitivity is
+- **Region candidate volume**: the bucket is the number of candidate orders competing in the order's
+  first eligible region half-hour, cut at **20 / 50 / 100** (`1-20 / 21-50 / 51-100 / 101+`). This is
+  **not** the courier's own open-order count (`courier_open_orders`, the column ablated): that is a
+  per-courier quantity, the bucket is a per-region one, and the two never share a table. Cut-point sensitivity is
   checked at 10/30/60 and 15/40/80; the conclusion does not depend on the cut. This axis is D's own
-  extension - B and C publish no workload cut, so its numbers are only ever compared within D.
+  extension - B and C publish no such cut, so its numbers are only ever compared within D.
 - **Clock**: local hour (+8 h, since snapshots are UTC) of the order's first eligible snapshot,
   cut at 22 / 06 / 10 / 14 / 18. Also D's own extension, declared as such.
 

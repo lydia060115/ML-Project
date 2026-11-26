@@ -92,8 +92,8 @@ oid = val.order_id.to_numpy(); rem = val.remaining.to_numpy()
 change = np.flatnonzero((reg[1:] != reg[:-1]) | (snap[1:] != snap[:-1])) + 1
 starts = np.insert(change, 0, 0); ends = np.append(change, len(val))
 
-# ---------- workload: how many open candidate orders sat in each half-hour ----------
-# A "round" is one (region, half-hour snapshot) block. Its workload is the number of
+# ---------- region candidate volume: how many candidate orders sat in each half-hour ----------
+# A "round" is one (region, half-hour snapshot) block. Its candidate volume is the number of
 # open candidate orders in that block. courier_open_orders itself is a per-order figure
 # (the load carried by the courier holding that order), so it takes 2-5 distinct values
 # inside a round and is attributed per order rather than per round.
@@ -419,10 +419,11 @@ payload = dict(
         two_week_windows=two_week,
     ),
     workload=dict(
-        definition="Each order is attributed to the workload of the half-hour (region, snapshot) in which it first "
+        definition="Each order is attributed to the region candidate volume of the half-hour (region, snapshot) in which it first "
                    "entered the candidate pool, so the numerator and the denominator always cover the same orders. "
-                   "Workload = number of open candidate orders in that region at that moment: a business-side "
-                   "quantity that no model consumes and that is NOT the feature removed in the ablation. "
+                   "Region candidate volume = number of candidate orders competing in that region at that moment: a business-side "
+                   "quantity that no model consumes and that is NOT the feature removed in the ablation (the courier's own "
+                   "open-order count, courier_open_orders, is a different quantity). "
                    "Buckets 1-20 / 21-50 / 51-100 / 101+. 'rounds' is the number of half-hour rounds whose pool "
                    "size falls in that bucket. delta_pp = with_workload minus without_workload.",
         note="The buckets partition the same 7,218 known-outcome late orders, so each row is a slice of the overall "
@@ -438,7 +439,7 @@ payload = dict(
             buckets=crowd,
         ),
         boundary_sensitivity=dict(
-            note="The workload split recomputed under coarser, finer and data-driven edges. Only the grouping "
+            note="The region-candidate-volume split recomputed under coarser, finer and data-driven edges. Only the grouping "
                  "changes: both rankings are identical to the ones behind the main table, and every scheme "
                  "partitions the same 7,218 known-outcome late orders.",
             buckets=sensitivity,

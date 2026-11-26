@@ -2,7 +2,7 @@
 (function () {
   const budgets = [5, 10, 20];
   const colors = { EDF: '#8b95a6', Logistic: '#6d91c2', ETA: '#f59f45', C: '#27b29b', C_NO_WL: '#ef6a52' };
-  const LABELS = { C: 'C · LightGBM classifier (with workload)', C_NO_WL: 'D · LightGBM classifier (no workload)' };
+  const LABELS = { C: 'C · LightGBM classifier (with courier_open_orders)', C_NO_WL: 'D · LightGBM classifier (without courier_open_orders)' };
   const number = new Intl.NumberFormat('zh-CN');
   const pct = (value) => (value * 100).toFixed(2) + '%';
 
@@ -10,8 +10,8 @@
   var MODELS = [
     { id: 'A', label: 'A · Logistic regression', short: 'A', title: 'A', col: 'Overdue prob.', curve: 'Logistic' },
     { id: 'B', label: 'B · LightGBM ETA regression', short: 'B', title: 'B', col: 'Expected overshoot', curve: 'ETA' },
-    { id: 'C', label: 'C · LightGBM classifier (with workload)', short: 'C', title: 'C', col: 'Overdue prob.', curve: 'C' },
-    { id: 'D', label: 'D · LightGBM classifier (no workload)', short: 'D', title: 'D', col: 'Overdue prob.', curve: 'C_NO_WL' }
+    { id: 'C', label: 'C · LightGBM classifier (with courier_open_orders)', short: 'C', title: 'C', col: 'Overdue prob.', curve: 'C' },
+    { id: 'D', label: 'D · LightGBM classifier (without courier_open_orders)', short: 'D', title: 'D', col: 'Overdue prob.', curve: 'C_NO_WL' }
   ];
   var MODEL_COLOR = { A: '#6d91c2', B: '#f59f45', C: '#27b29b', D: '#ef6a52' };
 

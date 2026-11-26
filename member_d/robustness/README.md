@@ -1,4 +1,4 @@
-# Robustness: does the workload feature survive corrupted telemetry, and can retraining recover it?
+# Robustness: does `courier_open_orders` survive corrupted telemetry, and can retraining recover it?
 
 This folder is a separate experiment from `results/` and `test_results/`. It answers one question that
 the five Test views cannot answer on their own: if the two telemetry inputs are noisy, partially
@@ -8,16 +8,30 @@ fix? The layout follows member C's `robustness/` folder so the two can be read s
 Only the validation period (2022-08-20 -> 2022-09-24) is used for the four-cell design. The Test views
 are used afterwards, with the retrained models, exactly as C did it.
 
+**Naming.** Two different quantities appear below and are never interchanged. `courier_open_orders` is
+the courier's **own** open-order count at decision time - the column the `without` arm drops. *Region
+candidate volume* is the number of candidate orders competing in the same region at the same half-hour;
+no model consumes it, so a cut on it cannot re-import the dropped column. Internal names
+`with_workload` / `without_workload` and the `workload` bucket block are shorthand: the first pair means
+the column, the bucket block means the region candidate volume.
+
 ## 1. Inputs
 
 | | |
 |---|---|
 | Clean bundle | `train_snapshots.parquet` (5,453,640 rows), `validation_snapshots.parquet` (2,568,244 rows), `validation_outcomes.parquet` |
 | Corrupted bundle | `pickup_corrupted_v1`: same keys, same rows, same labels; only `waiting` and `courier_open_orders` are perturbed |
-| Corruption | 2% noise (sd 5 min) per input, 10% missing per input, 10% of courier workdays carrying a 60-minute outage on both inputs, seed 20261124 |
+| Corruption | noise on **20% of rows per input** (`noise_rate` 0.2 and `workload_noise_fraction` 0.2: Gaussian sd 5 min for `waiting`, a shared rounded count error with sd max(1, 0.2 x count) for `courier_open_orders`), 10% missing per input, a 60-minute outage on 10% of courier workdays hitting both inputs, seed 20261124 |
 | Labels used for training | `late` only; the corruption flags, windows and examples are audit material and never enter the model |
-| Training rows corrupt | 575,219 (`waiting`) / 577,591 (`courier_open_orders`) |
-| Training rows corrupt (validation) | 269,117 / 265,385 |
+| Rows set to missing (train) | 575,219 (`waiting`) / 577,591 (`courier_open_orders`) |
+| Rows set to missing (validation) | 269,117 (10.5%) / 265,385 (10.3%) |
+| Rows carrying visible noise (validation) | 454,689 `waiting` (17.7%) / 355,805 `courier_open_orders` (13.9%) |
+| Rows inside an outage window (validation) | 13,552 rows, in 1,821 courier-day windows of 60 minutes |
+
+The 20% density and the 17.7% visible share differ for two reasons: a row that is afterwards set to missing
+or falls inside an outage block is no longer a visibly noisy row, and for the integer `courier_open_orders`
+a perturbation that rounds back to the same count leaves no visible change.
+`pickup_corrupted_v1/corruption_manifest.json` is the authority for every count in this table.
 
 Key checks run before anything else: the clean and corrupted views have identical candidate counts,
 identical `region_id` / `snapshot` / `order_id`, and identical `remaining`. So the only thing that
@@ -69,12 +83,19 @@ overdue orders found, 247 more alerts). Retraining on corrupted data gives back 
 baseline. The same retrained model is also **0.25 pp better** on clean validation than the shipped
 one (94.75%), so the recovery is not paid for by a clean-input regression.
 
-**Without the feature.** Corruption costs almost nothing: **0.12 pp** (91.95% -> 91.83%, 9 orders),
-because there is no telemetry column left for the corruption to reach. And here retraining does **not**
-help: the retrained model on corrupted input lands at **91.59%**, i.e. 0.24 pp *below* the shipped
-model on the same input. This is the cleanest way to state what the feature does: it is simultaneously
-the part of the model that corruption can damage and the only part where retraining on corrupted data
-can repair the damage.
+**Without the feature.** This control is *not* a clean input: the `without` arm still reads the corrupted
+`waiting` column, and only `courier_open_orders` is dropped from its feature list. The 0.12 pp drop
+(91.95% -> 91.83%, 9 orders) is therefore what corruption can still do through `waiting` alone - small,
+but not zero. Retraining does **not** help here either: on corrupted input it lands at **91.59%**, i.e.
+0.24 pp *below* the shipped model on the same input. Read against the cell above, the feature is the
+channel corruption damages most and the only channel retraining can repair, while the `waiting` channel
+is barely damaged and not repaired at all.
+
+**What this grid cannot say.** The four cells vary training data and evaluation data together, so they
+attribute the loss to *the pair of telemetry columns*, not to one column. A `waiting`-only view and an
+`courier_open_orders`-only view on the same frozen models are a separate experiment and are not claimed
+here; until that is run, the 0.89 pp and the Test difference between the shipped and retrained models
+remain joint figures for the two columns.
 
 **One honest anomaly.** Without the feature, K=20 corrupted coverage is 99.03% against 98.97% clean,
 i.e. +0.06 pp in the "wrong" direction. At that quota the replayed alerts differ by only ~4,600 rows

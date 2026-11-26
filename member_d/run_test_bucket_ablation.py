@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Where on the Test window does the courier_open_orders gain sit: by workload and by clock.
+"""Where on the Test window does the courier_open_orders gain sit: by region candidate volume and by clock.
 
 The main Test table (five views x two models x three quotas) comes out of A's grader. This script
 answers the follow-up the group asked D for - "different time periods, different workload" - on the
@@ -8,8 +8,9 @@ same Test data, with no retraining.
 Replay is A's own: `pickup_pilot.select_alerts` (per region half-hour, budget slots, one alert per
 order per strategy). What this script adds is attribution:
 
-- workload: candidates in the order's first eligible region half-hour, cut at 20 / 50 / 100, the
-  same cuts as the validation workload table;
+- region candidate volume: candidates in the order's first eligible region half-hour (not the courier's own
+  open-order count), cut at 20 / 50 / 100, the
+  same cuts as the validation region-candidate-volume table;
 - clock: local hour of that first eligible snapshot (snapshot is UTC, so +8 h), cut into
   night 22-06 / morning 06-10 / midday 10-14 / afternoon 14-18 / evening 18-22;
 - week: first eligible week, six buckets, which also reproduces A's weekly numbers and is the

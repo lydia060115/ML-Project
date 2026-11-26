@@ -161,7 +161,7 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
   <main id="c-root"></main>
 
   
-  <div class="divider">D · Workload ablation (same model, one feature dropped: courier_open_orders)</div>
+  <div class="divider">D · `courier_open_orders` ablation (same model, one feature dropped)</div>
   <div class="abl">
     <div class="abl-head">
       <div>
@@ -178,12 +178,13 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
       <th>Alerts sent<br><small>with → without</small></th></tr></thead>
       <tbody><tr><td class='k'>K=5</td><td><b>77.94%</b> <span class='ar'>→</span> <b class='neg'>74.05%</b><br><em>−3.89 pp</em></td><td><b>5.20%</b> <span class='ar'>→</span> <b class='neg'>4.94%</b><br><em>−0.26 pp</em></td><td><b>120 min</b> <span class='ar'>→</span> <b class='neg'>90 min</b><br><em>−30 min</em></td><td><b>5,626</b> <span class='ar'>→</span> <b class='neg'>5,345</b><br><em>−281 orders</em></td><td><b>108,844</b> <span class='ar'>→</span> <b class='neg'>108,695</b><br><em>−149 alerts</em></td></tr><tr><td class='k'>K=10</td><td><b>94.50%</b> <span class='ar'>→</span> <b class='neg'>91.95%</b><br><em>−2.55 pp</em></td><td><b>3.95%</b> <span class='ar'>→</span> <b class='neg'>3.82%</b><br><em>−0.13 pp</em></td><td><b>150 min</b> <span class='ar'>→</span> <b class='neg'>120 min</b><br><em>−30 min</em></td><td><b>6,821</b> <span class='ar'>→</span> <b class='neg'>6,637</b><br><em>−184 orders</em></td><td><b>173,334</b> <span class='ar'>→</span> <b class='neg'>174,501</b><br><em>+1,167 alerts</em></td></tr><tr><td class='k'>K=20</td><td><b>99.52%</b> <span class='ar'>→</span> <b class='neg'>98.97%</b><br><em>−0.55 pp</em></td><td><b>2.95%</b> <span class='ar'>→</span> <b class='neg'>2.90%</b><br><em>−0.05 pp</em></td><td><b>180 min</b> <span class='ar'>→</span> <b class='neg'>150 min</b><br><em>−30 min</em></td><td><b>7,183</b> <span class='ar'>→</span> <b class='neg'>7,144</b><br><em>−39 orders</em></td><td><b>243,923</b> <span class='ar'>→</span> <b class='neg'>246,846</b><br><em>+2,923 alerts</em></td></tr></tbody>
     </table>
-    <h3 class="abl-h3">Where in the workload the gain actually sits (K = 10)</h3>
-    <p class="abl-sub">Workload = number of open candidate orders in that region at that half-hour — a business
-    quantity no model consumes, and not the column dropped here. Each order is attributed to the half-hour in
+    <h3 class="abl-h3">Where in the region's competition the gain actually sits (K = 10)</h3>
+    <p class="abl-sub">Region candidate volume = number of candidate orders competing in that region at that half-hour — a business
+    quantity no model consumes, and not the column dropped here (the courier's own open-order count is
+    <code>courier_open_orders</code>, a different quantity). Each order is attributed to the half-hour in
     which it first entered the pool, so the four denominators add up to 7,218.</p>
     <table class="abl-table wl">
-      <thead><tr><th>Open orders<br><small>in the half-hour</small></th><th>Half-hours<br><small>in this bucket</small></th>
+      <thead><tr><th>Candidates<br><small>in the half-hour</small></th><th>Half-hours<br><small>in this bucket</small></th>
       <th>Overdue orders<br><small>denominator</small></th><th>with</th><th>without</th><th>Δ coverage</th></tr></thead>
       <tbody><tr><td class='k'>1–20</td><td>22,917</td><td>431</td><td>100.00%</td><td>100.00%</td><td><b class=''>+0.00 pp</b></td></tr><tr><td class='k'>21–50</td><td>12,672</td><td>894</td><td>99.78%</td><td>100.00%</td><td><b class='neg'>−0.22 pp</b></td></tr><tr><td class='k'>51–100</td><td>7,939</td><td>2,116</td><td>98.58%</td><td>99.91%</td><td><b class='neg'>−1.32 pp</b></td></tr><tr><td class='k'>101+</td><td>7,149</td><td>3,777</td><td>90.34%</td><td>84.67%</td><td><b class='pos'>+5.67 pp</b></td></tr></tbody>
     </table>
@@ -217,8 +218,8 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
     <p class="abl-source">Alert precision here = overdue hits ÷ alerts whose outcome is known — the same denominator as A and B
     (the 560 unknown-outcome alerts are excluded). Counting those would read 5.17% / 3.94% / 2.94% instead of 5.20% / 3.95% / 2.95%;
     that supplementary ratio is stored only in D_metrics.json, never called precision.</p>
-    <p class="abl-source">Workload split: the same shape reappears under coarser, finer and quartile-based cut-points (check stored in
-    D_metrics.json → workload.boundary_sensitivity); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
+    <p class="abl-source">Region candidate volume split: the same shape reappears under coarser, finer and quartile-based cut-points (check stored in
+    D_metrics.json → the workload block → boundary_sensitivity); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
     reported only as a mechanism illustration because that split is self-referential.</p>
   </div>
 
@@ -265,7 +266,7 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
     test_results/D_test_metrics.json.</p>
 
     <table class="abl-table wl">
-      <thead><tr><th>Where it sits · workload<br><small>candidates in the order's first half-hour</small></th>
+      <thead><tr><th>Where it sits · region candidate volume<br><small>candidates in the order's first half-hour</small></th>
       <th>known late</th><th>with</th><th>without</th><th>gap clean</th><th>gap mixed</th></tr></thead>
       <tbody><tr><td class='k'>1-20<small></small></td><td>487</td><td>100.00%</td><td>100.00%</td><td><b class=''>+0.00 pp</b></td><td><b class=''>+0.00 pp</b></td></tr><tr><td class='k'>21-50<small></small></td><td>1,262</td><td>99.76%</td><td>100.00%</td><td><b class='neg'>-0.24 pp</b></td><td><b class='neg'>-0.40 pp</b></td></tr><tr><td class='k'>51-100<small></small></td><td>1,868</td><td>98.18%</td><td>99.63%</td><td><b class='neg'>-1.45 pp</b></td><td><b class='neg'>-2.30 pp</b></td></tr><tr><td class='k'>101+<small> crowded</small></td><td>4,553</td><td>88.32%</td><td>83.99%</td><td><b class='pos'>+4.33 pp</b></td><td><b class='pos'>+3.14 pp</b></td></tr></tbody>
     </table>
@@ -289,7 +290,7 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
     <p class="abl-source">Bucket definitions follow C's, not D's own: the week axis uses C's six week groups
     (<code>start_inclusive</code> / <code>end_exclusive</code>, Sunday to Saturday, last group two days) and attributes each
     order to the week its first eligible snapshot falls in - the same fields as <code>C_metrics.json</code>, and
-    D_with reproduces C's six published values 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76. The clock and workload axes
+    D_with reproduces C's six published values 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76. The clock and region-candidate-volume axes
     are D's declared extension for the "different time periods / different workload" item: same orders, same replay,
     same denominators, never compared with a B or C number because neither publishes these two cuts.</p>
 
@@ -338,7 +339,7 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
 (function () {
   const budgets = [5, 10, 20];
   const colors = { EDF: '#8b95a6', Logistic: '#6d91c2', ETA: '#f59f45', C: '#27b29b', C_NO_WL: '#ef6a52' };
-  const LABELS = { C: 'C · LightGBM classifier (with workload)', C_NO_WL: 'D · LightGBM classifier (no workload)' };
+  const LABELS = { C: 'C · LightGBM classifier (with courier_open_orders)', C_NO_WL: 'D · LightGBM classifier (without courier_open_orders)' };
   const number = new Intl.NumberFormat('zh-CN');
   const pct = (value) => (value * 100).toFixed(2) + '%';
 
@@ -346,8 +347,8 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
   var MODELS = [
     { id: 'A', label: 'A · Logistic regression', short: 'A', title: 'A', col: 'Overdue prob.', curve: 'Logistic' },
     { id: 'B', label: 'B · LightGBM ETA regression', short: 'B', title: 'B', col: 'Expected overshoot', curve: 'ETA' },
-    { id: 'C', label: 'C · LightGBM classifier (with workload)', short: 'C', title: 'C', col: 'Overdue prob.', curve: 'C' },
-    { id: 'D', label: 'D · LightGBM classifier (no workload)', short: 'D', title: 'D', col: 'Overdue prob.', curve: 'C_NO_WL' }
+    { id: 'C', label: 'C · LightGBM classifier (with courier_open_orders)', short: 'C', title: 'C', col: 'Overdue prob.', curve: 'C' },
+    { id: 'D', label: 'D · LightGBM classifier (without courier_open_orders)', short: 'D', title: 'D', col: 'Overdue prob.', curve: 'C_NO_WL' }
   ];
   var MODEL_COLOR = { A: '#6d91c2', B: '#f59f45', C: '#27b29b', D: '#ef6a52' };
 
@@ -681,8 +682,8 @@ body{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microsof
   var MODEL_META = {
     A: { label: "A · Logistic regression", col: "Overdue prob." },
     B: { label: "B · LightGBM ETA regression", col: "Expected overshoot" },
-    C: { label: "C · LightGBM classifier (with workload)", col: "Overdue prob." },
-    D: { label: "D · LightGBM classifier (no workload)", col: "Overdue prob." }
+    C: { label: "C · LightGBM classifier (with courier_open_orders)", col: "Overdue prob." },
+    D: { label: "D · LightGBM classifier (without courier_open_orders)", col: "Overdue prob." }
   };
   var cRoot = document.getElementById("c-root");
   var dRoot = document.getElementById("d-root");

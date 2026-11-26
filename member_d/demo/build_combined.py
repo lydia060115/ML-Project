@@ -127,7 +127,7 @@ if two:
             r["with_workload_coverage"], r["without_workload_coverage"], tone, d)
 
 abl_html = """
-  <div class="divider">D · Workload ablation (same model, one feature dropped: courier_open_orders)</div>
+  <div class="divider">D · `courier_open_orders` ablation (same model, one feature dropped)</div>
   <div class="abl">
     <div class="abl-head">
       <div>
@@ -144,12 +144,13 @@ abl_html = """
       <th>Alerts sent<br><small>with → without</small></th></tr></thead>
       <tbody>""" + rows_html + """</tbody>
     </table>
-    <h3 class="abl-h3">Where in the workload the gain actually sits (K = 10)</h3>
-    <p class="abl-sub">Workload = number of open candidate orders in that region at that half-hour — a business
-    quantity no model consumes, and not the column dropped here. Each order is attributed to the half-hour in
+    <h3 class="abl-h3">Where in the region's competition the gain actually sits (K = 10)</h3>
+    <p class="abl-sub">Region candidate volume = number of candidate orders competing in that region at that half-hour — a business
+    quantity no model consumes, and not the column dropped here (the courier's own open-order count is
+    <code>courier_open_orders</code>, a different quantity). Each order is attributed to the half-hour in
     which it first entered the pool, so the four denominators add up to 7,218.</p>
     <table class="abl-table wl">
-      <thead><tr><th>Open orders<br><small>in the half-hour</small></th><th>Half-hours<br><small>in this bucket</small></th>
+      <thead><tr><th>Candidates<br><small>in the half-hour</small></th><th>Half-hours<br><small>in this bucket</small></th>
       <th>Overdue orders<br><small>denominator</small></th><th>with</th><th>without</th><th>Δ coverage</th></tr></thead>
       <tbody>""" + wl_rows + """</tbody>
     </table>
@@ -183,8 +184,8 @@ abl_html = """
     <p class="abl-source">Alert precision here = overdue hits ÷ alerts whose outcome is known — the same denominator as A and B
     (the 560 unknown-outcome alerts are excluded). Counting those would read 5.17% / 3.94% / 2.94% instead of 5.20% / 3.95% / 2.95%;
     that supplementary ratio is stored only in D_metrics.json, never called precision.</p>
-    <p class="abl-source">Workload split: the same shape reappears under coarser, finer and quartile-based cut-points (check stored in
-    D_metrics.json → workload.boundary_sensitivity); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
+    <p class="abl-source">Region candidate volume split: the same shape reappears under coarser, finer and quartile-based cut-points (check stored in
+    D_metrics.json → the workload block → boundary_sensitivity); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
     reported only as a mechanism illustration because that split is self-referential.</p>
   </div>
 """
@@ -342,7 +343,7 @@ if tst:
 
         bucket_html = """
     <table class="abl-table wl">
-      <thead><tr><th>Where it sits · workload<br><small>candidates in the order's first half-hour</small></th>
+      <thead><tr><th>Where it sits · region candidate volume<br><small>candidates in the order's first half-hour</small></th>
       <th>known late</th><th>with</th><th>without</th><th>gap clean</th><th>gap mixed</th></tr></thead>
       <tbody>""" + wl_rows + """</tbody>
     </table>
@@ -366,7 +367,7 @@ if tst:
     <p class="abl-source">Bucket definitions follow C's, not D's own: the week axis uses C's six week groups
     (<code>start_inclusive</code> / <code>end_exclusive</code>, Sunday to Saturday, last group two days) and attributes each
     order to the week its first eligible snapshot falls in - the same fields as <code>C_metrics.json</code>, and
-    D_with reproduces C's six published values 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76. The clock and workload axes
+    D_with reproduces C's six published values 94.84 / 97.36 / 92.97 / 90.11 / 89.93 / 95.76. The clock and region-candidate-volume axes
     are D's declared extension for the "different time periods / different workload" item: same orders, same replay,
     same denominators, never compared with a B or C number because neither publishes these two cuts.</p>
 """.format(f(crowded_denom), crowded_clean, crowded_mixed, f(evening_denom), evening_clean, evening_mixed)
@@ -526,8 +527,8 @@ body{{margin:0;background:#0a1928;color:#e5f2f4;font:15px/1.5 system-ui,"Microso
   var MODEL_META = {{
     A: {{ label: "A · Logistic regression", col: "Overdue prob." }},
     B: {{ label: "B · LightGBM ETA regression", col: "Expected overshoot" }},
-    C: {{ label: "C · LightGBM classifier (with workload)", col: "Overdue prob." }},
-    D: {{ label: "D · LightGBM classifier (no workload)", col: "Overdue prob." }}
+    C: {{ label: "C · LightGBM classifier (with courier_open_orders)", col: "Overdue prob." }},
+    D: {{ label: "D · LightGBM classifier (without courier_open_orders)", col: "Overdue prob." }}
   }};
   var cRoot = document.getElementById("c-root");
   var dRoot = document.getElementById("d-root");
