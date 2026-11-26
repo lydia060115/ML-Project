@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>D: the courier's queue under degraded telemetry</title>
+<style>
+  @page { size: 960pt 540pt; margin: 0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: "Helvetica Neue", Arial, sans-serif; color: #1a1a1a; }
+  section { width: 960pt; height: 540pt; display: flex; flex-direction: column; justify-content: center; padding: 34pt 44pt 30pt 44pt; page-break-after: always; position: relative; overflow: hidden; }
+  section:last-child { page-break-after: auto; }
+  .tag { font-size: 9pt; letter-spacing: .12em; text-transform: uppercase; color: #8a8f98; }
+  h1 { font-size: 30pt; line-height: 1.14; margin: 10pt 0 8pt 0; font-weight: 600; }
+  h2 { font-size: 20pt; margin: 0 0 12pt 0; font-weight: 600; }
+  h2 .num { color: #1f4e79; margin-right: 8pt; }
+  p { font-size: 13pt; line-height: 1.42; margin: 0 0 8pt 0; }
+  .big { font-size: 26pt; font-weight: 650; color: #1f4e79; }
+  .rule { height: 3pt; background: #1f4e79; width: 64pt; margin: 0 0 16pt 0; }
+  .two { display: flex; gap: 26pt; }
+  .col { flex: 1; }
+  ul { font-size: 13pt; line-height: 1.44; margin: 0; padding-left: 16pt; }
+  li { margin-bottom: 7pt; }
+  table { border-collapse: collapse; font-size: 11.5pt; width: 100%; }
+  th, td { border-bottom: .6pt solid #cfd3d8; padding: 5pt 6pt; text-align: right; }
+  th:first-child, td:first-child { text-align: left; }
+  thead th { border-bottom: 1.2pt solid #1f4e79; color: #1f4e79; font-weight: 600; }
+  .neg { color: #b03a2e; }
+  .pos { color: #1f4e79; font-weight: 600; }
+  .foot { position: absolute; bottom: 16pt; left: 44pt; right: 44pt; font-size: 9pt; color: #8a8f98; display: flex; justify-content: space-between; }
+  img { width: 100%; }
+  .cap { font-size: 9.5pt; color: #5b626b; margin-top: 4pt; line-height: 1.35; }
+  .callout { background: #f2f5f8; border-left: 3pt solid #1f4e79; padding: 10pt 12pt; font-size: 12pt; line-height: 1.4; }
+  .title-slide { background: #10263a; color: #f4f6f8; }
+  .title-slide h1 { color: #ffffff; }
+  .title-slide .rule { background: #7fa3c4; }
+  .title-slide .meta { font-size: 11pt; color: #c7d3de; margin-top: 18pt; line-height: 1.6; }
+</style>
+</head>
+<body>
+
+<section class="title-slide">
+  <div class="tag" style="color:#9fb3c4">DS4023 · LaDe-P · member D</div>
+  <h1>Is the courier's own queue<br>worth a feature slot?</h1>
+  <div class="rule"></div>
+  <p style="color:#dfe7ee;font-size:14pt;max-width:620pt">A paired ablation of <i>courier_open_orders</i> on four single-column views, two windows, and 36 independently corrupted feeds.</p>
+  <div class="meta">Answer, in one line: yes at a tight quota for a loaded courier in a crowded region,<br>almost nothing at K=20 — and the corruption that hurts it is the corruption of its own reading.</div>
+  <div class="foot" style="color:#7f93a6"><span>github.com/lydia060115/ML-Project · branch d · member_d</span><span>2026-11-26</span></div>
+</section>
+
+<section>
+  <div class="tag">01 · the question</h2></div>
+  <h2><span class="num">1</span>Three questions the earlier work left open</h2>
+  <div class="two">
+    <div class="col">
+      <p><b>Which column carries the cost?</b><br>The four-cell robustness grid corrupts waiting and load together, so it can only say “the two columns”.</p>
+      <p><b>Where does the gain actually sit?</b><br>Region competition was measured; the courier's own queue was not, and the two interact.</p>
+    </div>
+    <div class="col">
+      <p><b>Does it survive a feed the training never saw?</b><br>Four corruption classes, three intensities, three seeds — frozen models, no retraining.</p>
+      <p><b>And how strong is the difference?</b><br>With an interval around it, or the first reviewer asks what happens at K=20.</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:14pt">Held fixed everywhere: rows, keys, labels, clock, window, quota, replay rule, region-round selection.<br>Only the two telemetry columns move, and only one at a time.</div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>2 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">02 · protocol</div>
+  <h2><span class="num">2</span>Four views, sixteen cells, two windows</h2>
+  <div class="two">
+    <div class="col">
+      <table>
+        <thead><tr><th>view</th><th>waiting</th><th>load</th></tr></thead>
+        <tbody>
+          <tr><td>clean</td><td>real</td><td>real</td></tr>
+          <tr><td>waiting corrupted</td><td>corrupted</td><td>real</td></tr>
+          <tr><td>workload corrupted</td><td>real</td><td>corrupted</td></tr>
+          <tr><td>both corrupted</td><td>corrupted</td><td>corrupted</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10pt;font-size:12pt">4 models × 4 views = 16 cells per window (Original / Improved × with / without). Windows: 07-16→08-19 and 08-20→09-24, aligned with member B.</p>
+    </div>
+    <div class="col">
+      <p><b>The control that proves the harness.</b> The workload-free model cannot see the column, so its scores must be identical between clean and workload-corrupted, and between waiting-corrupted and both. Max |difference| = <span class="big" style="font-size:16pt">0.0</span> over 2,568,244 and 2,237,927 rows.</p>
+      <p>Both base arms reproduce C's published numbers exactly; the new information is the without-load row and the attribution.</p>
+      <p style="font-size:11.5pt;color:#5b626b">Axes: 240 trees, lr 0.05, 31 leaves, min child 20, seed 42. Improved = retrained on the fully corrupted training set (20% noise, 10% missing, 60-min outages on 10% of courier-days).</p>
+    </div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>3 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">03 · one column at a time</div>
+  <h2><span class="num">3</span>Swapping the load column is the asymmetric move</h2>
+  <table style="font-size:11pt">
+    <thead><tr><th>validation 08-20→09-24, K=10 · n = 7,218</th><th>Original with</th><th>Original w/o</th><th>gap</th><th>Improved with</th><th>Improved w/o</th><th>gap</th></tr></thead>
+    <tbody>
+      <tr><td>clean</td><td>94.50 (6,821)</td><td>91.95 (6,637)</td><td>+2.55</td><td>94.75 (6,839)</td><td>92.01 (6,641)</td><td>+2.74</td></tr>
+      <tr><td>waiting corrupted</td><td>94.33 (6,809)</td><td>91.83 (6,628)</td><td>+2.51</td><td>94.89 (6,849)</td><td>91.59 (6,611)</td><td>+3.30</td></tr>
+      <tr><td>workload corrupted</td><td>93.81 (6,771)</td><td>91.95 (6,637)</td><td>+1.86</td><td>94.26 (6,804)</td><td>92.01 (6,641)</td><td>+2.26</td></tr>
+      <tr><td>both corrupted</td><td>93.61 (6,757)</td><td>91.83 (6,628)</td><td>+1.79</td><td>94.39 (6,813)</td><td>91.59 (6,611)</td><td>+2.80</td></tr>
+    </tbody>
+  </table>
+  <div class="two" style="margin-top:12pt">
+    <div class="col"><p><b>Damage accounting.</b> Corruption costs the original model 64 hits. Swapping the workload column alone accounts for <span class="big" style="font-size:15pt">50</span> of them; waiting for <span class="big" style="font-size:15pt">12</span>.</p></div>
+    <div class="col"><p><b>First window repeats the ranking.</b> Clean is already 97.4%, so gaps are small: workload swap +0.10 (Original) and +0.80 pp (Improved) against +1.20 and +0.92 for waiting.</p></div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>4 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">04 · the shape of the gain</div>
+  <h2><span class="num">4</span>Where the column pays, and where it costs</h2>
+  <div class="two">
+    <div class="col" style="flex:1.25"><img src="../figures/fig1_group_panel.png" alt="cross table">
+      <div class="cap">Test mixed, K=10, first-eligible attribution. Each cell: gap and denominator.</div></div>
+    <div class="col" style="flex:1">
+      <ul>
+        <li><b>101+ × 16+</b> &nbsp;<span class="pos">+7.10 pp</span> on 2,550 orders</li>
+        <li><b>101+ × 8–15</b> &nbsp;<span class="neg">−8.28 pp</span> on 894 orders</li>
+        <li><b>101+ × missing load</b> &nbsp;<span class="pos">+8.14 pp</span> on 467</li>
+        <li>Margins: region 101+ <span class="pos">+143</span>, 51–100 <span class="neg">−43</span>; load 16+ <span class="pos">+180</span>, 8–15 <span class="neg">−97</span></li>
+      </ul>
+      <p style="margin-top:10pt">Cells reconcile to the view: 8,170 = 7,108 both + 441 with-only + 346 without-only + 275 neither, net <b>+95</b>.</p>
+    </div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>5 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">05 · two traced orders</div>
+  <h2><span class="num">5</span>The same arithmetic, both directions</h2>
+  <div class="two">
+    <div class="col">
+      <p><b>Rescued — order 10496</b><br>Region 35 candidates, courier holding 43. Ranked 14th of 319 in the 11:30 round with load; never alerted without it. Lead <b>90 min</b>.</p>
+      <p class="cap">Load sorts a heavy courier further down — but in a thin region the quota still reaches him.</p>
+    </div>
+    <div class="col">
+      <p><b>Crowded out — order 15752</b><br>Region 5 candidates, courier holding 40. Alerted at 12:30 without load, 9th of 351, lead <b>30 min</b>; never alerted with it.</p>
+      <p class="cap">Same column, opposite outcome: the value is conditional on how many slots are being fought over.</p>
+    </div>
+  </div>
+  <div class="callout" style="margin-top:18pt">The column changes the ordering only where the quota binds. Where it binds, it moves a loaded courier down — which rescues an order in a thin region and loses one in a heavy region.</div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>6 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">06 · boundaries</div>
+  <h2><span class="num">6</span>Four checks on when the conclusion breaks</h2>
+  <div class="two">
+    <div class="col">
+      <p><b>Weeks.</b> Positive in 5/6 and 4/6 weeks on the two windows, 5/6 on Test. Worst week: 10-23 at <span class="neg">−1.65 pp</span> on 1,092 orders.</p>
+      <p><b>Hardest cohort.</b> Orders whose load was blanked at the deciding round: <b>+3.88 pp</b> against +0.84 for the rest (Test); +2.22 against +2.87 (validation). The gain does not vanish where it should.</p>
+    </div>
+    <div class="col">
+      <p><b>Boundary orders.</b> Drop the 575 and 16 edge-crossing orders: 7,203 and 8,154 orders, gap <b>+2.76</b> and <b>+1.17 pp</b> — unchanged.</p>
+      <p><b>Blackouts.</b> Test outage-only keeps <b>93.00%</b> against 90.95%; blackout weeks in the stress grid keep their gap. An interruption removes the column for a stretch, then returns it.</p>
+    </div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>7 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">07 · thirty-six feeds</div>
+  <h2><span class="num">7</span>Every degraded feed keeps the gap — noise is the exception</h2>
+  <div class="two">
+    <div class="col" style="flex:1.1">
+      <table>
+        <thead><tr><th>class</th><th>low</th><th>mid</th><th>high</th><th>mean</th></tr></thead>
+        <tbody>
+          <tr><td>noise</td><td>+2.53</td><td>+2.42</td><td>+2.11</td><td>+2.36</td></tr>
+          <tr><td>missing</td><td>+2.78</td><td>+3.02</td><td>+2.95</td><td>+2.92</td></tr>
+          <tr><td>blackout</td><td>+2.78</td><td>+2.72</td><td>+2.74</td><td>+2.75</td></tr>
+          <tr><td>stacked</td><td>+2.48</td><td>+2.95</td><td>+2.85</td><td>+2.76</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10pt">36 of 36 positive. Mean <b>+2.70 pp</b>, range +2.05 to +3.33, net +148 to +240. Seeds differ by tenths; intensity is what moves.</p>
+    </div>
+    <div class="col">
+      <p><b>Noise erodes it, by 0.42 pp</b> from low to high — it perturbs the queue reading itself, so the arm that carries the column reads a number that is no longer true.</p>
+      <p><b>Missing and blackout widen it.</b> The column is absent for a stretch or partly removed; the arm that still has it, in the rounds where it survives, wins by more.</p>
+      <p class="cap">Control view (zero disturbance) reproduces shipped 94.75 / 92.01 — that is what caught a feature-order bug that had moved every cell by 3–4 points.</p>
+    </div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>8 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">08 · how strong</div>
+  <h2><span class="num">8</span>The claim survives at K=5, not at K=20</h2>
+  <table>
+    <thead><tr><th>view</th><th>K</th><th>hits with / without</th><th>gap</th><th>95% CI (week-block bootstrap)</th></tr></thead>
+    <tbody>
+      <tr><td>Test mixed</td><td>5</td><td>6,219 / 5,890</td><td class="pos">+4.03</td><td>[+1.87, +5.93]</td></tr>
+      <tr><td>Test mixed</td><td>10</td><td>7,549 / 7,454</td><td>+1.16</td><td>[−0.39, +2.61]</td></tr>
+      <tr><td>Test mixed</td><td>20</td><td>8,121 / 8,110</td><td>+0.13</td><td>[−0.08, +0.30]</td></tr>
+      <tr><td>Validation both corrupted</td><td>5</td><td>5,614 / 5,285</td><td class="pos">+4.56</td><td>[+0.73, +7.70]</td></tr>
+      <tr><td>Validation both corrupted</td><td>10</td><td>6,813 / 6,611</td><td class="pos">+2.80</td><td>[+0.52, +5.47]</td></tr>
+      <tr><td>Validation both corrupted</td><td>20</td><td>7,174 / 7,146</td><td>+0.39</td><td>[−0.32, +1.19]</td></tr>
+    </tbody>
+  </table>
+  <div class="two" style="margin-top:12pt">
+    <div class="col"><p><b>Reading.</b> K=5 clears zero on both windows; K=10 clears on validation and not on the six-week historical Test; K=20 sits inside ±0.3 pp. Not contradictory — a quota-dependent effect on a short window.</p></div>
+    <div class="col"><p class="cap">5,000 draws over the grader's own seven-day groups (six per window), orders attributed to their first eligible week, block count fixed, seed 20261126. An interval on resampled history is not a blind test.</p></div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>9 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">09 · the deliverable</div>
+  <h2><span class="num">9</span>Cheap enough to re-run on every feed change</h2>
+  <div class="two">
+    <div class="col">
+      <p><span class="big">334.8 ms</span><br>100,000 mixed snapshots, 4 threads, warm (median of five: 314.2 – 343.4), 298,723 rows/s.</p>
+      <p><span class="big">15.1 s</span><br>the whole 2,600,831-row Test mixed view end to end: 7.7 s scoring, 7.4 s grading.</p>
+    </div>
+    <div class="col">
+      <p><b>Reproducible, not narrated.</b> Every table has a script; every score table has a SHA-256; the two figures are drawn from the same json the tables are.</p>
+      <p style="font-size:11.5pt;color:#5b626b">i7-13620H, 16 logical cores, 15.7 GB, Windows 11 26200, Python 3.13.5, LightGBM 4.7.0, pandas 2.2.3.</p>
+      <p>Archives: <b>v1.1</b> window-1 scores (169 MB zipped), <b>v1.0</b> robustness and Test scores (350 MB).</p>
+    </div>
+  </div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>10 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">10 · what we claim</div>
+  <h2><span class="num">10</span>Conditional, and the condition is writable</h2>
+  <p style="font-size:14pt"><b>Keep the column</b> where the quota binds and the courier is loaded: +4.03 pp at K=5, +7.10 pp for 101+ × 16+ on 2,550 Test orders.</p>
+  <p style="font-size:14pt"><b>Drop it</b> where the region is heavy and the courier mid-load (−8.28 pp on 894), and where slots stop binding (+0.13 pp at K=20).</p>
+  <p style="font-size:14pt"><b>Monitor it</b> rather than retrain past it: retraining recovers 0.78 of the 0.89 pp that corruption costs, and the workload-free arm gains nothing from retraining at all.</p>
+  <div class="callout" style="margin-top:14pt">What we do <i>not</i> claim: that the column is generally valuable, or that the historical Test window proves it at K=10 — the interval there contains zero. The conditional is the useful statement, and it is the one the evidence supports.</div>
+  <div class="foot"><span>D · courier_open_orders ablation</span><span>11 / 12</span></div>
+</section>
+
+<section>
+  <div class="tag">11 · limits</div>
+  <h2><span class="num">11</span>What the evidence cannot carry</h2>
+  <div class="two">
+    <div class="col">
+      <ul>
+        <li><b>No new blind period.</b> Both windows have been looked at; design was frozen before scoring, but independence would need a fresh period.</li>
+        <li><b>Corruption is simulated.</b> Intensities are assumptions, not measurements; seeds test the draw, not the model.</li>
+      </ul>
+    </div>
+    <div class="col">
+      <ul>
+        <li><b>Six blocks is coarse.</b> The bootstrap reweights six weeks; it is silent about anything longer than a week.</li>
+        <li><b>Upstream construction.</b> A's snapshot builder is outside this branch, so as-of properties of the upstream values are not certified here.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="foot"><span>github.com/lydia060115/ML-Project/tree/d/member_d</span><span>12 / 12</span></div>
+</section>
+
+</body>
+</html>
