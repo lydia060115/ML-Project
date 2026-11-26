@@ -1,0 +1,81 @@
+{
+  "label": "validation_both_corrupted",
+  "split": "validation",
+  "k": 20,
+  "n_known_late_orders": 7218,
+  "alerts_with": 243767,
+  "alerts_without": 246829,
+  "hits_with": 7174,
+  "hits_without": 7146,
+  "net_hits": 28,
+  "coverage_with_pct": 99.3904,
+  "coverage_without_pct": 99.0025,
+  "gap_pp": 0.3879,
+  "ci95_pp": [
+    -0.319,
+    1.1867
+  ],
+  "bootstrap": {
+    "reps": 5000,
+    "blocks": 6,
+    "block_days": 7,
+    "seed": 20261126,
+    "anchor": "2022-08-20 (start of the split window)",
+    "resampling": "whole seven-day blocks, with replacement, block count fixed"
+  },
+  "weekly": [
+    {
+      "week_start": "2022-08-20",
+      "n": 1131,
+      "hits_with": 1130,
+      "hits_without": 1130,
+      "gap_pp": 0.0
+    },
+    {
+      "week_start": "2022-08-27",
+      "n": 1176,
+      "hits_with": 1172,
+      "hits_without": 1173,
+      "gap_pp": -0.085
+    },
+    {
+      "week_start": "2022-09-03",
+      "n": 1527,
+      "hits_with": 1518,
+      "hits_without": 1527,
+      "gap_pp": -0.5894
+    },
+    {
+      "week_start": "2022-09-10",
+      "n": 1954,
+      "hits_with": 1929,
+      "hits_without": 1896,
+      "gap_pp": 1.6888
+    },
+    {
+      "week_start": "2022-09-17",
+      "n": 1172,
+      "hits_with": 1168,
+      "hits_without": 1165,
+      "gap_pp": 0.256
+    },
+    {
+      "week_start": "2022-09-24",
+      "n": 258,
+      "hits_with": 257,
+      "hits_without": 255,
+      "gap_pp": 0.7752
+    }
+  ],
+  "worst_week": {
+    "week_start": "2022-09-03",
+    "n": 1527,
+    "gap_pp": -0.5894
+  },
+  "input_sha256": {
+    "snapshots": "76e8d45dcf2c3dc6e3225482ed4130a6cd044a6b253db658fcf86d8968a4ec02",
+    "outcomes": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "with_scores": "669e966e22423e38e518401b71e75933643fea180fa776690f669908a02fac31",
+    "without_scores": "98eca52908b7d08b887d66a132d4280ec0fb655f0483b3abf3be20541e9eb474"
+  }
+}
