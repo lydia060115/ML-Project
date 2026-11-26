@@ -1,0 +1,26 @@
+{
+  "Original_without d_clean vs d_orders_corrupted": {
+    "rows": 2568244,
+    "identical_rows": 2568244,
+    "max_abs_diff": 0.0,
+    "holds": true
+  },
+  "Original_without d_wait_corrupted vs d_both_corrupted": {
+    "rows": 2568244,
+    "identical_rows": 2568244,
+    "max_abs_diff": 0.0,
+    "holds": true
+  },
+  "Improved_without d_clean vs d_orders_corrupted": {
+    "rows": 2568244,
+    "identical_rows": 2568244,
+    "max_abs_diff": 0.0,
+    "holds": true
+  },
+  "Improved_without d_wait_corrupted vs d_both_corrupted": {
+    "rows": 2568244,
+    "identical_rows": 2568244,
+    "max_abs_diff": 0.0,
+    "holds": true
+  }
+}

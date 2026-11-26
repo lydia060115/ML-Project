@@ -1,0 +1,68 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "split": "validation",
+  "period": "2022-08-20 -> 2022-09-25 (end exclusive)",
+  "candidates": 2568244,
+  "orders": 323731,
+  "known_late_orders": 7218,
+  "unknown_outcome_orders": 560,
+  "construction": "one telemetry column taken from the corrupted view, everything else - keys, remaining, clock, window, labels, row order, row count - from the clean view",
+  "views": {
+    "d_clean": {
+      "waiting_source": "clean",
+      "orders_source": "clean",
+      "rows": 2568244,
+      "sha256": "121b6c54fcfb91286a9f13598c29bf47da49d36cabaa8de87fb49a57b55df730",
+      "waiting_missing_rows": 0,
+      "orders_missing_rows": 0
+    },
+    "d_wait_corrupted": {
+      "waiting_source": "corrupted",
+      "orders_source": "clean",
+      "rows": 2568244,
+      "sha256": "119b858b3f26b564768b60558e2223e80c6725feb8c30fe277613c22ef1dcb44",
+      "waiting_missing_rows": 269117,
+      "orders_missing_rows": 0
+    },
+    "d_orders_corrupted": {
+      "waiting_source": "clean",
+      "orders_source": "corrupted",
+      "rows": 2568244,
+      "sha256": "9c18b0be4c8efd7cf9a8acbeb3b76a7c0ff3dfbbd1797d83b4b4e7d6ba17abf9",
+      "waiting_missing_rows": 0,
+      "orders_missing_rows": 265385
+    },
+    "d_both_corrupted": {
+      "waiting_source": "corrupted",
+      "orders_source": "corrupted",
+      "rows": 2568244,
+      "sha256": "76e8d45dcf2c3dc6e3225482ed4130a6cd044a6b253db658fcf86d8968a4ec02",
+      "waiting_missing_rows": 269117,
+      "orders_missing_rows": 265385
+    }
+  },
+  "rows_changed": {
+    "waiting_total": 723806,
+    "waiting_value_only": 454689,
+    "waiting_blanked": 269117,
+    "courier_open_orders_total": 621190,
+    "courier_open_orders_value_only": 355805,
+    "courier_open_orders_blanked": 265385,
+    "note": "counted as rows whose value (including NaN) differs between the clean and corrupted views"
+  },
+  "models": {
+    "Original_with": "010f1e3298b0d834a08f2b4c0f552eddb13765b5a473504e2df584027c4161a9",
+    "Original_without": "d0b86da6536e7ba0f5e7c23d71d98654b0adf953a3c0c125c69a86688c26b1b0",
+    "Improved_with": "3f855d7385a799999d25e5f5261f896fbcaa3bab8a9fe75030aaf42072b05067",
+    "Improved_without": "300bd9b78daa4668507c414ea7e91bccb6be9efe88f5a9e31dbf84133391e00f"
+  },
+  "clean_bundle": {
+    "validation_snapshots_sha256": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+    "validation_outcomes_sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a"
+  },
+  "corrupted_bundle": {
+    "validation_snapshots_sha256": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4",
+    "corruption_manifest_sha256": "ccae26522ff4c15e0779b75c90715eae0b932f5bc265a4be75c70a3935d6ed2e"
+  },
+  "grader": "A's pickup_benchmark.score_submission(..., 'score', 'validation')"
+}
