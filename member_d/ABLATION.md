@@ -57,6 +57,18 @@ The script does four things: trains twice through C's `train_classifier.py` (dif
 | 10 | 94.50% / 6,821 / 173,334 / 150 min | 91.95% / 6,637 / 174,501 / 120 min | **−2.55 pp** | +184 | −1,167 |
 | 20 | 99.52% / 7,183 / 243,923 / 180 min | 98.97% / 7,144 / 246,846 / 150 min | **−0.55 pp** | +39 | −2,923 |
 
+### The same ablation on C's order-weighted model
+
+C replaced its classifier with an order-weighted refit at `4e84430` (240 trees, lr 0.05, 31 leaves, seed 42, trained on the corrupted view with per-order equal weight), so both arms were also retrained from that recipe; `latest_c/` carries the run. The with arm reproduces C's shipped `delivery/models/order_weighted.txt` on every clean Test candidate (2,600,831 rows, max |difference| 0.0) and returns C's K=10 94.0514 % / 93.6475 % to four decimals, so the comparison is again on C's own model rather than a lookalike.
+
+| K | with feature: coverage / hits / alerts / median lead | without: coverage / hits / alerts / median lead | Δcoverage | Δhits | Δalerts |
+|---:|---|---|---:|---:|---:|
+| 5 | 79.73% / 5,755 / 108,658 / 90 min | 74.29% / 5,362 / 107,579 / 90 min | **−5.44 pp** | +393 | +1,079 |
+| 10 | 95.12% / 6,866 / 172,335 / 120 min | 91.76% / 6,623 / 172,633 / 120 min | **−3.37 pp** | +243 | −298 |
+| 20 | 99.58% / 7,188 / 241,914 / 180 min | 98.91% / 7,139 / 244,328 / 150 min | **−0.68 pp** | +49 | −2,414 |
+
+Same direction, same ordering across the budgets, wider gap at every budget than the Original pair (−3.37 against −2.55 pp at K=10). On Test the gap is +2.66 pp clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10. The analyses below stay on the Original / Improved pair this package was built on; each table that reports numbers says which version it ablates, and `PARITY.md` keeps the list.
+
 ## Weekly coverage (K = 10)
 
 Each order is attributed to the day it **first entered the candidate pool**, and the numerator and the denominator always use the same orders, so the six denominators add up to 7,218 and the six numerators add up to the headline hit count.
@@ -163,7 +175,7 @@ Two rounding notes: K=20 coverage 7,183 / 7,218 = 99.52% where C's README record
 
 1. **Tighter quota, more value:** 3.89 pp at K=5, 2.55 pp at K=10, only 0.55 pp at K=20.
 2. **At K=10 the feature strictly dominates:** with it back, 184 more overdue orders found, 1,167 fewer alerts sent, and 30 more minutes of lead time. Coverage, alert cost and timeliness all improve together — there is no "more alerts for more coverage" trade-off.
-3. **It is worth more than a better model:** at the same quota the column is worth 2.55 pp, whereas switching C for B's ETA regression is worth 1.04 pp (94.50% → 95.54%) and costs 10,365 extra alerts.
+3. **It is worth more than a better model:** at the same quota the column is worth 2.55 pp on the Original pair (3.37 pp on the order-weighted model C now ships), whereas switching C for B's ETA regression is worth 1.04 pp (94.50% → 95.54%) and costs 10,365 extra alerts.
 4. **The gain is concentrated in the busiest days:** neutral in the light first two weeks (−0.09 pp), +3.62 pp over the last two weeks, peaking at +5.53 pp in the week with the largest overdue count. This is a conditional gain, and the report must state it that way.
 5. **It is also concentrated in the busiest half-hours, and the plane is steeper there.** Split by region candidate volume, the column is worth nothing where the pool fits inside the quota (+0.00 pp on 431 overdue orders), roughly nothing in the 21–100 range (−0.22 and −1.32 pp), and +5.67 pp where the half-hour holds more than 100 open orders (3,777 overdue orders) — that single bucket supplies the entire net +184. At the extreme courier load (more than 30 open orders) the gap reaches +22.52 pp. The correct claim is therefore **conditional and convex in congestion**, not a flat 2.55 pp everywhere; the report must also note the small, consistently negative cost outside the congested regime rather than hide it.
 6. **The effect has a boundary:** at K=20 it is essentially nil in every region-candidate-volume bucket except the most crowded (+1.03 pp), so the feature addresses information scarcity in the most urgent hours.

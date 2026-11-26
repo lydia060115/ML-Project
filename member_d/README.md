@@ -155,6 +155,16 @@ Inputs are course/group material, not mine to redistribute: `validation_snapshot
 
 Reading: the tighter the quota, the more the feature is worth; at K=20 the gain is essentially nil. At K=10 removing it costs 184 hits *and* issues 1,167 more alerts than before — coverage, alert hit rate, lead time and alert volume all degrade together, so there is no accuracy-for-volume trade-off. The feature is worth 2.55 pp at K=10, against 1.04 pp gained by switching to ETA regression.
 
+**The same ablation on the model C now ships.** C replaced its classifier with the order-weighted refit at `4e84430` (240 trees, lr 0.05, 31 leaves, seed 42, trained on the corrupted view with per-order equal weight), so the two arms were retrained from that recipe as well (`latest_c/`). The with arm reproduces C's `delivery/models/order_weighted.txt` on all 2,600,831 clean Test candidates (max |difference| 0.0) and returns C's headline K=10 94.0514 % / 93.6475 % to four decimals. Validation, same rules:
+
+| quota | coverage (with → without) | hits | alerts | median lead |
+|---|---|---|---|---|
+| K=5 | 79.73% → 74.29% (−5.44 pp) | 5,755 → 5,362 | 108,658 → 107,579 | 90 → 90 min |
+| K=10 | 95.12% → 91.76% (−3.37 pp) | 6,866 → 6,623 | 172,335 → 172,633 (+298) | 120 → 120 min |
+| K=20 | 99.58% → 98.91% (−0.68 pp) | 7,188 → 7,139 | 241,914 → 244,328 | 180 → 150 min |
+
+The direction, the monotonicity in the quota and the pattern of the losses are unchanged, and the gap is wider at every budget (−3.37 pp against −2.55 at K=10), so the column's value is not a property of the older model. On Test the same recipe gives **+2.66 pp** clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10. The sections below (weekly blocks, region-volume buckets, the cross table, the single-column grid, the stress cells, the intervals) are computed on the Original / Improved pair the package was built on and say so where they report numbers; `PARITY.md` records which model version each table ablates.
+
 Precision is quoted the way A, B and C quote it: **overdue hits ÷ alerts whose outcome is known** — 3.95% with the column and 3.82% without at K=10, with the 560 unknown-outcome alerts excluded from both sides. Using every alert as the denominator instead would read 3.94% / 3.80%; that ratio is kept in `D_metrics.json` as `confirmed_hit_share_all_alerts`, is labelled a *share* everywhere, and is never called precision in this package.
 
 **Two-week blocks (K = 10).** The 36 validation days cut into three consecutive blocks, same orders in numerator and denominator, nothing dropped or double counted:
