@@ -111,11 +111,15 @@ member_d/
 │  ├─ D_outage_rounds_test_mixed.json                          Test mixed, outage rounds
 │  └─ D_outage_rounds_validation_both_corrupted.json           validation, outage rounds
 ├─ latest_c/                    the same ablation on C's latest order-weighted model
-│  ├─ README.md                 recipe, replication check, the seven-view table, what the switch changes
+│  ├─ README.md                 recipe, replication check, coverage / single column / intervals / cross / weekly
 │  ├─ run_order_weighted_ablation.py   trains both arms, checks against C's model, scores seven views
 │  ├─ D_order_weighted_sync.json       params, features, replication, per-view coverage and gaps
 │  ├─ order_weighted_with.txt   7 inputs; predictions equal C's shipped model on every Test candidate
-│  └─ order_weighted_without.txt       6 inputs
+│  ├─ order_weighted_without.txt       6 inputs
+│  ├─ D_order_weighted_single_column.json   four column mixes, both arms, invariance assertion
+│  ├─ D_intervals_*_ow_k{5,10,20}.json      six interval runs (Test mixed, validation both corrupted)
+│  ├─ D_group_cross_*_ow.json / .csv        two cross tables at the new recipe
+│  └─ cells/                    A's grader output for the eight single-column cells
 └─ demo/                        what the page is built from
    ├─ combined_demo.html        the demo page (English UI, data embedded)
    ├─ build_combined.py         rebuilds the page from the files beside it
@@ -137,7 +141,7 @@ python demo\build_combined.py            # rewrites demo\combined_demo.html
 
 The builder reads only the English module resources and the four data files shipped beside it, plus `results/D_metrics.json`, `results/D_two_week.json` and `test_results/D_test_*.json` for the tables and the red curve. No absolute path is hard-coded anywhere.
 
-**Size.** The folder is 177 files / 202.1 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, 1.7 MB of models in `latest_c/`, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
+**Size.** The folder is 196 files / 202.3 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, 1.8 MB of models and result files in `latest_c/`, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
 
 **Everything that produced a number ships with the folder, scores included.** `D_training_record.json` carries the feature list, the region categories and the hyper-parameters, so a run can be re-scored *without retraining*: read `features` from the record, load `D_model.joblib` (`D_model.txt` is the same booster in LightGBM's own text format, readable with `Booster(model_file=...)`), and call `predict_proba` over the 2,568,244 validation snapshots — that reproduces 94.50% (with `courier_open_orders`) and 91.95% (without) exactly. The two intermediate validation score tables (`results/D_scores_*.parquet`, 27.9 MB together, `region_id, snapshot, order_id, score`) are committed next to the models, and the ten Test tables in `test_results/` are the exact files handed to A — so a reader can join key for key and check any number in this folder, not just trust it.
 
@@ -163,7 +167,7 @@ Reading: the tighter the quota, the more the feature is worth; at K=20 the gain 
 | K=10 | 95.12% → 91.76% (−3.37 pp) | 6,866 → 6,623 | 172,335 → 172,633 (+298) | 120 → 120 min |
 | K=20 | 99.58% → 98.91% (−0.68 pp) | 7,188 → 7,139 | 241,914 → 244,328 | 180 → 150 min |
 
-The direction, the monotonicity in the quota and the pattern of the losses are unchanged, and the gap is wider at every budget (−3.37 pp against −2.55 at K=10), so the column's value is not a property of the older model. On Test the same recipe gives **+2.66 pp** clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10. The sections below (weekly blocks, region-volume buckets, the cross table, the single-column grid, the stress cells, the intervals) are computed on the Original / Improved pair the package was built on and say so where they report numbers; `PARITY.md` records which model version each table ablates.
+The direction, the monotonicity in the quota and the pattern of the losses are unchanged, and the gap is wider at every budget (−3.37 pp against −2.55 at K=10), so the column's value is not a property of the older model. On Test the same recipe gives **+2.66 pp** clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10, and the deeper checks were repeated there as well: single column (swapping `courier_open_orders` alone costs 0.32 pp and 23 hits, `waiting` alone gives 0.11 pp back, without-arm invariance 0.0), intervals (Test mixed K=10 +2.35 pp, **[+0.50, +3.68]**, which clears zero where the Original pair did not), the cross table (101+ candidates +210 on Test and +218 on validation, outside it −18 / −8) and the weekly split (6/6 positive on both validation views, 4 of 6 on Test mixed). Only the 36-view stress grid, the blackout-round checks and the demo page still run on the Original / Improved pair and say so; `PARITY.md` records which model version each table ablates.
 
 Precision is quoted the way A, B and C quote it: **overdue hits ÷ alerts whose outcome is known** — 3.95% with the column and 3.82% without at K=10, with the 560 unknown-outcome alerts excluded from both sides. Using every alert as the denominator instead would read 3.94% / 3.80%; that ratio is kept in `D_metrics.json` as `confirmed_hit_share_all_alerts`, is labelled a *share* everywhere, and is never called precision in this package.
 

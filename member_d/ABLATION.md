@@ -67,7 +67,7 @@ C replaced its classifier with an order-weighted refit at `4e84430` (240 trees, 
 | 10 | 95.12% / 6,866 / 172,335 / 120 min | 91.76% / 6,623 / 172,633 / 120 min | **−3.37 pp** | +243 | −298 |
 | 20 | 99.58% / 7,188 / 241,914 / 180 min | 98.91% / 7,139 / 244,328 / 150 min | **−0.68 pp** | +49 | −2,414 |
 
-Same direction, same ordering across the budgets, wider gap at every budget than the Original pair (−3.37 against −2.55 pp at K=10). On Test the gap is +2.66 pp clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10. The analyses below stay on the Original / Improved pair this package was built on; each table that reports numbers says which version it ablates, and `PARITY.md` keeps the list.
+Same direction, same ordering across the budgets, wider gap at every budget than the Original pair (−3.37 against −2.55 pp at K=10). On Test the gap is +2.66 pp clean, +2.50 noise, +2.59 missing, +2.72 outage and +2.35 mixed at K=10. The single-column mixes, the intervals, the cross table and the weekly split were repeated at this recipe too (`latest_c/`); the 36-view stress grid, the blackout-round checks and the demo page stay on the Original / Improved pair, and each table that reports numbers says which version it ablates. `PARITY.md` keeps the list.
 
 ## Weekly coverage (K = 10)
 

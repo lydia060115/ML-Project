@@ -1,0 +1,90 @@
+{
+  "label": "test_mixed_ow",
+  "split": "test",
+  "k": 5,
+  "n_known_late_orders": 8170,
+  "alerts_with": 112480,
+  "alerts_without": 111595,
+  "hits_with": 6369,
+  "hits_without": 5967,
+  "net_hits": 402,
+  "disposition": {
+    "both_hit": 5266,
+    "with_only": 1103,
+    "without_only": 701,
+    "neither": 1100,
+    "new_minus_lost": 402,
+    "identity_holds": true,
+    "note": "new hits minus lost hits equals the total hit difference, checked per quota"
+  },
+  "coverage_with_pct": 77.9559,
+  "coverage_without_pct": 73.0355,
+  "gap_pp": 4.9204,
+  "ci95_pp": [
+    2.1335,
+    7.2297
+  ],
+  "bootstrap": {
+    "reps": 5000,
+    "blocks": 6,
+    "block_days": 7,
+    "seed": 20261126,
+    "anchor": "2022-09-25 (start of the split window)",
+    "resampling": "whole seven-day blocks, with replacement, block count fixed"
+  },
+  "weekly": [
+    {
+      "week_start": "2022-09-25",
+      "n": 1512,
+      "hits_with": 1230,
+      "hits_without": 1137,
+      "gap_pp": 6.1508
+    },
+    {
+      "week_start": "2022-10-02",
+      "n": 1327,
+      "hits_with": 1140,
+      "hits_without": 1050,
+      "gap_pp": 6.7822
+    },
+    {
+      "week_start": "2022-10-09",
+      "n": 2233,
+      "hits_with": 1700,
+      "hits_without": 1520,
+      "gap_pp": 8.0609
+    },
+    {
+      "week_start": "2022-10-16",
+      "n": 1841,
+      "hits_with": 1333,
+      "hits_without": 1303,
+      "gap_pp": 1.6295
+    },
+    {
+      "week_start": "2022-10-23",
+      "n": 1092,
+      "hits_with": 824,
+      "hits_without": 818,
+      "gap_pp": 0.5495
+    },
+    {
+      "week_start": "2022-10-30",
+      "n": 165,
+      "hits_with": 142,
+      "hits_without": 139,
+      "gap_pp": 1.8182
+    }
+  ],
+  "worst_week": {
+    "week_start": "2022-10-23",
+    "n": 1092,
+    "gap_pp": 0.5495
+  },
+  "input_sha256": {
+    "snapshots": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+    "outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "with_scores": "f1751344ca63ea48fbb22d23b9f641fafe0cb1458ad12c5b1df26eca7c4f3957",
+    "without_scores": "8337666547f96e15e6f8b321e56ad4d124096c3160f3da884ea5848bad496e6b"
+  }
+}

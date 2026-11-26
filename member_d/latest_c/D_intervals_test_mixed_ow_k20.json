@@ -1,0 +1,90 @@
+{
+  "label": "test_mixed_ow",
+  "split": "test",
+  "k": 20,
+  "n_known_late_orders": 8170,
+  "alerts_with": 247423,
+  "alerts_without": 249526,
+  "hits_with": 8143,
+  "hits_without": 8117,
+  "net_hits": 26,
+  "disposition": {
+    "both_hit": 8098,
+    "with_only": 45,
+    "without_only": 19,
+    "neither": 8,
+    "new_minus_lost": 26,
+    "identity_holds": true,
+    "note": "new hits minus lost hits equals the total hit difference, checked per quota"
+  },
+  "coverage_with_pct": 99.6695,
+  "coverage_without_pct": 99.3513,
+  "gap_pp": 0.3182,
+  "ci95_pp": [
+    0.1248,
+    0.5289
+  ],
+  "bootstrap": {
+    "reps": 5000,
+    "blocks": 6,
+    "block_days": 7,
+    "seed": 20261126,
+    "anchor": "2022-09-25 (start of the split window)",
+    "resampling": "whole seven-day blocks, with replacement, block count fixed"
+  },
+  "weekly": [
+    {
+      "week_start": "2022-09-25",
+      "n": 1512,
+      "hits_with": 1507,
+      "hits_without": 1502,
+      "gap_pp": 0.3307
+    },
+    {
+      "week_start": "2022-10-02",
+      "n": 1327,
+      "hits_with": 1327,
+      "hits_without": 1326,
+      "gap_pp": 0.0754
+    },
+    {
+      "week_start": "2022-10-09",
+      "n": 2233,
+      "hits_with": 2222,
+      "hits_without": 2207,
+      "gap_pp": 0.6717
+    },
+    {
+      "week_start": "2022-10-16",
+      "n": 1841,
+      "hits_with": 1830,
+      "hits_without": 1827,
+      "gap_pp": 0.163
+    },
+    {
+      "week_start": "2022-10-23",
+      "n": 1092,
+      "hits_with": 1092,
+      "hits_without": 1090,
+      "gap_pp": 0.1832
+    },
+    {
+      "week_start": "2022-10-30",
+      "n": 165,
+      "hits_with": 165,
+      "hits_without": 165,
+      "gap_pp": 0.0
+    }
+  ],
+  "worst_week": {
+    "week_start": "2022-10-30",
+    "n": 165,
+    "gap_pp": 0.0
+  },
+  "input_sha256": {
+    "snapshots": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+    "outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "with_scores": "f1751344ca63ea48fbb22d23b9f641fafe0cb1458ad12c5b1df26eca7c4f3957",
+    "without_scores": "8337666547f96e15e6f8b321e56ad4d124096c3160f3da884ea5848bad496e6b"
+  }
+}
