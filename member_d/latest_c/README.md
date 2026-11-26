@@ -34,6 +34,12 @@ all three are stacked. The K=10 gap is wider than on the Original pair (+2.05 �
 +1.16 → +2.35 pp mixed), because the refit lifts the arm that keeps the column and leaves the
 one without it at 91.4 / 91.3 %.
 
+The ten row-level tables behind this table (177.4 MB) ship as `D_test_scores_ow.zip`
+(133.4 MB compressed) on [`v1.3`](https://github.com/lydia060115/ML-Project/releases/tag/v1.3),
+with `test_results/SCORES_OW.md` as the index and a `MANIFEST.md` inside carrying every table's
+SHA-256. Re-grading those tables with A's grader returns these figures exactly — checked on
+`clean` and `mixed`, both arms.
+
 ## Single column, at the new recipe
 
 One telemetry column at a time is taken from the corrupted view, everything else from the clean
@@ -202,6 +208,7 @@ python member_d/demo/build_combined.py
 | `D_order_weighted_single_column_window1.json` | the same four mixes on the earlier window, rebuilt from the raw file |
 | `score_window1_single_column.py` | rebuilds the four views of that window from a clean bundle and its corrupted twin, scores both arms, asserts the control |
 | `../single_column/SCORES.md` | where the window's row-level tables live (release `v1.2`) |
+| `../test_results/SCORES_OW.md` | where the held-out row-level tables live (release `v1.3`) |
 | `D_intervals_*_ow_k{5,10,20}.json` | the six interval runs |
 | `D_group_cross_*_ow.json` / `.csv` | three cross tables: Test mixed, validation both corrupted, validation clean |
 | `D_stress_36_validation_ow.json` | the 36 stress cells, both arms, gaps and net hits |
