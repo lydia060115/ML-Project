@@ -52,7 +52,7 @@ region slots are not binding and the column has almost nothing left to decide. T
 saturation the earlier tables already showed, now with an interval around it.
 
 None of this replaces the 36-view grid or the single-column attribution; it puts an error bar
-on the headline number the review asked to see defended. The intervals are wide because the
+on the headline number itself. The intervals are wide because the
 window is short (six blocks), not because the effect is fragile — the same calculation on a
 longer window would tighten them.
 
