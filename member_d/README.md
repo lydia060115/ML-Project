@@ -32,6 +32,7 @@ member_d/
 ├─ requirements.txt             what a re-run needs (pandas / numpy / pyarrow / lightgbm / scikit-learn / duckdb); the page needs none
 ├─ METRICS.md                   the group's metric definitions on one page (coverage, the two alert ratios, weeks, region candidate volume, clock)
 ├─ PARITY.md                    step-by-step table: what B did, what C did, what D does, and the file that proves each step
+├─ REVIEW_RESPONSE.md           the external review's points on D, each mapped to its status and the file that answers it
 ├─ ABLATION.md                  the full experiment write-up: question, data flow, result, checks, limits, reproduction
 ├─ run_c_ablation.py            retrains both runs through C's own trainer, then replays and splits by week and by region candidate volume
 ├─ run_eta_ablation.py          supplementary ETA ablation
@@ -131,7 +132,7 @@ python demo\build_combined.py            # rewrites demo\combined_demo.html
 
 The builder reads only the English module resources and the four data files shipped beside it, plus `results/D_metrics.json`, `results/D_two_week.json` and `test_results/D_test_*.json` for the tables and the red curve. No absolute path is hard-coded anywhere.
 
-**Size.** The folder is 173 files / 201.2 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
+**Size.** The folder is 174 files / 201.2 MB, and the twelve score tables in it account for almost all of it: 139 MB for the ten Test tables and 28 MB for the two validation ones — plus 12 MB of robustness metrics, models and records, and about 1 MB for `single_column/`, `grouping/`, `boundaries/` and `intervals/`. The largest single file is 21.2 MB, so every file stays under GitHub's 25 MB browser-upload limit.
 
 **Everything that produced a number ships with the folder, scores included.** `D_training_record.json` carries the feature list, the region categories and the hyper-parameters, so a run can be re-scored *without retraining*: read `features` from the record, load `D_model.joblib` (`D_model.txt` is the same booster in LightGBM's own text format, readable with `Booster(model_file=...)`), and call `predict_proba` over the 2,568,244 validation snapshots — that reproduces 94.50% (with `courier_open_orders`) and 91.95% (without) exactly. The two intermediate validation score tables (`results/D_scores_*.parquet`, 27.9 MB together, `region_id, snapshot, order_id, score`) are committed next to the models, and the ten Test tables in `test_results/` are the exact files handed to A — so a reader can join key for key and check any number in this folder, not just trust it.
 
