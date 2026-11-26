@@ -10,6 +10,10 @@ All four checks use the same paired comparison as the rest of the folder: the Im
 model with `courier_open_orders` against the Improved model without it, same view, same
 quota, alert histories built by A's `pickup_pilot.select_alerts`.
 
+The same four checks on the order-weighted model C now ships are in `latest_c/`
+(`D_boundary_checks_*_ow.json`, `D_outage_rounds_*_ow.json`), with the readings in
+`latest_c/README.md`.
+
 ## 1. Week-to-week direction
 
 Weekly cells follow the first eligible day of the order, so weekly denominators do not add

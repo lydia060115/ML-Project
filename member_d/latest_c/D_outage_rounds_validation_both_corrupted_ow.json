@@ -1,0 +1,197 @@
+{
+  "label": "validation_both_corrupted_ow",
+  "split": "validation",
+  "protocol": {
+    "replay": "A's select_alerts, per (snapshot, region), score desc, order_id asc, one alert per order",
+    "outage_round": "the alert row itself carries continuous_outage = True",
+    "recovery_hit": "order first eligible inside a block, alert issued at or after the block end",
+    "outage_first_look": "known-late orders whose first eligible snapshot falls inside a block",
+    "align": "both arms share rows, labels and the same first-eligible snapshot"
+  },
+  "inputs": {
+    "rows": 2568244,
+    "known_late_orders": 7218,
+    "outage_windows": 1821,
+    "outage_first_look_orders": 46,
+    "outage_exposed_orders": 274
+  },
+  "budgets": {
+    "5": {
+      "with": {
+        "score_column": "score",
+        "alerts": 108879,
+        "alerts_during_outage": 1046,
+        "hits_during_outage": 27,
+        "hits_outside_outage": 5670,
+        "precision_during_outage_pct": 2.5813,
+        "cohort_alerts": 34,
+        "cohort_hits": 34,
+        "cohort_hits_during_block": 9,
+        "cohort_hits_after_block": 25,
+        "cohort_never_alerted": 12,
+        "exposed_hits": 240,
+        "exposed_hits_during_block": 27,
+        "exposed_hits_after_block": 213,
+        "exposed_never_alerted": 34
+      },
+      "without": {
+        "score_column": "score",
+        "alerts": 108001,
+        "alerts_during_outage": 898,
+        "hits_during_outage": 43,
+        "hits_outside_outage": 5321,
+        "precision_during_outage_pct": 4.7884,
+        "cohort_alerts": 41,
+        "cohort_hits": 41,
+        "cohort_hits_during_block": 12,
+        "cohort_hits_after_block": 29,
+        "cohort_never_alerted": 5,
+        "exposed_hits": 243,
+        "exposed_hits_during_block": 43,
+        "exposed_hits_after_block": 200,
+        "exposed_never_alerted": 31
+      },
+      "cohort": {
+        "denominator": 46,
+        "with_hits": 34,
+        "without_hits": 41,
+        "with_coverage_pct": 73.913,
+        "without_coverage_pct": 89.1304,
+        "net": -7,
+        "gap_pp": -15.2174,
+        "during_block_net": -3,
+        "after_block_net": -4
+      },
+      "during_outage_gap_precision_pp": -2.2071,
+      "cohort_exposed": {
+        "denominator": 274,
+        "with_hits": 240,
+        "without_hits": 243,
+        "with_coverage_pct": 87.5912,
+        "without_coverage_pct": 88.6861,
+        "net": -3,
+        "gap_pp": -1.0949,
+        "during_block_net": -16,
+        "after_block_net": 13
+      }
+    },
+    "10": {
+      "with": {
+        "score_column": "score",
+        "alerts": 172577,
+        "alerts_during_outage": 1683,
+        "hits_during_outage": 34,
+        "hits_outside_outage": 6799,
+        "precision_during_outage_pct": 2.0202,
+        "cohort_alerts": 41,
+        "cohort_hits": 41,
+        "cohort_hits_during_block": 16,
+        "cohort_hits_after_block": 25,
+        "cohort_never_alerted": 5,
+        "exposed_hits": 266,
+        "exposed_hits_during_block": 34,
+        "exposed_hits_after_block": 232,
+        "exposed_never_alerted": 8
+      },
+      "without": {
+        "score_column": "score",
+        "alerts": 172983,
+        "alerts_during_outage": 1375,
+        "hits_during_outage": 50,
+        "hits_outside_outage": 6573,
+        "precision_during_outage_pct": 3.6364,
+        "cohort_alerts": 43,
+        "cohort_hits": 43,
+        "cohort_hits_during_block": 18,
+        "cohort_hits_after_block": 25,
+        "cohort_never_alerted": 3,
+        "exposed_hits": 271,
+        "exposed_hits_during_block": 50,
+        "exposed_hits_after_block": 221,
+        "exposed_never_alerted": 3
+      },
+      "cohort": {
+        "denominator": 46,
+        "with_hits": 41,
+        "without_hits": 43,
+        "with_coverage_pct": 89.1304,
+        "without_coverage_pct": 93.4783,
+        "net": -2,
+        "gap_pp": -4.3478,
+        "during_block_net": -2,
+        "after_block_net": 0
+      },
+      "during_outage_gap_precision_pp": -1.6162,
+      "cohort_exposed": {
+        "denominator": 274,
+        "with_hits": 266,
+        "without_hits": 271,
+        "with_coverage_pct": 97.0803,
+        "without_coverage_pct": 98.9051,
+        "net": -5,
+        "gap_pp": -1.8248,
+        "during_block_net": -16,
+        "after_block_net": 11
+      }
+    },
+    "20": {
+      "with": {
+        "score_column": "score",
+        "alerts": 242047,
+        "alerts_during_outage": 2223,
+        "hits_during_outage": 52,
+        "hits_outside_outage": 7138,
+        "precision_during_outage_pct": 2.3392,
+        "cohort_alerts": 46,
+        "cohort_hits": 46,
+        "cohort_hits_during_block": 36,
+        "cohort_hits_after_block": 10,
+        "cohort_never_alerted": 0,
+        "exposed_hits": 274,
+        "exposed_hits_during_block": 52,
+        "exposed_hits_after_block": 222,
+        "exposed_never_alerted": 0
+      },
+      "without": {
+        "score_column": "score",
+        "alerts": 244551,
+        "alerts_during_outage": 1960,
+        "hits_during_outage": 60,
+        "hits_outside_outage": 7080,
+        "precision_during_outage_pct": 3.0612,
+        "cohort_alerts": 46,
+        "cohort_hits": 46,
+        "cohort_hits_during_block": 37,
+        "cohort_hits_after_block": 9,
+        "cohort_never_alerted": 0,
+        "exposed_hits": 274,
+        "exposed_hits_during_block": 60,
+        "exposed_hits_after_block": 214,
+        "exposed_never_alerted": 0
+      },
+      "cohort": {
+        "denominator": 46,
+        "with_hits": 46,
+        "without_hits": 46,
+        "with_coverage_pct": 100.0,
+        "without_coverage_pct": 100.0,
+        "net": 0,
+        "gap_pp": 0.0,
+        "during_block_net": -1,
+        "after_block_net": 1
+      },
+      "during_outage_gap_precision_pp": -0.722,
+      "cohort_exposed": {
+        "denominator": 274,
+        "with_hits": 274,
+        "without_hits": 274,
+        "with_coverage_pct": 100.0,
+        "without_coverage_pct": 100.0,
+        "net": 0,
+        "gap_pp": 0.0,
+        "during_block_net": -8,
+        "after_block_net": 8
+      }
+    }
+  }
+}

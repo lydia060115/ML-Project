@@ -6,6 +6,9 @@ that degrades in a way the training set never saw. This folder does: four corrup
 classes, three intensities each, three independent seeds, same validation period, same
 candidate keys, both arms scored on the identical rows.
 
+The same 36 views scored on the order-weighted arms are in
+`latest_c/D_stress_36_validation_ow.json` (36/36 positive, mean +3.19 pp).
+
 ## Design
 
 | Class | What changes | Intensities |

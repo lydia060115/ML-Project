@@ -85,6 +85,66 @@ a little where the quota is not binding. Week by week at K=10: validation clean 
 (worst +0.27 pp), validation both corrupted **6/6 positive** (worst +0.17 pp), Test mixed
 **4 positive / 2 negative** (worst −1.82 pp on 165 orders in the two-day final week).
 
+## Stress grid
+
+Thirty-six validation views — four corruption classes at three levels, three seeds each —
+scored on both arms at K=10:
+
+| class | cells | mean gap | min | max |
+|---|---|---|---|---|
+| noise only | 9 | +3.06 pp | +2.67 pp | +3.35 pp |
+| missing only | 9 | +3.27 pp | +2.77 pp | +3.69 pp |
+| outage only | 9 | +3.31 pp | +3.19 pp | +3.52 pp |
+| mixed | 9 | +3.13 pp | +2.91 pp | +3.51 pp |
+| **all** | **36** | **+3.19 pp** | **+2.67 pp** | **+3.69 pp** |
+
+36 of 36 cells positive, 8,298 net hits over the grid, median +3.21 pp. The cell that comes
+closest to zero is the mildest noise level, which is the input furthest from the corrupted view
+the arms are trained on.
+
+## Blackouts and the edges
+
+Orders whose load column was blank on their first eligible row, against the rest:
+
+| view | cohort | with | without | net | gap |
+|---|---|---|---|---|---|
+| validation both corrupted | first look blanked, 765 orders | 723 | 703 | +20 | +2.61 pp |
+| validation both corrupted | rest, 6,453 orders | 6,110 | 5,920 | +190 | +2.94 pp |
+| Test mixed | first look blanked, 877 orders | 837 | 807 | +30 | +3.42 pp |
+| Test mixed | rest, 7,293 orders | 6,814 | 6,652 | +162 | +2.22 pp |
+
+Replay after removing, on both sides, the carry-in cohort and every order whose outcome is
+unknown at the cutoff: validation drops 575 orders (15 carry-in, 560 unknown), leaving 7,203
+known lateness, 6,818 / 6,609, **+209, +2.90 pp** against +2.91 pp on the full view; Test drops
+16 (all carry-in), leaving 8,154, 7,635 / 7,443, **+192, +2.35 pp**, unchanged. Inside the
+blackout itself the tight budgets give back part of the gain — validation K=5 34 / 41
+(−15.22 pp on 46 orders), K=10 41 / 43 (−4.35 pp), K=20 46 / 46; Test −3.33 pp at K=5 and flat
+above. On the wider exposed cohort (274 validation, 209 Test) K=10 reads −1.82 pp and 0.00 pp,
+with the loss inside the block (−16) and the gain after it (+11).
+
+Two orders traced to their deadline. Validation rescues 18447 (region 43, first look
+2022-09-04 08:00, 19 open orders, 232 candidates): 102nd with the column, 101st without, then
+29th of 393 in the round it is alerted, 120 minutes before the deadline; the without arm never
+alerts it. Validation also loses 54221 (region 43, 2022-09-24 09:00, load blank at first look,
+443 candidates): 221st with, 257th without, and the without arm still alerts it as the 6th of
+306 with 30 minutes left. Test repeats the pair — 10496 (region 35, load 43, 413 candidates)
+moves 362 → 161 and is alerted 90 minutes ahead, 20536 (region 43, load 13, 333 candidates)
+moves 250 → 277 and is alerted only by the without arm.
+
+## Cost
+
+100,000 rows taken every 26th row of the key-sorted Test mixed view, 4 threads, feature
+selection included in every pass, two warm-up passes then three timed passes:
+
+| arm | passes (s) | median (s) | rows / s | bytes | trees |
+|---|---|---|---|---|---|
+| with | 0.224 / 0.194 / 0.193 | **0.1943** | 514,720 | 849,460 | 240 |
+| without | 0.152 / 0.152 / 0.150 | 0.1522 | 657,186 | 846,578 | 240 |
+
+**+27.66 %** median per pass for the workload column. The gap is wider than the byte or tree
+difference suggests because the column adds splits on every tree rather than rows to the score
+table; the whole Test mixed view is 2,600,831 candidates, about 5.1 s of scoring at this rate.
+
 ## Files
 
 | file | content |
@@ -95,6 +155,10 @@ a little where the quota is not binding. Week by week at K=10: validation clean 
 | `D_order_weighted_single_column.json` | four column mixes, both arms, invariance assertion |
 | `D_intervals_*_ow_k{5,10,20}.json` | the six interval runs |
 | `D_group_cross_*_ow.json` / `.csv` | the two cross tables |
+| `D_stress_36_validation_ow.json` | the 36 stress cells, both arms, gaps and net hits |
+| `D_boundary_checks_*_ow.json` | weekly direction, blackout cohort, replay, the two cases |
+| `D_outage_rounds_*_ow.json` | first-look cohort, exposed cohort, inside / after the block |
+| `D_cost_order_weighted.json` | the timing runs, machine, rows per second |
 | `cells/*_metrics.json` | A's grader output for the eight single-column cells |
 
 ```bash
@@ -106,8 +170,13 @@ python latest_c/run_order_weighted_ablation.py \
   --out /tmp/lade_order_weighted
 ```
 
+Add `--with-from-c` to take the with arm straight from `--c-model` and train only the without
+arm, which is what a new C model needs: the run then writes `mode: taken from C` in the
+replication block and everything downstream is unchanged.
+
 The script installs a duckdb parquet reader before calling A's `score_submission`, because the
 shipped scores hit the pyarrow `Repetition level histogram size mismatch` bug on this machine;
-readings, keys and replay rules are A's untouched code. The single-column, interval and cross
-runs reuse the shipped `single_column`, `intervals/run_interval_bootstrap.py` and
-`grouping/run_group_cross.py` scripts unchanged, only pointed at the new score tables.
+readings, keys and replay rules are A's untouched code. The single-column, interval, cross and
+boundary runs reuse the shipped `single_column`, `intervals/run_interval_bootstrap.py`,
+`grouping/run_group_cross.py`, `boundaries/run_boundary_checks.py` and
+`boundaries/run_outage_rounds.py` scripts unchanged, only pointed at the new score tables.

@@ -29,6 +29,9 @@ ap.add_argument("--validation-dir", required=True,
                 help="clean validation bundle (validation_snapshots.parquet + validation_outcomes.parquet)")
 ap.add_argument("--c-model", default=None,
                 help="optional path to C's shipped order_weighted.txt, used for the replication check")
+ap.add_argument("--with-from-c", action="store_true",
+                help="take the with arm straight from --c-model instead of retraining it; the without arm "
+                     "is still trained here, so a new C model needs one run and no retraining of the with arm")
 ap.add_argument("--out", default=os.path.join(os.environ.get("TEMP", "."), "lade_order_weighted"),
                 help="output folder for models, scores and D_order_weighted_sync.json")
 ARGS = ap.parse_args()
@@ -63,6 +66,14 @@ print(f"train {len(train):,} rows / {len(counts):,} orders / weight mean {weight
 
 arms = {}
 for arm in ("with", "without"):
+    if arm == "with" and ARGS.with_from_c:
+        if not ARGS.c_model:
+            raise SystemExit("--with-from-c needs --c-model")
+        booster = lgb.Booster(model_file=ARGS.c_model)
+        cols = list(booster.feature_name())
+        arms[arm] = (booster, cols)
+        print(f"with: taken from {ARGS.c_model}, {len(cols)} features", flush=True)
+        continue
     cols = BASE + [WORKLOAD] if arm == "with" else BASE[:]
     x = train[cols].copy()
     x["region_id"] = x["region_id"].astype(pd.CategoricalDtype(categories=cats))
@@ -81,7 +92,8 @@ if ARGS.c_model:
     diff = np.abs(lgb.Booster(model_file=ARGS.c_model).predict(x) - arms["with"][0].predict(x))
     replication = {"reference": str(ARGS.c_model), "rows": int(len(cand)),
                    "max_abs_diff": float(diff.max()), "mean_abs_diff": float(diff.mean()),
-                   "identical": bool(diff.max() == 0.0)}
+                   "identical": bool(diff.max() == 0.0),
+                   "mode": "taken from C" if ARGS.with_from_c else "retrained here"}
     print(f"replication: max |diff| {diff.max():.3e} on {len(cand):,} rows", flush=True)
 
 
