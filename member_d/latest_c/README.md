@@ -145,6 +145,22 @@ selection included in every pass, two warm-up passes then three timed passes:
 difference suggests because the column adds splits on every tree rather than rows to the score
 table; the whole Test mixed view is 2,600,831 candidates, about 5.1 s of scoring at this rate.
 
+## Figures and the demo page
+
+Both pictures and the page read this folder, so nothing on screen quotes the older pair:
+`figures/make_figures.py` draws the cross-table panel from `D_group_cross_test_mixed_ow.json`
+and the column panel from `D_order_weighted_single_column.json` plus the outage rows of
+`D_order_weighted_sync.json`; `demo/build_combined.py` builds its three tables from
+`D_metrics_ow.json`, `D_two_week_ow.json`, `D_test_metrics_ow.json` and
+`D_test_buckets_ow.json`, with B0's reference row left as B published it. The page keeps C's
+own module at the top untouched — that panel is C's snapshot — and the ablation section below
+it is the order-weighted comparison.
+
+```bash
+python member_d/figures/make_figures.py
+python member_d/demo/build_combined.py
+```
+
 ## Files
 
 | file | content |
@@ -154,11 +170,15 @@ table; the whole Test mixed view is 2,600,831 candidates, about 5.1 s of scoring
 | `order_weighted_with.txt` / `order_weighted_without.txt` | the two arms, 7 and 6 inputs |
 | `D_order_weighted_single_column.json` | four column mixes, both arms, invariance assertion |
 | `D_intervals_*_ow_k{5,10,20}.json` | the six interval runs |
-| `D_group_cross_*_ow.json` / `.csv` | the two cross tables |
+| `D_group_cross_*_ow.json` / `.csv` | three cross tables: Test mixed, validation both corrupted, validation clean |
 | `D_stress_36_validation_ow.json` | the 36 stress cells, both arms, gaps and net hits |
 | `D_boundary_checks_*_ow.json` | weekly direction, blackout cohort, replay, the two cases |
 | `D_outage_rounds_*_ow.json` | first-look cohort, exposed cohort, inside / after the block |
 | `D_cost_order_weighted.json` | the timing runs, machine, rows per second |
+| `D_metrics_ow.json` | the validation numbers in the shape the page and the summary tables read |
+| `D_two_week_ow.json` | the three contiguous fortnight blocks |
+| `D_test_metrics_ow.json` | the five held-out views, both arms, B0's row beside them |
+| `D_test_buckets_ow.json` | the held-out clock and week buckets |
 | `cells/*_metrics.json` | A's grader output for the eight single-column cells |
 
 ```bash

@@ -1,0 +1,36 @@
+{
+  "blocks": {
+    "10": [
+      {
+        "block": "2022-08-20..2022-09-02 (first two weeks)",
+        "days": 14,
+        "known_late_orders": 2307,
+        "with_workload_hits": 2265,
+        "without_workload_hits": 2245,
+        "with_workload_coverage": 98.18,
+        "without_workload_coverage": 97.31,
+        "delta_pp": 0.87
+      },
+      {
+        "block": "2022-09-03..2022-09-16 (middle two weeks)",
+        "days": 14,
+        "known_late_orders": 3481,
+        "with_workload_hits": 3252,
+        "without_workload_hits": 3083,
+        "with_workload_coverage": 93.42,
+        "without_workload_coverage": 88.57,
+        "delta_pp": 4.85
+      },
+      {
+        "block": "2022-09-17..2022-10-01 (closing eight days)",
+        "days": 8,
+        "known_late_orders": 1430,
+        "with_workload_hits": 1349,
+        "without_workload_hits": 1295,
+        "with_workload_coverage": 94.34,
+        "without_workload_coverage": 90.56,
+        "delta_pp": 3.78
+      }
+    ]
+  }
+}

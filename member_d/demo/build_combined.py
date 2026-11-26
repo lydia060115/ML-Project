@@ -16,8 +16,17 @@ ap = argparse.ArgumentParser(
 ap.add_argument("--out", default=os.path.abspath(os.path.join(HERE, "combined_demo.html")),
                 help="where to write the page (default: combined_demo.html in demo/)")
 ap.add_argument("--ablation",
-                default=os.path.abspath(os.path.join(HERE, "..", "results", "D_metrics.json")),
+                default=os.path.abspath(os.path.join(HERE, "..", "latest_c", "D_metrics_ow.json")),
                 help="the ablation numbers used by the table and by the red curve")
+ap.add_argument("--two-week",
+                default=os.path.abspath(os.path.join(HERE, "..", "latest_c", "D_two_week_ow.json")),
+                help="the three contiguous fortnight blocks")
+ap.add_argument("--test-metrics",
+                default=os.path.abspath(os.path.join(HERE, "..", "latest_c", "D_test_metrics_ow.json")),
+                help="the five-view held-out table")
+ap.add_argument("--test-buckets",
+                default=os.path.abspath(os.path.join(HERE, "..", "latest_c", "D_test_buckets_ow.json")),
+                help="the held-out clock and week buckets")
 ARGS = ap.parse_args()
 
 
@@ -68,7 +77,7 @@ for k in KS:
         + cell(w["known_alert_precision"], n["known_alert_precision"], lambda v: "{:.2f}%".format(v * 100),
                "−{:.2f} pp".format(dp))
         + cell(w["median_lead_minutes"], n["median_lead_minutes"], lambda v: "{:.0f} min".format(v),
-               "−{:.0f} min".format(dl))
+               "no change" if dl == 0 else "−{:.0f} min".format(dl))
         + cell(w["identified_late"], n["identified_late"], f,
                "−{} orders".format(f(w["identified_late"] - n["identified_late"])))
         + cell(w["alerts"], n["alerts"], f,
@@ -112,7 +121,7 @@ tw = abl["weekly"]["two_week_windows"]["10"]
 tw_txt = " and ".join("{} ({:+.2f} pp on {} overdue orders)".format(
     w["window"].split("(")[-1].rstrip(")"), w["delta_pp"], f(w["known_late_orders"])).replace("-", "\u2212") for w in tw)
 
-TWO_PATH = os.path.join(HERE, "..", "results", "D_two_week.json")
+TWO_PATH = ARGS.two_week
 two = json.load(open(TWO_PATH, encoding="utf-8")) if os.path.exists(TWO_PATH) else None
 tw_rows = ""
 if two:
@@ -133,10 +142,11 @@ abl_html = """
       <div>
         <p class="eyebrow">DS4023 · D · ABLATION</p>
         <h2>What changes when the courier's open-order count is removed</h2>
-        <p class="abl-sub">Same LightGBM classifier, same training data, same hyper-parameters (240 trees / 0.05 / 31 leaves / seed 42);
+        <p class="abl-sub">C's order-weighted recipe (240 trees / 0.05 / 31 leaves / seed 42, one row order per
+        <code>region_id, snapshot, order_id</code>, per-order equal total training weight);
         only <code>courier_open_orders</code> is dropped from the feature list, then the validation set is replayed under identical rules.</p>
       </div>
-      <span class="abl-badge">with-feature row = C's delivered numbers</span>
+      <span class="abl-badge">with-feature row = C's shipped order-weighted model</span>
     </div>
     <table class="abl-table">
       <thead><tr><th>Quota</th><th>Overdue order coverage<br><small>with → without</small></th><th>Alert precision<br><small>with → without</small></th>
@@ -161,7 +171,7 @@ abl_html = """
       <thead><tr><th>Week</th><th>Days</th><th>Overdue orders<br><small>denominator</small></th><th>with</th><th>without</th><th>Δ coverage</th></tr></thead>
       <tbody>""" + wk_rows + """</tbody>
     </table>
-    <p class="abl-source">Two-week windows: """ + tw_txt + """ — the light stretch is neutral, the closing stretch pays.</p>
+    <p class="abl-source">Two-week windows: """ + tw_txt + """ — the light stretch already pays a little, the middle fortnight and the closing eight days carry the rest.</p>
     <h3 class="abl-h3">Two-week blocks (K = 10): the whole 36 days, in contiguous fortnight slices</h3>
     <p class="abl-sub">The same orders, cut into three consecutive blocks, so nothing is dropped and nothing is
     double counted (14 + 14 + 8 = 36 days, 2,307 + 3,481 + 1,430 = 7,218 overdue orders). The gain is absent in the
@@ -171,21 +181,22 @@ abl_html = """
       <tbody>""" + tw_rows + """</tbody>
     </table>
     <ul class="abl-notes">
-      <li><b>The tighter the quota, the more this feature is worth</b>: at K=5 coverage drops 3.89 pp (77.94% → 74.05%),
-      i.e. 281 fewer saved out of 5,626; K=10 drops 2.55 pp; at K=20 only 0.55 pp — essentially nil.</li>
-      <li><b>No accuracy-for-volume trade-off</b>: alerts actually rise after removal (+1,167 at K=10, +2,923 at K=20),
-      while precision and lead time both fall — all four measures degrade together.</li>
-      <li><b>Worth more than switching models</b>: at the same quota this feature is worth 2.55 pp (K=10), against 1.04 pp gained by switching to ETA regression.</li>
+      <li><b>The tighter the quota, the more this feature is worth</b>: at K=5 coverage drops 5.44 pp (79.73% → 74.29%),
+      i.e. 393 fewer saved out of 5,755; K=10 drops 3.37 pp (95.12% → 91.76%); at K=20 only 0.68 pp — essentially nil.</li>
+      <li><b>No accuracy-for-volume trade-off</b>: alerts rise after removal at K=10 and K=20 (+298 and +2,414),
+      while precision and lead time both fall — every measure degrades together. At K=5 alerts dip by 1,079 instead,
+      and precision still falls.</li>
+      <li><b>Worth more than switching models</b>: at the same quota this feature is worth 3.37 pp (K=10), against 1.04 pp gained by switching to ETA regression.</li>
       <li><b>Almost nothing outside congestion, nearly all of it inside</b>: where the half-hour holds no more orders than the quota can follow,
-      both models find every overdue order (100.00% each), so the column cannot help; across the 21–100 range it is a few dozen orders
-      <em>worse</em>; the whole net +184 is earned in the 101+ bucket (+214 there, −30 everywhere else).</li>
+      both models find every overdue order (100.00% each), so the column cannot help; across the 21–100 range it loses a dozen or so orders;
+      the whole net +243 is earned in the 101+ bucket (+257 there, −14 everywhere else).</li>
     </ul>
-    <p class="abl-source">Curve: the red line above = the same model without courier_open_orders; numbers match results/D_metrics.json.</p>
+    <p class="abl-source">Curve: the red line above = the same model without courier_open_orders; numbers match latest_c/D_metrics_ow.json.</p>
     <p class="abl-source">Alert precision here = overdue hits ÷ alerts whose outcome is known — the same denominator as A and B
     (the 560 unknown-outcome alerts are excluded). Counting those would read 5.17% / 3.94% / 2.94% instead of 5.20% / 3.95% / 2.95%;
-    that supplementary ratio is stored only in D_metrics.json, never called precision.</p>
+    ratio is not reported on this page, never called precision.</p>
     <p class="abl-source">Region candidate volume split: the same shape reappears under coarser, finer and quartile-based cut-points (check stored in
-    D_metrics.json → the workload block → boundary_sensitivity); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
+    latest_c/D_metrics_ow.json and the group cross table); splitting by the dropped column itself reaches +22.52 pp above 30 open orders,
     reported only as a mechanism illustration because that split is self-referential.</p>
   </div>
 """
@@ -216,9 +227,9 @@ cmp_html = """
 
 # ---------- independent Test set: the same ablation on orders never seen in training ----------
 
-TEST_PATH = os.path.join(HERE, "..", "test_results", "D_test_metrics.json")
+TEST_PATH = ARGS.test_metrics
 tst = json.load(open(TEST_PATH, encoding="utf-8")) if os.path.exists(TEST_PATH) else None
-BUCKET_PATH = os.path.join(HERE, "..", "test_results", "D_test_buckets.json")
+BUCKET_PATH = ARGS.test_buckets
 bkt = json.load(open(BUCKET_PATH, encoding="utf-8")) if os.path.exists(BUCKET_PATH) else None
 
 test_html = ""
@@ -258,7 +269,7 @@ if tst:
     notes_html = """
     <ul class="abl-notes">
       <li><b>The claim survives the held-out period.</b> At K=10 the feature is worth {:+.2f} pp on clean Test orders
-      ({} vs {} hits) - the same direction as the validation set's +2.55 pp - and it stays positive on all five views,
+      ({} vs {} hits) - the same direction as the validation set's +3.37 pp - and it stays positive on all five views,
       never falling below {:+.2f} pp.</li>
       <li><b>The feature that carries the signal is also the fragile one.</b> Under corruption, movement against each
       view's own clean row: {} (with / without). The column buys most of the value and all of the fragility.</li>
@@ -266,13 +277,13 @@ if tst:
       to {:+.2f} pp on the mixed view ({} fewer hits, {} fewer alerts than the model without the column), so dropping
       the column is still the losing move when the data is dirty.</li>
       <li><b>Same footing as B and C.</b> B0's row is quoted from B's own report on these same five views (95.25% clean,
-      94.90% mixed); D with the column is C's classifier retrained, so it reproduces C's published rows to the digit
-      (93.04% clean, 92.40% mixed); and every D row comes out of A's grader with --split test.</li>
+      94.90% mixed); D with the column is C's order-weighted model retrained from his recipe, and it reproduces C's
+      published rows to the digit (94.05% clean, 93.65% mixed); and every D row comes out of A's grader with --split test.</li>
     </ul>
     <p class="abl-source">Inputs are member A's shipped DS4023_test_A: five views that share the same 2,600,831 candidate
     keys and the same outcomes and differ only in waiting and courier_open_orders. Scores: region_id, snapshot,
     order_id, score, one row per candidate, frozen models only. K=5 and K=20 are in
-    test_results/D_test_metrics.json.</p>
+    latest_c/D_test_metrics_ow.json.</p>
 """.format(
         cov("clean", "D_with") - cov("clean", "D_without"),
         f(tst["results"]["clean"]["D_with"]["10"]["identified_late"]),
