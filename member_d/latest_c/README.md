@@ -70,8 +70,16 @@ The direction repeats at every budget: K=5 gaps are 3.47–4.99 pp and K=20 0.03
 workload column is still the one that costs the with arm (0.95 → 0.42 pp, 3,914 → 3,893 hits),
 corrupting `waiting` still widens the gap rather than shrinking it, and the without arm again
 returns bit-identical scores across the two workload-corrupted views (max |difference| 0.0 on
-2,237,927 rows). The gaps are smaller than in the shipped window simply because this window is
-easier: both arms already cover about 97 % of known-late orders there.
+2,237,927 rows; the parquet files themselves are byte-identical, same SHA-256). The gaps are
+smaller than in the shipped window simply because this window is easier: both arms already cover
+about 97 % of known-late orders there.
+
+The eight row-level tables (108.9 MB) are too large for the repository and ship as
+`D_column_scores_ow.zip` (90.6 MB compressed) on
+[`v1.2`](https://github.com/lydia060115/ML-Project/releases/tag/v1.2), with a `MANIFEST.md`
+inside carrying each table's SHA-256, both bundle hashes and the three commands that rebuild
+the window. `score_window1_single_column.py` in this folder is the scorer; a rerun from it
+reproduced the eight tables byte for byte.
 
 
 ## Confidence intervals
@@ -192,6 +200,8 @@ python member_d/demo/build_combined.py
 | `order_weighted_with.txt` / `order_weighted_without.txt` | the two arms, 7 and 6 inputs |
 | `D_order_weighted_single_column.json` | four column mixes, both arms, invariance assertion |
 | `D_order_weighted_single_column_window1.json` | the same four mixes on the earlier window, rebuilt from the raw file |
+| `score_window1_single_column.py` | rebuilds the four views of that window from a clean bundle and its corrupted twin, scores both arms, asserts the control |
+| `../single_column/SCORES.md` | where the window's row-level tables live (release `v1.2`) |
 | `D_intervals_*_ow_k{5,10,20}.json` | the six interval runs |
 | `D_group_cross_*_ow.json` / `.csv` | three cross tables: Test mixed, validation both corrupted, validation clean |
 | `D_stress_36_validation_ow.json` | the 36 stress cells, both arms, gaps and net hits |

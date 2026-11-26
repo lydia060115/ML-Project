@@ -39,3 +39,13 @@ python member_d/single_column/run_window_matrix.py \
 
 The second command writes the 16 metrics files and the four json summaries; the score tables
 are the intermediate it leaves behind, and they are what the archive carries.
+
+## The order-weighted tables for the same window
+
+The eight row-level tables behind `latest_c/D_order_weighted_single_column_window1.json`
+(both order-weighted arms on the same four views, 108.9 MB raw) also stay out of the repository.
+They ship as **`D_column_scores_ow.zip`** (90.6 MB compressed) on
+[`v1.2`](https://github.com/lydia060115/ML-Project/releases/tag/v1.2), with the same
+`MANIFEST.md` treatment: byte size, SHA-256 and the three commands that rebuild the window.
+`member_d/latest_c/score_window1_single_column.py` is the scorer, and a rerun from it reproduced
+those eight tables byte for byte.
