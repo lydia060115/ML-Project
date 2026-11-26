@@ -54,6 +54,8 @@ values (verified column by column).
 
 All 36 cells, K=10: gap +2.05 to +3.33 pp, net +148 to +240 hits, positive in 36 of 36.
 
+**Week by week.** The cell-level sign is not the whole story, so every cell now carries the grader's six seven-day blocks as well (`weekly` in the json, and `weekly_summary` at the top). Across the grid that is 216 week cells: **201 positive, 15 negative**, and the worst single week is **-0.60 pp** on 1,176 orders (noise only, high intensity, seed 20261125, week of 08-27). The per-cell minimum sits between -0.60 and +0.51 pp, so the grid says the same thing the boundary work says: the whole-period sign is stable, individual weeks are not. No cell has a negative whole-period gap while all six of its weeks are also negative - the losses are always one or two weeks inside a positive cell.
+
 Across the grid the paired gap stays positive in 36 of 36 cells, averaging +2.70 pp, between +3.33 pp (mixed middle seed 20261125) and +2.05 pp (noise only high seed 20261124). The three seeds inside a class-intensity cell sit within a couple of tenths of a point of each other, so the number that moves is the intensity, not the draw. By class, the mean gap is +2.36 pp under noise, +2.92 under random missing blocks, +2.75 under courier-day blackouts and +2.76 when all three arrive together. Within noise the intensity ladder gives +2.53, +2.42 and +2.11 pp; within missing it gives +2.78, +3.02 and +2.95; within outage +2.78, +2.72 and +2.74. The reading is that the workload column survives every degradation the course supplies, and the one axis that erodes it is noise: the ladder falls 0.42 pp from the lowest to the highest intensity, because noise perturbs the queue reading itself and the arm that carries the column is no longer reading a clean number. Missing blocks and blackouts instead leave the gap flat or slightly wider (+2.92 pp and +2.75 pp, against +2.36 under noise), since there the column is either absent for a stretch or partially removed - the arm that still has it, in the rounds where it survives, wins by more. Stacking the three (+2.76 pp) lands between those regimes rather than below them: the outage component takes the column away exactly for the loaded couriers, while noise and missing pull in the same direction, so the gain narrows but never closes.
 
 ## What this cannot say
@@ -72,7 +74,8 @@ model capacity.
 | `gen_views.py` | generates the 36 views, resumable |
 | `score_views.py` | scores and grades whichever views exist, resumable, rewrites the summary after each cell |
 | `run_stress_36.py` | one call that does both |
-| `D_stress_36_validation.json` | 36 cells: per-arm coverage, hits, alerts, precision, net hits, gap, and the corruption actually applied |
+| `D_stress_36_validation.json` | 36 cells: per-arm coverage, hits, alerts, precision, net hits, gap, the corruption actually applied, and the six per-week blocks of both arms |
+| `rebuild_weekly.py` | attaches the per-week blocks to every cell from the shipped metric files, without rescoring |
 | `build_readme.py` | regenerates the tables above from the JSON |
 
 ## Commands
@@ -81,6 +84,8 @@ model capacity.
 python member_d/stress/gen_views.py <DS4023_test_A> <clean validation bundle> <0000.parquet> <work dir>
 python member_d/stress/score_views.py --test-dir <DS4023_test_A> --pkg <member_d> --out <work dir>
 python member_d/stress/build_readme.py --json <work dir>/D_stress_36_validation.json
+python member_d/stress/rebuild_weekly.py --scores-dir <work dir>/scores \
+    --grid <work dir>/D_stress_36_validation.json --out <work dir>/D_stress_36_validation.json
 ```
 
 Generation is about a minute per view; scoring and grading about half a minute per cell,

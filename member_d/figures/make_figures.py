@@ -69,7 +69,7 @@ def column_figure():
     views = [("d_clean", "clean"), ("d_wait_corrupted", "waiting\ncorrupted"),
              ("d_orders_corrupted", "workload\ncorrupted"), ("d_both_corrupted", "both\ncorrupted")]
 
-    fig, axes = plt.subplots(1, 2, figsize=(11.5, 4.4), dpi=200, gridspec_kw={"width_ratios": [3, 1.15]})
+    fig, axes = plt.subplots(1, 2, figsize=(12.2, 4.6), dpi=200, gridspec_kw={"width_ratios": [3, 1.35]})
     ax = axes[0]
     x = np.arange(len(views))
     width = 0.2
@@ -106,7 +106,29 @@ def column_figure():
     ax2.set_ylabel("coverage (%)")
     ax2.grid(axis="y", alpha=0.25)
 
+    rounds_path = PKG / "boundaries" / "D_outage_rounds_test_mixed.json"
+    caption_lines = []
+    if rounds_path.exists():
+        block = json.loads(rounds_path.read_text(encoding="utf-8"))["budgets"]["10"]
+        with_during, without_during = block["with"], block["without"]
+        caption_lines.append(
+            "while the feed is down: "
+            f"{with_during['alerts_during_outage']:,} alerts / {with_during['hits_during_outage']} hits "
+            f"({with_during['precision_during_outage_pct']:.2f}%) vs "
+            f"{without_during['alerts_during_outage']:,} / {without_during['hits_during_outage']} "
+            f"({without_during['precision_during_outage_pct']:.2f}%)"
+        )
+    caption_lines.append(
+        "blackout case 10,496: rescued, +204 places, 90-150 min lead  |  "
+        "case 15,752: crowded out, -46 places, alerted 30 min before cutoff"
+    )
+    fig.text(
+        0.02, 0.015, "\n".join(caption_lines),
+        fontsize=6.6, va="bottom", ha="left", color="#444444",
+    )
+
     fig.tight_layout()
+    fig.subplots_adjust(bottom=0.26)
     out = FIG / "fig2_column_panel.png"
     fig.savefig(out)
     plt.close(fig)

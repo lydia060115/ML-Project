@@ -5,7 +5,7 @@ read against.
 
 | File | What it is |
 | --- | --- |
-| `D_report.pdf` | the paper, five pages, two-column, IEEE-ish layout: abstract, protocol, design, six result sections, threats, conclusion, references |
+| `D_report.pdf` | the paper, four pages, two-column, IEEE-ish layout: abstract, protocol, design, six result sections, threats, conclusion, references |
 | `D_report.html` | its source; print it to PDF with Edge, see below |
 | `D_slides.pdf` | twelve slides, 16:9, for the presentation slot |
 | `D_slides.html` | its source, same printing route |

@@ -26,7 +26,77 @@
       "gap_pp": 2.5631,
       "rows_affected": 432882,
       "rows_total": 2568244,
-      "affected_fraction": 0.16855174196844225
+      "affected_fraction": 0.16855174196844225,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1117,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 98.7622,
+          "gap_pp": 0.2653,
+          "net": 3
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1457,
+          "without_hits": 1427,
+          "with_coverage_pct": 95.4158,
+          "without_coverage_pct": 93.4512,
+          "gap_pp": 1.9646,
+          "net": 30
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1780,
+          "without_hits": 1672,
+          "with_coverage_pct": 91.0952,
+          "without_coverage_pct": 85.5681,
+          "gap_pp": 5.5271,
+          "net": 108
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 233,
+          "without_hits": 215,
+          "with_coverage_pct": 90.3101,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.9767,
+          "net": 18
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "noise_only_low_s20261125",
@@ -53,7 +123,77 @@
       "gap_pp": 2.5353,
       "rows_affected": 431908,
       "rows_total": 2568244,
-      "affected_fraction": 0.16817249451376115
+      "affected_fraction": 0.16817249451376115,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.7073,
+          "net": 8
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1426,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 93.3857,
+          "gap_pp": 1.8337,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1778,
+          "without_hits": 1666,
+          "with_coverage_pct": 90.9928,
+          "without_coverage_pct": 85.261,
+          "gap_pp": 5.7318,
+          "net": 112
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1106,
+          "without_hits": 1085,
+          "with_coverage_pct": 94.3686,
+          "without_coverage_pct": 92.5768,
+          "gap_pp": 1.7918,
+          "net": 21
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 230,
+          "without_hits": 216,
+          "with_coverage_pct": 89.1473,
+          "without_coverage_pct": 83.7209,
+          "gap_pp": 5.4264,
+          "net": 14
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "noise_only_low_s20261126",
@@ -80,7 +220,77 @@
       "gap_pp": 2.4937,
       "rows_affected": 435282,
       "rows_total": 2568244,
-      "affected_fraction": 0.1694862326165271
+      "affected_fraction": 0.1694862326165271,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1124,
+          "without_hits": 1118,
+          "with_coverage_pct": 99.3811,
+          "without_coverage_pct": 98.8506,
+          "gap_pp": 0.5305,
+          "net": 6
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1132,
+          "without_hits": 1132,
+          "with_coverage_pct": 96.2585,
+          "without_coverage_pct": 96.2585,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1447,
+          "without_hits": 1427,
+          "with_coverage_pct": 94.761,
+          "without_coverage_pct": 93.4512,
+          "gap_pp": 1.3098,
+          "net": 20
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1784,
+          "without_hits": 1667,
+          "with_coverage_pct": 91.2999,
+          "without_coverage_pct": 85.3122,
+          "gap_pp": 5.9877,
+          "net": 117
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1106,
+          "without_hits": 1085,
+          "with_coverage_pct": 94.3686,
+          "without_coverage_pct": 92.5768,
+          "gap_pp": 1.7918,
+          "net": 21
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 215,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "noise_only_middle_s20261124",
@@ -107,7 +317,77 @@
       "gap_pp": 2.3414,
       "rows_affected": 831510,
       "rows_total": 2568244,
-      "affected_fraction": 0.32376596616209363
+      "affected_fraction": 0.32376596616209363,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.3537,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1133,
+          "without_hits": 1134,
+          "with_coverage_pct": 96.3435,
+          "without_coverage_pct": 96.4286,
+          "gap_pp": -0.085,
+          "net": -1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1455,
+          "without_hits": 1422,
+          "with_coverage_pct": 95.2849,
+          "without_coverage_pct": 93.1238,
+          "gap_pp": 2.1611,
+          "net": 33
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1778,
+          "without_hits": 1675,
+          "with_coverage_pct": 90.9928,
+          "without_coverage_pct": 85.7216,
+          "gap_pp": 5.2712,
+          "net": 103
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1101,
+          "without_hits": 1084,
+          "with_coverage_pct": 93.942,
+          "without_coverage_pct": 92.4915,
+          "gap_pp": 1.4505,
+          "net": 17
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 229,
+          "without_hits": 216,
+          "with_coverage_pct": 88.7597,
+          "without_coverage_pct": 83.7209,
+          "gap_pp": 5.0388,
+          "net": 13
+        }
+      ],
+      "weekly_min_gap_pp": -0.085,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "noise_only_middle_s20261125",
@@ -134,7 +414,77 @@
       "gap_pp": 2.4661,
       "rows_affected": 830597,
       "rows_total": 2568244,
-      "affected_fraction": 0.32341047034471804
+      "affected_fraction": 0.32341047034471804,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1121,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.1158,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.4421,
+          "net": 5
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1451,
+          "without_hits": 1427,
+          "with_coverage_pct": 95.0229,
+          "without_coverage_pct": 93.4512,
+          "gap_pp": 1.5717,
+          "net": 24
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1775,
+          "without_hits": 1661,
+          "with_coverage_pct": 90.8393,
+          "without_coverage_pct": 85.0051,
+          "gap_pp": 5.8342,
+          "net": 114
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1104,
+          "without_hits": 1085,
+          "with_coverage_pct": 94.198,
+          "without_coverage_pct": 92.5768,
+          "gap_pp": 1.6212,
+          "net": 19
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 233,
+          "without_hits": 217,
+          "with_coverage_pct": 90.3101,
+          "without_coverage_pct": 84.1085,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "noise_only_middle_s20261126",
@@ -161,7 +511,77 @@
       "gap_pp": 2.466,
       "rows_affected": 826057,
       "rows_total": 2568244,
-      "affected_fraction": 0.3216427255354242
+      "affected_fraction": 0.3216427255354242,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1124,
+          "without_hits": 1120,
+          "with_coverage_pct": 99.3811,
+          "without_coverage_pct": 99.0274,
+          "gap_pp": 0.3537,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1134,
+          "without_hits": 1130,
+          "with_coverage_pct": 96.4286,
+          "without_coverage_pct": 96.0884,
+          "gap_pp": 0.3401,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1450,
+          "without_hits": 1426,
+          "with_coverage_pct": 94.9574,
+          "without_coverage_pct": 93.3857,
+          "gap_pp": 1.5717,
+          "net": 24
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1777,
+          "without_hits": 1667,
+          "with_coverage_pct": 90.9417,
+          "without_coverage_pct": 85.3122,
+          "gap_pp": 5.6295,
+          "net": 110
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1103,
+          "without_hits": 1085,
+          "with_coverage_pct": 94.1126,
+          "without_coverage_pct": 92.5768,
+          "gap_pp": 1.5358,
+          "net": 18
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 214,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 82.9457,
+          "gap_pp": 6.9767,
+          "net": 18
+        }
+      ],
+      "weekly_min_gap_pp": 0.3401,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "noise_only_high_s20261124",
@@ -188,7 +608,77 @@
       "gap_pp": 2.0504,
       "rows_affected": 1499404,
       "rows_total": 2568244,
-      "affected_fraction": 0.5838245898754169
+      "affected_fraction": 0.5838245898754169,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1118,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 98.8506,
+          "gap_pp": 0.1768,
+          "net": 2
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1128,
+          "without_hits": 1132,
+          "with_coverage_pct": 95.9184,
+          "without_coverage_pct": 96.2585,
+          "gap_pp": -0.3401,
+          "net": -4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1447,
+          "without_hits": 1429,
+          "with_coverage_pct": 94.761,
+          "without_coverage_pct": 93.5822,
+          "gap_pp": 1.1788,
+          "net": 18
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1775,
+          "without_hits": 1673,
+          "with_coverage_pct": 90.8393,
+          "without_coverage_pct": 85.6192,
+          "gap_pp": 5.2201,
+          "net": 102
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1103,
+          "without_hits": 1087,
+          "with_coverage_pct": 94.1126,
+          "without_coverage_pct": 92.7474,
+          "gap_pp": 1.3652,
+          "net": 16
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 217,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 84.1085,
+          "gap_pp": 5.4264,
+          "net": 14
+        }
+      ],
+      "weekly_min_gap_pp": -0.3401,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "noise_only_high_s20261125",
@@ -215,7 +705,77 @@
       "gap_pp": 2.1751,
       "rows_affected": 1498215,
       "rows_total": 2568244,
-      "affected_fraction": 0.5833616276335114
+      "affected_fraction": 0.5833616276335114,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1119,
+          "without_hits": 1115,
+          "with_coverage_pct": 98.939,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.3537,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1128,
+          "without_hits": 1135,
+          "with_coverage_pct": 95.9184,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": -0.5952,
+          "net": -7
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1457,
+          "without_hits": 1429,
+          "with_coverage_pct": 95.4158,
+          "without_coverage_pct": 93.5822,
+          "gap_pp": 1.8337,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1762,
+          "without_hits": 1663,
+          "with_coverage_pct": 90.174,
+          "without_coverage_pct": 85.1075,
+          "gap_pp": 5.0665,
+          "net": 99
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1103,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.1126,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 1.7065,
+          "net": 20
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 233,
+          "without_hits": 220,
+          "with_coverage_pct": 90.3101,
+          "without_coverage_pct": 85.2713,
+          "gap_pp": 5.0388,
+          "net": 13
+        }
+      ],
+      "weekly_min_gap_pp": -0.5952,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "noise_only_high_s20261126",
@@ -242,7 +802,77 @@
       "gap_pp": 2.1058,
       "rows_affected": 1494079,
       "rows_total": 2568244,
-      "affected_fraction": 0.5817511887499786
+      "affected_fraction": 0.5817511887499786,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1120,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 99.0274,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1130,
+          "without_hits": 1131,
+          "with_coverage_pct": 96.0884,
+          "without_coverage_pct": 96.1735,
+          "gap_pp": -0.085,
+          "net": -1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1434,
+          "without_hits": 1426,
+          "with_coverage_pct": 93.9096,
+          "without_coverage_pct": 93.3857,
+          "gap_pp": 0.5239,
+          "net": 8
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1768,
+          "without_hits": 1665,
+          "with_coverage_pct": 90.4811,
+          "without_coverage_pct": 85.2098,
+          "gap_pp": 5.2712,
+          "net": 103
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1106,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.3686,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 1.9625,
+          "net": 23
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 212,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 82.1705,
+          "gap_pp": 7.3643,
+          "net": 19
+        }
+      ],
+      "weekly_min_gap_pp": -0.085,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_low_s20261124",
@@ -269,7 +899,77 @@
       "gap_pp": 2.8401,
       "rows_affected": 249567,
       "rows_total": 2568244,
-      "affected_fraction": 0.09717417815441212
+      "affected_fraction": 0.09717417815441212,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1127,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.6463,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.9726,
+          "net": 11
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1133,
+          "without_hits": 1132,
+          "with_coverage_pct": 96.3435,
+          "without_coverage_pct": 96.2585,
+          "gap_pp": 0.085,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1446,
+          "without_hits": 1416,
+          "with_coverage_pct": 94.6955,
+          "without_coverage_pct": 92.7308,
+          "gap_pp": 1.9646,
+          "net": 30
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1789,
+          "without_hits": 1655,
+          "with_coverage_pct": 91.5558,
+          "without_coverage_pct": 84.6981,
+          "gap_pp": 6.8577,
+          "net": 134
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1104,
+          "without_hits": 1087,
+          "with_coverage_pct": 94.198,
+          "without_coverage_pct": 92.7474,
+          "gap_pp": 1.4505,
+          "net": 17
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 219,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 84.8837,
+          "gap_pp": 4.6512,
+          "net": 12
+        }
+      ],
+      "weekly_min_gap_pp": 0.085,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "missing_only_low_s20261125",
@@ -296,7 +996,77 @@
       "gap_pp": 2.757,
       "rows_affected": 250680,
       "rows_total": 2568244,
-      "affected_fraction": 0.09760754819246147
+      "affected_fraction": 0.09760754819246147,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1122,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.2042,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1132,
+          "without_hits": 1136,
+          "with_coverage_pct": 96.2585,
+          "without_coverage_pct": 96.5986,
+          "gap_pp": -0.3401,
+          "net": -4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1457,
+          "without_hits": 1430,
+          "with_coverage_pct": 95.4158,
+          "without_coverage_pct": 93.6477,
+          "gap_pp": 1.7682,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1789,
+          "without_hits": 1659,
+          "with_coverage_pct": 91.5558,
+          "without_coverage_pct": 84.9028,
+          "gap_pp": 6.653,
+          "net": 130
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1104,
+          "without_hits": 1081,
+          "with_coverage_pct": 94.198,
+          "without_coverage_pct": 92.2355,
+          "gap_pp": 1.9625,
+          "net": 23
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 233,
+          "without_hits": 217,
+          "with_coverage_pct": 90.3101,
+          "without_coverage_pct": 84.1085,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": -0.3401,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_low_s20261126",
@@ -323,7 +1093,77 @@
       "gap_pp": 2.7431,
       "rows_affected": 251472,
       "rows_total": 2568244,
-      "affected_fraction": 0.09791593010632946
+      "affected_fraction": 0.09791593010632946,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1119,
+          "without_hits": 1118,
+          "with_coverage_pct": 98.939,
+          "without_coverage_pct": 98.8506,
+          "gap_pp": 0.0884,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1129,
+          "without_hits": 1136,
+          "with_coverage_pct": 96.0034,
+          "without_coverage_pct": 96.5986,
+          "gap_pp": -0.5952,
+          "net": -7
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1455,
+          "without_hits": 1418,
+          "with_coverage_pct": 95.2849,
+          "without_coverage_pct": 92.8618,
+          "gap_pp": 2.4231,
+          "net": 37
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1778,
+          "without_hits": 1655,
+          "with_coverage_pct": 90.9928,
+          "without_coverage_pct": 84.6981,
+          "gap_pp": 6.2948,
+          "net": 123
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1117,
+          "without_hits": 1084,
+          "with_coverage_pct": 95.3072,
+          "without_coverage_pct": 92.4915,
+          "gap_pp": 2.8157,
+          "net": 33
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 220,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 85.2713,
+          "gap_pp": 4.2636,
+          "net": 11
+        }
+      ],
+      "weekly_min_gap_pp": -0.5952,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_middle_s20261124",
@@ -350,7 +1190,77 @@
       "gap_pp": 2.9094,
       "rows_affected": 486730,
       "rows_total": 2568244,
-      "affected_fraction": 0.1895185971426391
+      "affected_fraction": 0.1895185971426391,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1125,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.4695,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.8842,
+          "net": 10
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1139,
+          "without_hits": 1136,
+          "with_coverage_pct": 96.8537,
+          "without_coverage_pct": 96.5986,
+          "gap_pp": 0.2551,
+          "net": 3
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1452,
+          "without_hits": 1419,
+          "with_coverage_pct": 95.0884,
+          "without_coverage_pct": 92.9273,
+          "gap_pp": 2.1611,
+          "net": 33
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1784,
+          "without_hits": 1649,
+          "with_coverage_pct": 91.2999,
+          "without_coverage_pct": 84.391,
+          "gap_pp": 6.9089,
+          "net": 135
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1099,
+          "without_hits": 1083,
+          "with_coverage_pct": 93.7713,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 1.3652,
+          "net": 16
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 233,
+          "without_hits": 220,
+          "with_coverage_pct": 90.3101,
+          "without_coverage_pct": 85.2713,
+          "gap_pp": 5.0388,
+          "net": 13
+        }
+      ],
+      "weekly_min_gap_pp": 0.2551,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "missing_only_middle_s20261125",
@@ -377,7 +1287,77 @@
       "gap_pp": 3.1726,
       "rows_affected": 487299,
       "rows_total": 2568244,
-      "affected_fraction": 0.18974014930045588
+      "affected_fraction": 0.18974014930045588,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1118,
+          "without_hits": 1113,
+          "with_coverage_pct": 98.8506,
+          "without_coverage_pct": 98.4085,
+          "gap_pp": 0.4421,
+          "net": 5
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1133,
+          "without_hits": 1139,
+          "with_coverage_pct": 96.3435,
+          "without_coverage_pct": 96.8537,
+          "gap_pp": -0.5102,
+          "net": -6
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1457,
+          "without_hits": 1419,
+          "with_coverage_pct": 95.4158,
+          "without_coverage_pct": 92.9273,
+          "gap_pp": 2.4885,
+          "net": 38
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1780,
+          "without_hits": 1631,
+          "with_coverage_pct": 91.0952,
+          "without_coverage_pct": 83.4698,
+          "gap_pp": 7.6254,
+          "net": 149
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1107,
+          "without_hits": 1080,
+          "with_coverage_pct": 94.4539,
+          "without_coverage_pct": 92.1502,
+          "gap_pp": 2.3038,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 235,
+          "without_hits": 219,
+          "with_coverage_pct": 91.0853,
+          "without_coverage_pct": 84.8837,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": -0.5102,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_middle_s20261126",
@@ -404,7 +1384,77 @@
       "gap_pp": 2.9787,
       "rows_affected": 487517,
       "rows_total": 2568244,
-      "affected_fraction": 0.18982503220099026
+      "affected_fraction": 0.18982503220099026,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1118,
+          "without_hits": 1115,
+          "with_coverage_pct": 98.8506,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.2653,
+          "net": 3
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1133,
+          "without_hits": 1134,
+          "with_coverage_pct": 96.3435,
+          "without_coverage_pct": 96.4286,
+          "gap_pp": -0.085,
+          "net": -1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1453,
+          "without_hits": 1416,
+          "with_coverage_pct": 95.1539,
+          "without_coverage_pct": 92.7308,
+          "gap_pp": 2.4231,
+          "net": 37
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1766,
+          "without_hits": 1632,
+          "with_coverage_pct": 90.3787,
+          "without_coverage_pct": 83.521,
+          "gap_pp": 6.8577,
+          "net": 134
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1106,
+          "without_hits": 1076,
+          "with_coverage_pct": 94.3686,
+          "without_coverage_pct": 91.8089,
+          "gap_pp": 2.5597,
+          "net": 30
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 234,
+          "without_hits": 222,
+          "with_coverage_pct": 90.6977,
+          "without_coverage_pct": 86.0465,
+          "gap_pp": 4.6512,
+          "net": 12
+        }
+      ],
+      "weekly_min_gap_pp": -0.085,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_high_s20261124",
@@ -431,7 +1481,77 @@
       "gap_pp": 2.9925,
       "rows_affected": 923440,
       "rows_total": 2568244,
-      "affected_fraction": 0.35956085169477664
+      "affected_fraction": 0.35956085169477664,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1117,
+          "without_hits": 1116,
+          "with_coverage_pct": 98.7622,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.0884,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1146,
+          "without_hits": 1133,
+          "with_coverage_pct": 97.449,
+          "without_coverage_pct": 96.3435,
+          "gap_pp": 1.1054,
+          "net": 13
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1460,
+          "without_hits": 1412,
+          "with_coverage_pct": 95.6123,
+          "without_coverage_pct": 92.4689,
+          "gap_pp": 3.1434,
+          "net": 48
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1775,
+          "without_hits": 1640,
+          "with_coverage_pct": 90.8393,
+          "without_coverage_pct": 83.9304,
+          "gap_pp": 6.9089,
+          "net": 135
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1099,
+          "without_hits": 1091,
+          "with_coverage_pct": 93.7713,
+          "without_coverage_pct": 93.0887,
+          "gap_pp": 0.6826,
+          "net": 8
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 221,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 85.6589,
+          "gap_pp": 4.2636,
+          "net": 11
+        }
+      ],
+      "weekly_min_gap_pp": 0.0884,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "missing_only_high_s20261125",
@@ -458,7 +1578,77 @@
       "gap_pp": 3.1865,
       "rows_affected": 923836,
       "rows_total": 2568244,
-      "affected_fraction": 0.35971504265171067
+      "affected_fraction": 0.35971504265171067,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1116,
+          "without_hits": 1116,
+          "with_coverage_pct": 98.6737,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1139,
+          "without_hits": 1141,
+          "with_coverage_pct": 96.8537,
+          "without_coverage_pct": 97.0238,
+          "gap_pp": -0.1701,
+          "net": -2
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1451,
+          "without_hits": 1412,
+          "with_coverage_pct": 95.0229,
+          "without_coverage_pct": 92.4689,
+          "gap_pp": 2.554,
+          "net": 39
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1782,
+          "without_hits": 1613,
+          "with_coverage_pct": 91.1975,
+          "without_coverage_pct": 82.5486,
+          "gap_pp": 8.6489,
+          "net": 169
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1099,
+          "without_hits": 1090,
+          "with_coverage_pct": 93.7713,
+          "without_coverage_pct": 93.0034,
+          "gap_pp": 0.7679,
+          "net": 9
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 236,
+          "without_hits": 221,
+          "with_coverage_pct": 91.4729,
+          "without_coverage_pct": 85.6589,
+          "gap_pp": 5.814,
+          "net": 15
+        }
+      ],
+      "weekly_min_gap_pp": -0.1701,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "missing_only_high_s20261126",
@@ -485,7 +1675,77 @@
       "gap_pp": 2.6739,
       "rows_affected": 927233,
       "rows_total": 2568244,
-      "affected_fraction": 0.3610377362898541
+      "affected_fraction": 0.3610377362898541,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1117,
+          "without_hits": 1115,
+          "with_coverage_pct": 98.7622,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.1768,
+          "net": 2
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1138,
+          "without_hits": 1142,
+          "with_coverage_pct": 96.7687,
+          "without_coverage_pct": 97.1088,
+          "gap_pp": -0.3401,
+          "net": -4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1411,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 92.4034,
+          "gap_pp": 2.816,
+          "net": 43
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1755,
+          "without_hits": 1635,
+          "with_coverage_pct": 89.8158,
+          "without_coverage_pct": 83.6745,
+          "gap_pp": 6.1412,
+          "net": 120
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1102,
+          "without_hits": 1079,
+          "with_coverage_pct": 94.0273,
+          "without_coverage_pct": 92.0648,
+          "gap_pp": 1.9625,
+          "net": 23
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 229,
+          "without_hits": 220,
+          "with_coverage_pct": 88.7597,
+          "without_coverage_pct": 85.2713,
+          "gap_pp": 3.4884,
+          "net": 9
+        }
+      ],
+      "weekly_min_gap_pp": -0.3401,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "outage_only_low_s20261124",
@@ -512,7 +1772,77 @@
       "gap_pp": 2.757,
       "rows_affected": 6860,
       "rows_total": 2568244,
-      "affected_fraction": 0.002671085769109166
+      "affected_fraction": 0.002671085769109166,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1134,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.4286,
+          "gap_pp": 0.085,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1424,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 93.2547,
+          "gap_pp": 1.9646,
+          "net": 30
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1786,
+          "without_hits": 1666,
+          "with_coverage_pct": 91.4023,
+          "without_coverage_pct": 85.261,
+          "gap_pp": 6.1412,
+          "net": 120
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1108,
+          "without_hits": 1084,
+          "with_coverage_pct": 94.5392,
+          "without_coverage_pct": 92.4915,
+          "gap_pp": 2.0478,
+          "net": 24
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": 0.085,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_low_s20261125",
@@ -539,7 +1869,77 @@
       "gap_pp": 2.7431,
       "rows_affected": 6798,
       "rows_total": 2568244,
-      "affected_fraction": 0.0026469447607003075
+      "affected_fraction": 0.0026469447607003075,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.7073,
+          "net": 8
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1453,
+          "without_hits": 1425,
+          "with_coverage_pct": 95.1539,
+          "without_coverage_pct": 93.3202,
+          "gap_pp": 1.8337,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1785,
+          "without_hits": 1666,
+          "with_coverage_pct": 91.3511,
+          "without_coverage_pct": 85.261,
+          "gap_pp": 6.0901,
+          "net": 119
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_low_s20261126",
@@ -566,7 +1966,77 @@
       "gap_pp": 2.8262,
       "rows_affected": 6872,
       "rows_total": 2568244,
-      "affected_fraction": 0.00267575822234959
+      "affected_fraction": 0.00267575822234959,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1137,
+          "without_hits": 1133,
+          "with_coverage_pct": 96.6837,
+          "without_coverage_pct": 96.3435,
+          "gap_pp": 0.3401,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1427,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 93.4512,
+          "gap_pp": 1.7682,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1785,
+          "without_hits": 1662,
+          "with_coverage_pct": 91.3511,
+          "without_coverage_pct": 85.0563,
+          "gap_pp": 6.2948,
+          "net": 123
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1110,
+          "without_hits": 1084,
+          "with_coverage_pct": 94.7099,
+          "without_coverage_pct": 92.4915,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": 0.3401,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_middle_s20261124",
@@ -593,7 +2063,77 @@
       "gap_pp": 2.6738,
       "rows_affected": 13552,
       "rows_total": 2568244,
-      "affected_fraction": 0.005276757192852393
+      "affected_fraction": 0.005276757192852393,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1452,
+          "without_hits": 1425,
+          "with_coverage_pct": 95.0884,
+          "without_coverage_pct": 93.3202,
+          "gap_pp": 1.7682,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1786,
+          "without_hits": 1670,
+          "with_coverage_pct": 91.4023,
+          "without_coverage_pct": 85.4657,
+          "gap_pp": 5.9365,
+          "net": 116
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": 0.0,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_middle_s20261125",
@@ -620,7 +2160,77 @@
       "gap_pp": 2.7293,
       "rows_affected": 13923,
       "rows_total": 2568244,
-      "affected_fraction": 0.005421213872202174
+      "affected_fraction": 0.005421213872202174,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1136,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.5986,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.085,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1424,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 93.2547,
+          "gap_pp": 1.9646,
+          "net": 30
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1784,
+          "without_hits": 1670,
+          "with_coverage_pct": 91.2999,
+          "without_coverage_pct": 85.4657,
+          "gap_pp": 5.8342,
+          "net": 114
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 213,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 82.5581,
+          "gap_pp": 7.3643,
+          "net": 19
+        }
+      ],
+      "weekly_min_gap_pp": 0.085,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_middle_s20261126",
@@ -647,7 +2257,77 @@
       "gap_pp": 2.7709,
       "rows_affected": 13923,
       "rows_total": 2568244,
-      "affected_fraction": 0.005421213872202174
+      "affected_fraction": 0.005421213872202174,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1122,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.2042,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1136,
+          "without_hits": 1134,
+          "with_coverage_pct": 96.5986,
+          "without_coverage_pct": 96.4286,
+          "gap_pp": 0.1701,
+          "net": 2
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1454,
+          "without_hits": 1426,
+          "with_coverage_pct": 95.2194,
+          "without_coverage_pct": 93.3857,
+          "gap_pp": 1.8337,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1787,
+          "without_hits": 1667,
+          "with_coverage_pct": 91.4534,
+          "without_coverage_pct": 85.3122,
+          "gap_pp": 6.1412,
+          "net": 120
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1082,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.3208,
+          "gap_pp": 2.3038,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 216,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.7209,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": 0.1701,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_high_s20261124",
@@ -674,7 +2354,77 @@
       "gap_pp": 2.7154,
       "rows_affected": 28216,
       "rows_total": 2568244,
-      "affected_fraction": 0.010986495052650761
+      "affected_fraction": 0.010986495052650761,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1119,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.939,
+          "gap_pp": 0.3537,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1134,
+          "without_hits": 1133,
+          "with_coverage_pct": 96.4286,
+          "without_coverage_pct": 96.3435,
+          "gap_pp": 0.085,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1449,
+          "without_hits": 1424,
+          "with_coverage_pct": 94.8919,
+          "without_coverage_pct": 93.2547,
+          "gap_pp": 1.6372,
+          "net": 25
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1784,
+          "without_hits": 1664,
+          "with_coverage_pct": 91.2999,
+          "without_coverage_pct": 85.1586,
+          "gap_pp": 6.1412,
+          "net": 120
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1107,
+          "without_hits": 1079,
+          "with_coverage_pct": 94.4539,
+          "without_coverage_pct": 92.0648,
+          "gap_pp": 2.3891,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 214,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 82.9457,
+          "gap_pp": 6.9767,
+          "net": 18
+        }
+      ],
+      "weekly_min_gap_pp": 0.085,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "outage_only_high_s20261125",
@@ -701,7 +2451,77 @@
       "gap_pp": 2.8262,
       "rows_affected": 27179,
       "rows_total": 2568244,
-      "affected_fraction": 0.010582717218457436
+      "affected_fraction": 0.010582717218457436,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1124,
+          "without_hits": 1115,
+          "with_coverage_pct": 99.3811,
+          "without_coverage_pct": 98.5853,
+          "gap_pp": 0.7958,
+          "net": 9
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1135,
+          "without_hits": 1136,
+          "with_coverage_pct": 96.5136,
+          "without_coverage_pct": 96.5986,
+          "gap_pp": -0.085,
+          "net": -1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1453,
+          "without_hits": 1425,
+          "with_coverage_pct": 95.1539,
+          "without_coverage_pct": 93.3202,
+          "gap_pp": 1.8337,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1786,
+          "without_hits": 1661,
+          "with_coverage_pct": 91.4023,
+          "without_coverage_pct": 85.0051,
+          "gap_pp": 6.3971,
+          "net": 125
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.2184,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": -0.085,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "outage_only_high_s20261126",
@@ -728,7 +2548,77 @@
       "gap_pp": 2.6739,
       "rows_affected": 27154,
       "rows_total": 2568244,
-      "affected_fraction": 0.01057298294087322
+      "affected_fraction": 0.01057298294087322,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1137,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.6837,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": 0.1701,
+          "net": 2
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1453,
+          "without_hits": 1428,
+          "with_coverage_pct": 95.1539,
+          "without_coverage_pct": 93.5167,
+          "gap_pp": 1.6372,
+          "net": 25
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1788,
+          "without_hits": 1672,
+          "with_coverage_pct": 91.5046,
+          "without_coverage_pct": 85.5681,
+          "gap_pp": 5.9365,
+          "net": 116
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1110,
+          "without_hits": 1083,
+          "with_coverage_pct": 94.7099,
+          "without_coverage_pct": 92.4061,
+          "gap_pp": 2.3038,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 216,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.7209,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": 0.1701,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "mixed_low_s20261124",
@@ -755,7 +2645,77 @@
       "gap_pp": 2.6185,
       "rows_affected": 643889,
       "rows_total": 2568244,
-      "affected_fraction": 0.25071177037695797
+      "affected_fraction": 0.25071177037695797,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1114,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 98.4969,
+          "gap_pp": 0.5305,
+          "net": 6
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1128,
+          "without_hits": 1135,
+          "with_coverage_pct": 95.9184,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": -0.5952,
+          "net": -7
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1447,
+          "without_hits": 1411,
+          "with_coverage_pct": 94.761,
+          "without_coverage_pct": 92.4034,
+          "gap_pp": 2.3576,
+          "net": 36
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1774,
+          "without_hits": 1664,
+          "with_coverage_pct": 90.7881,
+          "without_coverage_pct": 85.1586,
+          "gap_pp": 5.6295,
+          "net": 110
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1117,
+          "without_hits": 1089,
+          "with_coverage_pct": 95.3072,
+          "without_coverage_pct": 92.9181,
+          "gap_pp": 2.3891,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 230,
+          "without_hits": 214,
+          "with_coverage_pct": 89.1473,
+          "without_coverage_pct": 82.9457,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": -0.5952,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "mixed_low_s20261125",
@@ -782,7 +2742,77 @@
       "gap_pp": 2.5768,
       "rows_affected": 646365,
       "rows_total": 2568244,
-      "affected_fraction": 0.2516758532288988
+      "affected_fraction": 0.2516758532288988,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1123,
+          "without_hits": 1118,
+          "with_coverage_pct": 99.2927,
+          "without_coverage_pct": 98.8506,
+          "gap_pp": 0.4421,
+          "net": 5
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1129,
+          "without_hits": 1132,
+          "with_coverage_pct": 96.0034,
+          "without_coverage_pct": 96.2585,
+          "gap_pp": -0.2551,
+          "net": -3
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1464,
+          "without_hits": 1426,
+          "with_coverage_pct": 95.8743,
+          "without_coverage_pct": 93.3857,
+          "gap_pp": 2.4885,
+          "net": 38
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1774,
+          "without_hits": 1669,
+          "with_coverage_pct": 90.7881,
+          "without_coverage_pct": 85.4145,
+          "gap_pp": 5.3736,
+          "net": 105
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1108,
+          "without_hits": 1084,
+          "with_coverage_pct": 94.5392,
+          "without_coverage_pct": 92.4915,
+          "gap_pp": 2.0478,
+          "net": 24
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 232,
+          "without_hits": 215,
+          "with_coverage_pct": 89.9225,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": -0.2551,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "mixed_low_s20261126",
@@ -809,7 +2839,77 @@
       "gap_pp": 2.2582,
       "rows_affected": 651020,
       "rows_total": 2568244,
-      "affected_fraction": 0.25348837571508004
+      "affected_fraction": 0.25348837571508004,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1120,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.0274,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.3537,
+          "net": 4
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1137,
+          "without_hits": 1131,
+          "with_coverage_pct": 96.6837,
+          "without_coverage_pct": 96.1735,
+          "gap_pp": 0.5102,
+          "net": 6
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1441,
+          "without_hits": 1427,
+          "with_coverage_pct": 94.368,
+          "without_coverage_pct": 93.4512,
+          "gap_pp": 0.9168,
+          "net": 14
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1770,
+          "without_hits": 1661,
+          "with_coverage_pct": 90.5834,
+          "without_coverage_pct": 85.0051,
+          "gap_pp": 5.5783,
+          "net": 109
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1097,
+          "without_hits": 1080,
+          "with_coverage_pct": 93.6007,
+          "without_coverage_pct": 92.1502,
+          "gap_pp": 1.4505,
+          "net": 17
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 229,
+          "without_hits": 216,
+          "with_coverage_pct": 88.7597,
+          "without_coverage_pct": 83.7209,
+          "gap_pp": 5.0388,
+          "net": 13
+        }
+      ],
+      "weekly_min_gap_pp": 0.3537,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "mixed_middle_s20261124",
@@ -836,7 +2936,77 @@
       "gap_pp": 2.7985,
       "rows_affected": 1162748,
       "rows_total": 2568244,
-      "affected_fraction": 0.4527404716997295
+      "affected_fraction": 0.4527404716997295,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1118,
+          "without_hits": 1118,
+          "with_coverage_pct": 98.8506,
+          "without_coverage_pct": 98.8506,
+          "gap_pp": 0.0,
+          "net": 0
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1131,
+          "without_hits": 1133,
+          "with_coverage_pct": 96.1735,
+          "without_coverage_pct": 96.3435,
+          "gap_pp": -0.1701,
+          "net": -2
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1440,
+          "without_hits": 1419,
+          "with_coverage_pct": 94.3026,
+          "without_coverage_pct": 92.9273,
+          "gap_pp": 1.3752,
+          "net": 21
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1784,
+          "without_hits": 1645,
+          "with_coverage_pct": 91.2999,
+          "without_coverage_pct": 84.1863,
+          "gap_pp": 7.1136,
+          "net": 139
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1109,
+          "without_hits": 1081,
+          "with_coverage_pct": 94.6246,
+          "without_coverage_pct": 92.2355,
+          "gap_pp": 2.3891,
+          "net": 28
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 215,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 83.3333,
+          "gap_pp": 6.2016,
+          "net": 16
+        }
+      ],
+      "weekly_min_gap_pp": -0.1701,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "mixed_middle_s20261125",
@@ -863,7 +3033,77 @@
       "gap_pp": 3.325,
       "rows_affected": 1169274,
       "rows_total": 2568244,
-      "affected_fraction": 0.4552815075203135
+      "affected_fraction": 0.4552815075203135,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1124,
+          "without_hits": 1116,
+          "with_coverage_pct": 99.3811,
+          "without_coverage_pct": 98.6737,
+          "gap_pp": 0.7073,
+          "net": 8
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1138,
+          "without_hits": 1132,
+          "with_coverage_pct": 96.7687,
+          "without_coverage_pct": 96.2585,
+          "gap_pp": 0.5102,
+          "net": 6
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1451,
+          "without_hits": 1417,
+          "with_coverage_pct": 95.0229,
+          "without_coverage_pct": 92.7963,
+          "gap_pp": 2.2266,
+          "net": 34
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1774,
+          "without_hits": 1634,
+          "with_coverage_pct": 90.7881,
+          "without_coverage_pct": 83.6233,
+          "gap_pp": 7.1648,
+          "net": 140
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1116,
+          "without_hits": 1081,
+          "with_coverage_pct": 95.2218,
+          "without_coverage_pct": 92.2355,
+          "gap_pp": 2.9863,
+          "net": 35
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 234,
+          "without_hits": 217,
+          "with_coverage_pct": 90.6977,
+          "without_coverage_pct": 84.1085,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": 0.5102,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "mixed_middle_s20261126",
@@ -890,7 +3130,77 @@
       "gap_pp": 2.7293,
       "rows_affected": 1166820,
       "rows_total": 2568244,
-      "affected_fraction": 0.45432599083264674
+      "affected_fraction": 0.45432599083264674,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1122,
+          "without_hits": 1113,
+          "with_coverage_pct": 99.2042,
+          "without_coverage_pct": 98.4085,
+          "gap_pp": 0.7958,
+          "net": 9
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1131,
+          "without_hits": 1135,
+          "with_coverage_pct": 96.1735,
+          "without_coverage_pct": 96.5136,
+          "gap_pp": -0.3401,
+          "net": -4
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1450,
+          "without_hits": 1424,
+          "with_coverage_pct": 94.9574,
+          "without_coverage_pct": 93.2547,
+          "gap_pp": 1.7027,
+          "net": 26
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1771,
+          "without_hits": 1629,
+          "with_coverage_pct": 90.6346,
+          "without_coverage_pct": 83.3675,
+          "gap_pp": 7.2671,
+          "net": 142
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1093,
+          "without_hits": 1086,
+          "with_coverage_pct": 93.2594,
+          "without_coverage_pct": 92.6621,
+          "gap_pp": 0.5973,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 231,
+          "without_hits": 214,
+          "with_coverage_pct": 89.5349,
+          "without_coverage_pct": 82.9457,
+          "gap_pp": 6.5891,
+          "net": 17
+        }
+      ],
+      "weekly_min_gap_pp": -0.3401,
+      "weekly_negative_weeks": 1
     },
     {
       "tag": "mixed_high_s20261124",
@@ -917,7 +3227,77 @@
       "gap_pp": 2.5907,
       "rows_affected": 1889611,
       "rows_total": 2568244,
-      "affected_fraction": 0.7357599200076005
+      "affected_fraction": 0.7357599200076005,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1124,
+          "without_hits": 1114,
+          "with_coverage_pct": 99.3811,
+          "without_coverage_pct": 98.4969,
+          "gap_pp": 0.8842,
+          "net": 10
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1130,
+          "without_hits": 1125,
+          "with_coverage_pct": 96.0884,
+          "without_coverage_pct": 95.6633,
+          "gap_pp": 0.4252,
+          "net": 5
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1444,
+          "without_hits": 1417,
+          "with_coverage_pct": 94.5645,
+          "without_coverage_pct": 92.7963,
+          "gap_pp": 1.7682,
+          "net": 27
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1747,
+          "without_hits": 1625,
+          "with_coverage_pct": 89.4063,
+          "without_coverage_pct": 83.1627,
+          "gap_pp": 6.2436,
+          "net": 122
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1096,
+          "without_hits": 1082,
+          "with_coverage_pct": 93.5154,
+          "without_coverage_pct": 92.3208,
+          "gap_pp": 1.1945,
+          "net": 14
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 235,
+          "without_hits": 226,
+          "with_coverage_pct": 91.0853,
+          "without_coverage_pct": 87.5969,
+          "gap_pp": 3.4884,
+          "net": 9
+        }
+      ],
+      "weekly_min_gap_pp": 0.4252,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "mixed_high_s20261125",
@@ -944,7 +3324,77 @@
       "gap_pp": 2.9233,
       "rows_affected": 1891913,
       "rows_total": 2568244,
-      "affected_fraction": 0.7366562522875553
+      "affected_fraction": 0.7366562522875553,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1119,
+          "without_hits": 1114,
+          "with_coverage_pct": 98.939,
+          "without_coverage_pct": 98.4969,
+          "gap_pp": 0.4421,
+          "net": 5
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1130,
+          "without_hits": 1129,
+          "with_coverage_pct": 96.0884,
+          "without_coverage_pct": 96.0034,
+          "gap_pp": 0.085,
+          "net": 1
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1457,
+          "without_hits": 1422,
+          "with_coverage_pct": 95.4158,
+          "without_coverage_pct": 93.1238,
+          "gap_pp": 2.2921,
+          "net": 35
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1770,
+          "without_hits": 1624,
+          "with_coverage_pct": 90.5834,
+          "without_coverage_pct": 83.1116,
+          "gap_pp": 7.4719,
+          "net": 146
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1103,
+          "without_hits": 1088,
+          "with_coverage_pct": 94.1126,
+          "without_coverage_pct": 92.8328,
+          "gap_pp": 1.2799,
+          "net": 15
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 229,
+          "without_hits": 220,
+          "with_coverage_pct": 88.7597,
+          "without_coverage_pct": 85.2713,
+          "gap_pp": 3.4884,
+          "net": 9
+        }
+      ],
+      "weekly_min_gap_pp": 0.085,
+      "weekly_negative_weeks": 0
     },
     {
       "tag": "mixed_high_s20261126",
@@ -971,7 +3421,90 @@
       "gap_pp": 3.0341,
       "rows_affected": 1888167,
       "rows_total": 2568244,
-      "affected_fraction": 0.7351976681343362
+      "affected_fraction": 0.7351976681343362,
+      "weekly": [
+        {
+          "start_inclusive": "2022-08-20",
+          "end_exclusive": "2022-08-27",
+          "known_late_first_eligible": 1131,
+          "with_hits": 1118,
+          "without_hits": 1111,
+          "with_coverage_pct": 98.8506,
+          "without_coverage_pct": 98.2317,
+          "gap_pp": 0.6189,
+          "net": 7
+        },
+        {
+          "start_inclusive": "2022-08-27",
+          "end_exclusive": "2022-09-03",
+          "known_late_first_eligible": 1176,
+          "with_hits": 1140,
+          "without_hits": 1134,
+          "with_coverage_pct": 96.9388,
+          "without_coverage_pct": 96.4286,
+          "gap_pp": 0.5102,
+          "net": 6
+        },
+        {
+          "start_inclusive": "2022-09-03",
+          "end_exclusive": "2022-09-10",
+          "known_late_first_eligible": 1527,
+          "with_hits": 1447,
+          "without_hits": 1415,
+          "with_coverage_pct": 94.761,
+          "without_coverage_pct": 92.6654,
+          "gap_pp": 2.0956,
+          "net": 32
+        },
+        {
+          "start_inclusive": "2022-09-10",
+          "end_exclusive": "2022-09-17",
+          "known_late_first_eligible": 1954,
+          "with_hits": 1772,
+          "without_hits": 1620,
+          "with_coverage_pct": 90.6858,
+          "without_coverage_pct": 82.9069,
+          "gap_pp": 7.7789,
+          "net": 152
+        },
+        {
+          "start_inclusive": "2022-09-17",
+          "end_exclusive": "2022-09-24",
+          "known_late_first_eligible": 1172,
+          "with_hits": 1094,
+          "without_hits": 1080,
+          "with_coverage_pct": 93.3447,
+          "without_coverage_pct": 92.1502,
+          "gap_pp": 1.1945,
+          "net": 14
+        },
+        {
+          "start_inclusive": "2022-09-24",
+          "end_exclusive": "2022-09-25",
+          "known_late_first_eligible": 258,
+          "with_hits": 230,
+          "without_hits": 222,
+          "with_coverage_pct": 89.1473,
+          "without_coverage_pct": 86.0465,
+          "gap_pp": 3.1008,
+          "net": 8
+        }
+      ],
+      "weekly_min_gap_pp": 0.5102,
+      "weekly_negative_weeks": 0
     }
-  ]
+  ],
+  "weekly_summary": {
+    "cells": 36,
+    "weeks_per_cell": 6,
+    "week_cells": 216,
+    "negative_week_cells": 15,
+    "worst_week": {
+      "tag": "noise_only_high_s20261125",
+      "start_inclusive": "2022-08-27",
+      "gap_pp": -0.5952,
+      "known_late_first_eligible": 1176
+    },
+    "note": "each week is the grader's own seven-day block; the gap uses the orders whose first eligible snapshot is in that block, so both arms share the denominator"
+  }
 }

@@ -132,6 +132,19 @@ orders["region_id"] = late_rows.groupby("order_id", sort=False)["region_id"].fir
 orders["hit_with"] = orders.index.isin(hit_with).astype(np.int8)
 orders["hit_without"] = orders.index.isin(hit_without).astype(np.int8)
 
+# the task book's identity: new hits minus lost hits must equal the total hit difference
+both = int(((orders.hit_with == 1) & (orders.hit_without == 1)).sum())
+new_only = int(((orders.hit_with == 1) & (orders.hit_without == 0)).sum())
+lost_only = int(((orders.hit_with == 0) & (orders.hit_without == 1)).sum())
+hit_delta = int(orders.hit_with.sum() - orders.hit_without.sum())
+if new_only - lost_only != hit_delta:
+    raise AssertionError(
+        f"hit identity broken: new {new_only} - lost {lost_only} != delta {hit_delta}"
+    )
+log(f"  disposition: both {both:,}, with-only {new_only:,}, without-only {lost_only:,}, "
+    f"neither {len(orders) - both - new_only - lost_only:,}; "
+    f"{new_only} - {lost_only} = {hit_delta}")
+
 # Sunday-anchored seven-day week of the first eligible snapshot
 snap_raw = orders.first_snapshot.to_numpy()
 if np.issubdtype(snap_raw.dtype, np.number):      # the course stores snapshots as epoch seconds
@@ -184,7 +197,16 @@ summary = {
     "alerts_without": int(len(alerts_without)),
     "hits_with": int(orders.hit_with.sum()),
     "hits_without": int(orders.hit_without.sum()),
-    "net_hits": int(orders.hit_with.sum() - orders.hit_without.sum()),
+    "net_hits": hit_delta,
+    "disposition": {
+        "both_hit": both,
+        "with_only": new_only,
+        "without_only": lost_only,
+        "neither": int(len(orders)) - both - new_only - lost_only,
+        "new_minus_lost": new_only - lost_only,
+        "identity_holds": new_only - lost_only == hit_delta,
+        "note": "new hits minus lost hits equals the total hit difference, checked per quota",
+    },
     "coverage_with_pct": round(float(orders.hit_with.mean() * 100), 4),
     "coverage_without_pct": round(float(orders.hit_without.mean() * 100), 4),
     "gap_pp": round(float(observed), 4),

@@ -1,0 +1,79 @@
+{
+  "label": "test_mixed",
+  "split": "test",
+  "protocol": {
+    "replay": "A's select_alerts, per (snapshot, region), score desc, order_id asc, one alert per order",
+    "outage_round": "the alert row itself carries continuous_outage = True",
+    "recovery_hit": "order first eligible inside a block, alert issued at or after the block end",
+    "outage_first_look": "known-late orders whose first eligible snapshot falls inside a block",
+    "align": "both arms share rows, labels and the same first-eligible snapshot"
+  },
+  "inputs": {
+    "rows": 2600831,
+    "known_late_orders": 8170,
+    "outage_windows": 2293,
+    "outage_first_look_orders": 30,
+    "outage_exposed_orders": 209
+  },
+  "budgets": {
+    "10": {
+      "with": {
+        "score_column": "score",
+        "alerts": 176514,
+        "alerts_during_outage": 2674,
+        "hits_during_outage": 54,
+        "hits_outside_outage": 7495,
+        "precision_during_outage_pct": 2.0194,
+        "cohort_alerts": 29,
+        "cohort_hits": 29,
+        "cohort_hits_during_block": 21,
+        "cohort_hits_after_block": 8,
+        "cohort_never_alerted": 1,
+        "exposed_hits": 206,
+        "exposed_hits_during_block": 54,
+        "exposed_hits_after_block": 152,
+        "exposed_never_alerted": 3
+      },
+      "without": {
+        "score_column": "score",
+        "alerts": 178173,
+        "alerts_during_outage": 1804,
+        "hits_during_outage": 52,
+        "hits_outside_outage": 7402,
+        "precision_during_outage_pct": 2.8825,
+        "cohort_alerts": 29,
+        "cohort_hits": 29,
+        "cohort_hits_during_block": 15,
+        "cohort_hits_after_block": 14,
+        "cohort_never_alerted": 1,
+        "exposed_hits": 208,
+        "exposed_hits_during_block": 52,
+        "exposed_hits_after_block": 156,
+        "exposed_never_alerted": 1
+      },
+      "cohort": {
+        "denominator": 30,
+        "with_hits": 29,
+        "without_hits": 29,
+        "with_coverage_pct": 96.6667,
+        "without_coverage_pct": 96.6667,
+        "net": 0,
+        "gap_pp": 0.0,
+        "during_block_net": 6,
+        "after_block_net": -6
+      },
+      "during_outage_gap_precision_pp": -0.8631,
+      "cohort_exposed": {
+        "denominator": 209,
+        "with_hits": 206,
+        "without_hits": 208,
+        "with_coverage_pct": 98.5646,
+        "without_coverage_pct": 99.5215,
+        "net": -2,
+        "gap_pp": -0.9569,
+        "during_block_net": 2,
+        "after_block_net": -4
+      }
+    }
+  }
+}

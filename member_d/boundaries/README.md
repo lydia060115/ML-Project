@@ -1,9 +1,10 @@
 # The edges of the conclusion
 
 A single paired number (with minus without, K=10) says nothing about where it stops
-holding. This folder tests the four edges that a reader will ask about: the week-to-week
-direction, the rounds where the load column was blanked, the orders that sit on the split
-boundaries, and the two orders where the column visibly helps and visibly hurts.
+holding. This folder tests the edges that a reader will ask about: the week-to-week
+direction, the rounds where the load column was blanked, the hits that land while a courier's
+feed is down and the recovery after it, the orders that sit on the split boundaries, and the
+two orders where the column visibly helps and visibly hurts.
 
 All four checks use the same paired comparison as the rest of the folder: the Improved
 model with `courier_open_orders` against the Improved model without it, same view, same
@@ -141,13 +142,55 @@ negative in both datasets.
   the first snapshot of the window". Orders accepted before the window but first seen later
   would be missed, so the removal is a lower bound on boundary exposure.
 
+## 5. Hits during a blackout, and the recovery after it
+
+The unified replay asks for two separate numbers: the hits that land while a courier's feed is
+down, and the hits recovered once the feed returns. `run_outage_rounds.py` reads the
+corruption flags and outage windows the course ships beside the data - not a guess from
+looking at NaNs - and marks every alert row with `continuous_outage` from the flag file itself.
+
+Two cohorts, both fixed before running: **first look** (the order's first eligible snapshot
+falls inside a block) and **exposed** (the order has at least one eligible row inside a block
+for its courier, so it could have been alerted while the feed was down). Recovery is an
+exposed order whose alert is issued at or after the block ends.
+
+| dataset | cohort | denominator | with | without | net | gap |
+| --- | --- | --- | --- | --- | --- | --- |
+| validation double-corrupted | first look | 46 | 41 | 44 | -3 | -6.52 pp |
+| validation double-corrupted | exposed | 274 | 265 | 270 | -5 | -1.82 pp |
+| Test `mixed` | first look | 30 | 29 | 29 | 0 | +0.00 pp |
+| Test `mixed` | exposed | 209 | 206 | 208 | -2 | -0.96 pp |
+
+Inside the exposed cohort, the with arm's hits split into "during the block" and "after the
+block": validation -14 / +9, Test +2 / -4. So the blackout not only costs hits while it lasts;
+the with model does not fully recover them once the feed returns, because the alerts it spent
+inside the block went to orders it would not have chosen.
+
+What it spends inside the block is visible directly in the alert counts:
+
+| dataset | arm | alerts during blocks | hits during blocks | precision | gap |
+| --- | --- | --- | --- | --- | --- |
+| validation double-corrupted | with | 1,847 | 50 | 2.71% | -1.28 pp |
+| validation double-corrupted | without | 1,605 | 64 | 3.99% | |
+| Test `mixed` | with | 2,674 | 54 | 2.02% | -0.86 pp |
+| Test `mixed` | without | 1,804 | 52 | 2.88% | |
+
+The with model issues roughly 50 % more alerts while the feed is down and converts them worse:
+the load term is reading a blanked or stale queue, so it re-ranks the shortlist on noise. This
+is the one place where the column visibly costs - a local loss inside the blackout, on 209 and
+274 orders - and it does not overturn the whole-period sign (Test mixed still +95 hits, +1.16
+pp; validation +202, +2.80 pp), because blackouts cover 10 % of courier-days.
+
 ## Files
 
 | file | content |
 | --- | --- |
 | `run_boundary_checks.py` | all four checks in one pass; weekly blocks are read from the shipped metric files |
+| `run_outage_rounds.py` | hits during a blackout and the recovery after it, read off the shipped corruption flags |
 | `D_boundary_checks_test_mixed.json` | Test `mixed`: weekly, outage cohort, boundary replay, two cases |
 | `D_boundary_checks_validation_both_corrupted.json` | validation double-corrupted, same structure |
+| `D_outage_rounds_test_mixed.json` | Test `mixed`: outage-round alert counts, hits and the exposed cohort |
+| `D_outage_rounds_validation_both_corrupted.json` | validation double-corrupted, same structure |
 
 ## Reproducing
 
@@ -163,3 +206,18 @@ python run_boundary_checks.py \
 
 The weekly block takes one `--weekly` entry per dataset; the checks themselves read only
 the view, the two score tables and the shipped metric files, so no model is retrained here.
+
+The outage-round file is a second, independent pass over the same two score tables:
+
+```
+python run_outage_rounds.py \
+    --window test --bundle <DS4023_test_A>/mixed \
+    --with-scores ../test_results/D_with_test_mixed_scores.parquet \
+    --without-scores ../test_results/D_without_test_mixed_scores.parquet \
+    --code-dir <DS4023_test_A>/code --label test_mixed \
+    --out <ascii_dir> --budgets 10
+```
+
+For the validation window use `--window validation --bundle <pickup_corrupted_v1>` and the two
+`D_Improved_*_d_both_corrupted_scores.parquet` tables. The bundle must carry
+`*_corruption_flags.parquet` and `*_outage_windows.parquet`; the course ships both.

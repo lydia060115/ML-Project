@@ -56,6 +56,24 @@ on the headline number the review asked to see defended. The intervals are wide 
 window is short (six blocks), not because the effect is fragile — the same calculation on a
 longer window would tighten them.
 
+## The identity the task book asks for
+
+Every run keeps the two arms' per-order hit states and checks the identity the task book
+names: new hits minus lost hits equals the total hit difference. It is asserted in the script,
+not just reported, so a broken replay fails the run instead of producing a plausible table.
+
+| View | K | both hit | with only (new) | without only (lost) | neither | new - lost | net |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| Test `mixed` | 5 | 5,148 | 1,071 | 742 | 1,209 | 329 | +329 |
+| Test `mixed` | 10 | 7,108 | 441 | 346 | 275 | 95 | +95 |
+| Test `mixed` | 20 | 8,076 | 45 | 34 | 15 | 11 | +11 |
+| validation both-corrupted | 5 | 4,669 | 945 | 616 | 988 | 329 | +329 |
+| validation both-corrupted | 10 | 6,424 | 389 | 187 | 218 | 202 | +202 |
+| validation both-corrupted | 20 | 7,114 | 60 | 32 | 12 | 28 | +28 |
+
+The same split appears in `grouping/` for the cross-table (7,108 / 441 / 346 / 275 on Test
+`mixed`), which is why the two tables agree cell for cell: both are A's replay, read twice.
+
 ## What this cannot say
 
 The blocks are weeks of a historical replay, so the interval describes sampling variability

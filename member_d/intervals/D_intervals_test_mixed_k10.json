@@ -8,6 +8,15 @@
   "hits_with": 7549,
   "hits_without": 7454,
   "net_hits": 95,
+  "disposition": {
+    "both_hit": 7108,
+    "with_only": 441,
+    "without_only": 346,
+    "neither": 275,
+    "new_minus_lost": 95,
+    "identity_holds": true,
+    "note": "new hits minus lost hits equals the total hit difference, checked per quota"
+  },
   "coverage_with_pct": 92.399,
   "coverage_without_pct": 91.2362,
   "gap_pp": 1.1628,
