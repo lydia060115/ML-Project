@@ -52,6 +52,28 @@ moves — the same ordering the shipped sixteen-cell grid found (2.55 → 1.86 p
 still holds exactly: for the without arm the rows are identical whether or not
 `courier_open_orders` was corrupted (max |difference| **0.0** on 2,568,244 rows, both pairs).
 
+### The earlier window, same recipe
+
+The `single_column` design also carries a second comparison window, `2022-07-16 → 08-20`, where
+both arms never saw those orders at all (training stops at the cutoff). It is rebuilt here from
+the raw file with A's construction and A's corruption generator, then scored the same way — 2,237,927
+candidates, 284,225 orders, 4,006 known late, 566 unknown outcomes:
+
+| view (2022-07-16 → 08-20, K=10) | with | without | gap | with hits |
+|---|---|---|---|---|
+| neither (clean) | 97.7034 % | 96.7549 % | +0.9485 pp | 3,914 |
+| only `waiting` corrupted | 97.7034 % | 96.4803 % | +1.2231 pp | 3,914 |
+| only `courier_open_orders` corrupted | 97.1792 % | 96.7549 % | +0.4243 pp | 3,893 |
+| both corrupted | 97.1293 % | 96.4803 % | +0.6490 pp | 3,891 |
+
+The direction repeats at every budget: K=5 gaps are 3.47–4.99 pp and K=20 0.03–0.07 pp. The
+workload column is still the one that costs the with arm (0.95 → 0.42 pp, 3,914 → 3,893 hits),
+corrupting `waiting` still widens the gap rather than shrinking it, and the without arm again
+returns bit-identical scores across the two workload-corrupted views (max |difference| 0.0 on
+2,237,927 rows). The gaps are smaller than in the shipped window simply because this window is
+easier: both arms already cover about 97 % of known-late orders there.
+
+
 ## Confidence intervals
 
 Orders attributed to their first eligible week, whole seven-day blocks resampled 5,000 times
@@ -169,6 +191,7 @@ python member_d/demo/build_combined.py
 | `D_order_weighted_sync.json` | params, features, replication check, per-view coverage / hits / alerts / lead, gaps and deltas |
 | `order_weighted_with.txt` / `order_weighted_without.txt` | the two arms, 7 and 6 inputs |
 | `D_order_weighted_single_column.json` | four column mixes, both arms, invariance assertion |
+| `D_order_weighted_single_column_window1.json` | the same four mixes on the earlier window, rebuilt from the raw file |
 | `D_intervals_*_ow_k{5,10,20}.json` | the six interval runs |
 | `D_group_cross_*_ow.json` / `.csv` | three cross tables: Test mixed, validation both corrupted, validation clean |
 | `D_stress_36_validation_ow.json` | the 36 stress cells, both arms, gaps and net hits |
@@ -180,6 +203,7 @@ python member_d/demo/build_combined.py
 | `D_test_metrics_ow.json` | the five held-out views, both arms, B0's row beside them |
 | `D_test_buckets_ow.json` | the held-out clock and week buckets |
 | `cells/*_metrics.json` | A's grader output for the eight single-column cells |
+| `cells_win1/*_metrics.json` | A's grader output for the earlier window's eight cells |
 
 ```bash
 python latest_c/run_order_weighted_ablation.py \

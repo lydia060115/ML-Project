@@ -215,3 +215,9 @@ and that its double-corrupted cells reproduce 93.61 / 91.83 / 94.39 / 91.59, so 
 that drifts from the shipped numbers fails loudly instead of silently changing the story.
 `run_window_matrix.py` retrains everything on the window it is given, so it also serves as
 the refit recipe for the earlier window.
+
+The same sixteen cells, scored with the order-weighted pair instead of the two refitted
+pairs, are in `latest_c/` (`D_order_weighted_single_column.json` for window 2,
+`D_order_weighted_single_column_window1.json` for window 1, with the grader output in
+`latest_c/cells/` and `latest_c/cells_win1/`); the construction and the clean/corrupted
+bundles are the ones described above.
