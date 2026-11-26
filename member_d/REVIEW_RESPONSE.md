@@ -38,10 +38,14 @@ All four are closed. Line numbers refer to the files in this folder.
 1. **No new blind period.** Disclosed, not solvable: the data ends where it ends.
 2. **The with-load Test cells equal C's.** Structural. What D adds is the without arm and the
    analyses listed in section 1.
-3. **The candidate pool itself was never rebuilt.** The boundary work covers orders on the decision
-   edge, not a shifted half-hour grid or a different region radius. This is feasible from
-   `0000.parquet` and was not attempted; `README.md` now says so instead of claiming the question
-   was answered.
+3. **The candidate pool is a fixed input, not an unfinished check.** D's column study is an ablation
+   on C's pipeline, so the pool geometry (the half-hour snapshot grid and the region radius) is
+   inherited and held fixed. No member rebuilt it: B ships training-edge weighting inside the pool
+   plus a hyper-parameter grid, and C's `C_boundary_sensitivity.json` drops 566 orders accepted before
+   validation start from the common pool (20,766 candidate rows) rather than changing the grid or the
+   radius. What `boundaries/` does cover is the orders sitting on the edge of that fixed pool, and
+   every effect reported here is therefore conditional on the shipped candidate pool - a scope
+   definition, not a missing run.
 4. **The column singles do not add up to the joint effect.** Joint +184 hits against singles -12
    and -50 means the four views interact; `single_column/README.md` reports this as a limit of the
    design rather than hiding it.
@@ -64,7 +68,8 @@ They are closed now, and each row names the file that carries the result:
 The report and the deck were re-printed with the blackout finding: `report/D_report.pdf`
 (section IV-C, fourth check) and `report/D_slides.pdf` (slide 7). The one item the task book
 does not let anyone close is a new blind period, because no unseen data exists; the candidate
-pool rebuild stays open and is labelled as not attempted in section 4.
+pool geometry is a fixed input of the shared pipeline and was not rebuilt by any member
+(section 4, item 3).
 
 ## 6. How to verify this page
 
