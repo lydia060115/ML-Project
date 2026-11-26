@@ -6,6 +6,16 @@
   "orders": 284225,
   "known_late_orders": 4006,
   "unknown_outcome_orders": 566,
+  "boundary_orders_accepted_before_start": {
+    "count": 549,
+    "window_start": "2022-07-16 00:00:00",
+    "accept_time_min": "2022-07-11 08:46:00",
+    "accept_time_max": "2022-07-15 23:23:00",
+    "calendar_days": 5,
+    "share_of_pool_orders": 0.001932,
+    "definition": "orders that appear in this window's candidate pool while their accept_time is earlier than the window start, i.e. they were accepted before the cut and are absent from that window's training set",
+    "source": "raw 0000.parquet accept_time joined on order_id against this window's candidate keys"
+  },
   "train_rows": 3216535,
   "train_late_rows": 157350,
   "train_rows_corrupted": 3216535,
