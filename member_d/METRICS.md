@@ -76,6 +76,14 @@ quotas.
 - **Clock**: local hour (+8 h, since snapshots are UTC) of the order's first eligible snapshot,
   cut at 22 / 06 / 10 / 14 / 18. Also D's own extension, declared as such.
 
+**The same six weekly buckets are used inside the robustness grids.** Each robustness / stress cell
+reports its coverage week by week with C's fields unchanged, so a per-week row is comparable field
+for field: B ships the identical per-week columns (`B_robustness_weekly.csv`,
+`B_corruption_sensitivity_weekly.csv`), C ships `03_stress/stress_weekly.csv` with
+`worst_week_by_model.csv`, and D's 36 cells carry the same six blocks (216 week cells, from
+`stress/D_stress_36_validation.json` → `weekly`), summed back to the cell total so the week rows
+and the cell row never disagree.
+
 The same holds for the **two-week blocks**: they are sums of C's weekly buckets over consecutive
 pairs, not an independent replay, so they inherit C's denominator and attribution unchanged.
 Where a D number may legitimately be quoted next to B's or C's, `PARITY.md` lists it explicitly.
