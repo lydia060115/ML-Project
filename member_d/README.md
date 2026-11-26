@@ -77,6 +77,16 @@ member_d/
 │  ├─ run_group_cross.py        builds the cross table for any view and checks the cell totals
 │  ├─ D_group_cross_test_mixed.json / .csv                     Test mixed, K=10 paired
 │  ├─ D_group_cross_validation_both_corrupted.json / .csv      validation double-corrupted, K=10 paired
+├─ stress/                      thirty-six degraded feeds: four corruption classes, three intensities, three seeds
+│  ├─ README.md                 the grid, the per-class tables, and what the reversal means
+│  ├─ run_stress_36.py          one call: generate, score both arms, grade, summarise
+│  ├─ gen_views.py              generation only, resumable
+│  ├─ score_views.py            scoring and grading only, resumable
+│  └─ D_stress_36_validation.json                              the 36 cells
+├─ cost/                        what the deliverable costs to run
+│  ├─ README.md                 measurement, dependencies, data locations, hashes, every command
+│  ├─ D_cost_measurement.json   the timing record
+│  └─ measure_scoring_cost.py   the measurement itself
 ├─ boundaries/                  the edges of the conclusion: weeks, outage rounds, boundary orders, two cases
 │  ├─ README.md                 the four checks with their tables and what they do not establish
 │  ├─ run_boundary_checks.py    weekly blocks, outage cohort, boundary replay, case traces
