@@ -1,0 +1,224 @@
+{
+  "counts": {
+    "local_probes": 72,
+    "local_search_exhausted_receivers": 117,
+    "multi_snapshots": 27,
+    "order_switch_enables_second": 13,
+    "protected_unique_orders_in_alternative": 4
+  },
+  "witnesses": {
+    "order_switch_enables_second": {
+      "scenario_id": "sc-95cab6fa0f6f2b2a2c52",
+      "instance": "R103",
+      "at": 80.1246117974981,
+      "branch": {
+        "initial_resources": {
+          "56": [
+            "b:10",
+            "b:14"
+          ],
+          "74": [
+            "b:0",
+            "b:10"
+          ]
+        },
+        "basic_first": {
+          "first_order": 56,
+          "first_candidate": {
+            "receiver_id": "b:14",
+            "insert_at": 0,
+            "reasons": [],
+            "feasible": true,
+            "distance_delta": 7.353312831913783,
+            "other_order_conflicts": [],
+            "projected_target_start": 130.0,
+            "receiver_load_after": 115.0,
+            "donor_load_after": 89.0,
+            "receiver_return_after": 226.84510308077503,
+            "donor_return_after": 204.6621699924879
+          },
+          "still_risky": [],
+          "followup_feasible": {},
+          "lost_unique_receiver_orders": [],
+          "can_make_second_move": false
+        },
+        "branches": [
+          {
+            "first_order": 56,
+            "first_candidate": {
+              "receiver_id": "b:14",
+              "insert_at": 0,
+              "reasons": [],
+              "feasible": true,
+              "distance_delta": 7.353312831913783,
+              "other_order_conflicts": [],
+              "projected_target_start": 130.0,
+              "receiver_load_after": 115.0,
+              "donor_load_after": 89.0,
+              "receiver_return_after": 226.84510308077503,
+              "donor_return_after": 204.6621699924879
+            },
+            "still_risky": [],
+            "followup_feasible": {},
+            "lost_unique_receiver_orders": [],
+            "can_make_second_move": false
+          },
+          {
+            "first_order": 56,
+            "first_candidate": {
+              "receiver_id": "b:10",
+              "insert_at": 0,
+              "reasons": [],
+              "feasible": true,
+              "distance_delta": 10.969409888111134,
+              "other_order_conflicts": [],
+              "projected_target_start": 130.0,
+              "receiver_load_after": 36.0,
+              "donor_load_after": 89.0,
+              "receiver_return_after": 219.0553851381374,
+              "donor_return_after": 204.6621699924879
+            },
+            "still_risky": [],
+            "followup_feasible": {},
+            "lost_unique_receiver_orders": [],
+            "can_make_second_move": false
+          },
+          {
+            "first_order": 74,
+            "first_candidate": {
+              "receiver_id": "b:10",
+              "insert_at": 0,
+              "reasons": [],
+              "feasible": true,
+              "distance_delta": 3.687003924808014,
+              "other_order_conflicts": [],
+              "projected_target_start": 149.0,
+              "receiver_load_after": 38.0,
+              "donor_load_after": 87.0,
+              "receiver_return_after": 219.0553851381374,
+              "donor_return_after": 205.1528857438464
+            },
+            "still_risky": [
+              56
+            ],
+            "followup_feasible": {
+              "56": [
+                "b:10",
+                "b:14"
+              ]
+            },
+            "lost_unique_receiver_orders": [],
+            "can_make_second_move": true
+          }
+        ],
+        "order_switch_enables_second": true,
+        "insertion_switch_enables_second": false,
+        "protected_unique_orders_in_alternative": []
+      }
+    },
+    "protected_unique_orders_in_alternative": {
+      "scenario_id": "sc-ed66b76a3a87a0b522b0",
+      "instance": "R105",
+      "at": 97.32455532033676,
+      "branch": {
+        "initial_resources": {
+          "50": [
+            "b:14"
+          ],
+          "26": [
+            "b:14"
+          ]
+        },
+        "basic_first": {
+          "first_order": 50,
+          "first_candidate": {
+            "receiver_id": "b:14",
+            "insert_at": 1,
+            "reasons": [],
+            "feasible": true,
+            "distance_delta": 23.95770820384456,
+            "other_order_conflicts": [],
+            "projected_target_start": 140.96515520908406,
+            "receiver_load_after": 98.0,
+            "donor_load_after": 40.0,
+            "receiver_return_after": 167.9357179575612,
+            "donor_return_after": 177.57377891533298
+          },
+          "still_risky": [
+            26
+          ],
+          "followup_feasible": {
+            "26": []
+          },
+          "lost_unique_receiver_orders": [
+            26
+          ],
+          "can_make_second_move": false
+        },
+        "branches": [
+          {
+            "first_order": 50,
+            "first_candidate": {
+              "receiver_id": "b:14",
+              "insert_at": 1,
+              "reasons": [],
+              "feasible": true,
+              "distance_delta": 23.95770820384456,
+              "other_order_conflicts": [],
+              "projected_target_start": 140.96515520908406,
+              "receiver_load_after": 98.0,
+              "donor_load_after": 40.0,
+              "receiver_return_after": 167.9357179575612,
+              "donor_return_after": 177.57377891533298
+            },
+            "still_risky": [
+              26
+            ],
+            "followup_feasible": {
+              "26": []
+            },
+            "lost_unique_receiver_orders": [
+              26
+            ],
+            "can_make_second_move": false
+          },
+          {
+            "first_order": 26,
+            "first_candidate": {
+              "receiver_id": "b:14",
+              "insert_at": 1,
+              "reasons": [],
+              "feasible": true,
+              "distance_delta": 8.672980092354495,
+              "other_order_conflicts": [],
+              "projected_target_start": 133.1622776601684,
+              "receiver_load_after": 102.0,
+              "donor_load_after": 36.0,
+              "receiver_return_after": 154.34261754766734,
+              "donor_return_after": 175.8821512137368
+            },
+            "still_risky": [
+              50
+            ],
+            "followup_feasible": {
+              "50": []
+            },
+            "lost_unique_receiver_orders": [
+              50
+            ],
+            "can_make_second_move": false
+          }
+        ],
+        "order_switch_enables_second": false,
+        "insertion_switch_enables_second": false,
+        "protected_unique_orders_in_alternative": [
+          26
+        ]
+      }
+    }
+  },
+  "bounded": true,
+  "selection": "Frozen manifest order and first eligible opportunities; public forecasts only",
+  "limitations": "Two actions at one timestamp; no inference of globally infeasible outcomes or actual final rescue",
+  "config_sha256": "c7070f3dcba9979c9613e6f6e1e99d5e46b31f85217ff773e1eb40d88a48c1e0"
+}

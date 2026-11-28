@@ -1,0 +1,45 @@
+{
+  "config": {
+    "version": "enhanced-c-v1",
+    "variants": [
+      "C-Risk",
+      "C-S1",
+      "C-S2",
+      "C-S3"
+    ],
+    "decision_interval": 10,
+    "hold_remaining_eta": 30,
+    "tolerance": 1e-07,
+    "slack_relative_distance_budget": 0.1,
+    "joint_candidates_per_order_vehicle": 200,
+    "counterfactual_multi_tick_limit": 96,
+    "counterfactual_local_probe_limit": 72,
+    "local_order": "interleave relocate and swap, ascending index pairs; insert at ascending index; deduplicate final suffix; cap assessed distinct joint sequences",
+    "pruning": [
+      "receiver total demand after transfer exceeds capacity",
+      "direct arrival after target deadline from committed endpoint"
+    ],
+    "scope": "frozen Phase 2 development only; C-S3 recipient suffix reorder exploratory"
+  },
+  "config_sha256": "c7070f3dcba9979c9613e6f6e1e99d5e46b31f85217ff773e1eb40d88a48c1e0",
+  "counterfactual_summary_sha256": "07dc0d8fe2583a8e3c9b25aec689bd202343f3701b13c9a063c3c2cdd80dbf44",
+  "frozen_cohort_sha256": "1659d0f8ec4caa8678dd6f5be3bad81180092cc5076456037c5a2ac47f8f5ee4",
+  "phase2_provenance_sha256": "b39ff01809b0d917e9d12a6ec802d85dffb5fbfb3a086fdbe5101fa365968443",
+  "phase1_dependency_lock_sha256": "7be5c2973b784536c46884d338106a3ff80f4c7d760e56ef8ccae35300a4ce39",
+  "score": "c-dynamic-v1",
+  "plan_blob": "7e4d3f264f2bd6b896febcd101ebf8bf7339446c",
+  "d_commit": "7e0fd75ce2d0d0855ca95ad346871f1f8d1aa6ac",
+  "scenario_manifest_sha256": "29ee8376b2d5f6a59086c6f40987abb8fcf8c30eeb1a8cf90587c21bb2fd3a1c",
+  "split_sha256": "03de0993931d6296b310654a2875ab49fee4171d1162a11352676a8c89995023",
+  "development_cases": 126,
+  "held_out_strategy_runs": 0,
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "phase3_code_sha256": {
+    "counterfactual.py": "2b7e0db9c2cb076be5148b920256d10f2e088efa0ff704353e219f618157a10d",
+    "enhanced.py": "b64e4890df72dbf8a558911f4b0495c8a7caf10423175941532ccac3016c5d9d",
+    "joint.py": "be494a5ee7184fa3655159eecc39a98451d18b08e3d1bba794c334bbecfd7dbd",
+    "run_phase3.py": "ffb0b81488d5d978f6620050a9eaaa24be9c9e1c2377c1d9db84d8b74275eb12",
+    "test_phase3.py": "9f75437577a6ad7475eaa4f52b2dbf19556ec1ac8a5d6de0cec665dfeb43add8"
+  }
+}

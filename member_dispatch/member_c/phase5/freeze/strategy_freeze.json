@@ -1,0 +1,103 @@
+{
+  "version": "solomon-member-c-phase5a-v1",
+  "phase": "5A",
+  "evaluation_state": "pending_explicit_user_confirmation",
+  "strategy_implementations": {
+    "Basic C": {
+      "entry_point": "phase4/hybrid.py:execute",
+      "method": null,
+      "confirm": false,
+      "action_space": "fixed recipient order, ordinary feasible insertion"
+    },
+    "C-H2": {
+      "entry_point": "phase4/hybrid.py:execute",
+      "method": "exact",
+      "confirm": false,
+      "action_space": "Basic-first, then one Relocate/Swap only in unlocked recipient suffix",
+      "phase4_alias": "C-H1-exact",
+      "joint_limit_per_order_vehicle": 200,
+      "exact_pruned_candidates_charge_limit": true,
+      "requires_group_reorder_approval": true
+    }
+  },
+  "normal_and_delayed_baseline": "existing phase1 replay.simulate with no policy",
+  "tie_break": {
+    "objective": "two vehicles minimum distance increment",
+    "distance_tolerance": 1e-07,
+    "then": [
+      "vehicle ID",
+      "insertion index"
+    ]
+  },
+  "protocol": {
+    "globally_fixed_vehicle_pool": true,
+    "only_original_blocked_donor": true,
+    "max_transfers_per_order": 1,
+    "locked_actions": [
+      "executed history",
+      "current service",
+      "waiting",
+      "next stop in transit",
+      "depot return"
+    ],
+    "reactivate_returned": false,
+    "picked_load_until_depot": true,
+    "decision_tick_interval": 10,
+    "nominal_remaining_hold": 30,
+    "release_order": "actual update before one decision; coalesce matching poll",
+    "scoring_version": "c-dynamic-v1",
+    "time_tolerance": 1e-07,
+    "late_basis": "service_start",
+    "depot_excess": "counted separately",
+    "fixed_policy_observable_schema": "0.2-phase2"
+  },
+  "seeds": [
+    2,
+    3,
+    4,
+    5
+  ],
+  "durations": [
+    30.0,
+    60.0,
+    120.0
+  ],
+  "held_out": [
+    "C104",
+    "C108",
+    "C204",
+    "C207",
+    "R106",
+    "R108",
+    "R112",
+    "R201",
+    "R206",
+    "R208",
+    "RC104",
+    "RC106",
+    "RC202",
+    "RC204"
+  ],
+  "bootstrap": {
+    "seed": 4204,
+    "iterations": 2000,
+    "confidence": 0.95,
+    "unit": "instance",
+    "strata": "Solomon instance family",
+    "analyses": "A and B kept separate"
+  },
+  "commits": {
+    "b-solomon": "3b17757b9293e95535f925e109efcbe9277f128a",
+    "d-solomon": "7e0fd75ce2d0d0855ca95ad346871f1f8d1aa6ac",
+    "dispatch": "9fa40c67dbdf2e0ea9c01c725d521d3dbe88cebc"
+  },
+  "plan_blob": "7e4d3f264f2bd6b896febcd101ebf8bf7339446c",
+  "phase1_split_digest": "03de0993931d6296b310654a2875ab49fee4171d1162a11352676a8c89995023",
+  "phase1_development_manifest_digest": "29ee8376b2d5f6a59086c6f40987abb8fcf8c30eeb1a8cf90587c21bb2fd3a1c",
+  "environment": {
+    "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-11-10.0.26200-SP0",
+    "jsonschema": "4.26.0",
+    "matplotlib": "3.11.2"
+  }
+}

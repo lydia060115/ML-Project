@@ -1,0 +1,42 @@
+{
+  "normal_reference_scenarios": 14,
+  "A_delayed_scenarios": 168,
+  "B_delayed_scenarios": 168,
+  "A_unique_physical_events": 166,
+  "B_unique_physical_events": 165,
+  "cross_experiment_shared_unique_physical_events": 55,
+  "union_unique_physical_events": 276,
+  "within_A_duplicate_records": 2,
+  "within_B_duplicate_records": 3,
+  "cross_experiment_scenario_pairs": 58,
+  "cross_experiment_same_seed_pairs": 56,
+  "cross_experiment_cross_seed_pairs": 2,
+  "expected_A60_B60_same_seed_pairs": 56,
+  "cross_experiment_pairs_by_duration": {
+    "60": 58
+  },
+  "A_final_customer_events": 13,
+  "B_final_customer_events": 9,
+  "physical_events_by_duration": {
+    "30": {
+      "A_unique": 55,
+      "B_unique": 55,
+      "shared_unique": 0,
+      "union_unique": 110
+    },
+    "60": {
+      "A_unique": 55,
+      "B_unique": 55,
+      "shared_unique": 55,
+      "union_unique": 55
+    },
+    "120": {
+      "A_unique": 56,
+      "B_unique": 55,
+      "shared_unique": 0,
+      "union_unique": 111
+    }
+  },
+  "status": "PASS",
+  "held_out_reassignment_strategy_runs": 0
+}

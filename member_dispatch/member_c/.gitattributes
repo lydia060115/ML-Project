@@ -1,0 +1,2 @@
+* -text whitespace=cr-at-eol
+phase5/prepare_phase5.py whitespace=cr-at-eol,-blank-at-eof

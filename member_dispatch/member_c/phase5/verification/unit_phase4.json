@@ -1,0 +1,307 @@
+{
+  "tests_run": 16,
+  "success": true,
+  "checks": [
+    {
+      "case": "test_01_disabled_matches_basic",
+      "input": "Phase 2 fixture and fallback disabled",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_02_basic_first",
+      "input": "Basic feasible order 2",
+      "expected": [
+        [
+          "simple"
+        ],
+        [
+          2
+        ]
+      ],
+      "actual": [
+        [
+          "simple"
+        ],
+        [
+          2
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_03_refresh_before_reorder",
+      "input": "One transfer exhausts capacity for other risk; searches only see committed version",
+      "expected": [
+        1,
+        true,
+        true
+      ],
+      "actual": [
+        1,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_04_exact_equals_full_candidate_order",
+      "input": "Joint-only fixture includes original Phase 3 traversal",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_05_prefix_and_depot_pruning_safe",
+      "input": "Twelve window/depot boundary combinations",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_06_cache_anchor_invalidation",
+      "input": "Later observation gets a new commitment anchor and empty cache",
+      "expected": [
+        true,
+        true,
+        0
+      ],
+      "actual": [
+        true,
+        true,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_07_adaptive_budget_boundaries",
+      "input": "Short margin bins fixed before results",
+      "expected": [
+        50,
+        50,
+        100,
+        100,
+        200
+      ],
+      "actual": [
+        50,
+        50,
+        100,
+        100,
+        200
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_08_two_hypotheses",
+      "input": "Order 2 due 18, nominal starts 35/15",
+      "expected": [
+        "WAIT_FOR_SECOND_TICK",
+        35,
+        15
+      ],
+      "actual": [
+        "WAIT_FOR_SECOND_TICK",
+        35.0,
+        15.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_09_no_same_tick_confirmation",
+      "input": "Second revision at t=4, then distinct t=14",
+      "expected": [
+        "WAIT_FOR_SECOND_TICK",
+        "CONFIRMED_UNCERTAIN"
+      ],
+      "actual": [
+        "WAIT_FOR_SECOND_TICK",
+        "CONFIRMED_UNCERTAIN"
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_10_release_uses_observed_anchor",
+      "input": "Release coincides with polling and target is the locked travel commitment",
+      "expected": [
+        "block_released",
+        "RELEASED_RISK",
+        15,
+        15
+      ],
+      "actual": [
+        "block_released",
+        "RELEASED_RISK",
+        15.0,
+        15.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_11_wait_then_locked",
+      "input": "Uncertain order withheld at onset and commitment locked on release",
+      "expected": [
+        "WAIT_FOR_SECOND_TICK",
+        0,
+        [
+          2
+        ]
+      ],
+      "actual": [
+        "WAIT_FOR_SECOND_TICK",
+        0,
+        [
+          2
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_12_joint_history_and_one_publish",
+      "input": "Unchanged completed source history, one joint action and one revision",
+      "expected": [
+        true,
+        true,
+        true,
+        1,
+        [
+          "joint"
+        ]
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        1,
+        [
+          "joint"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_13_public_no_future",
+      "input": "Identical history and unknown release",
+      "expected": [
+        true,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        false,
+        false
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_14_policy_decisions_equal_before_release",
+      "input": "Five policies, only common pre-release history",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_15_terminal_constraints",
+      "input": "All six orders executed; no duplicate, missing, load, or depot violations",
+      "expected": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        6,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "case": "test_16_wait_does_not_double_count_revision",
+      "input": "Initial risk under both hypotheses permits immediate action",
+      "expected": "HIGH_CONFIDENCE",
+      "actual": "HIGH_CONFIDENCE",
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

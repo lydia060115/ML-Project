@@ -1,0 +1,5909 @@
+{
+  "levels": [
+    30,
+    60,
+    120
+  ],
+  "nondecreasing_triplets": {
+    "Delayed Baseline": {
+      "late_orders": 56,
+      "rescues": 56,
+      "tardiness": 56,
+      "total_triplets": 56
+    },
+    "Basic C": {
+      "late_orders": 56,
+      "rescues": 56,
+      "tardiness": 56,
+      "total_triplets": 56
+    },
+    "C-H2": {
+      "late_orders": 56,
+      "rescues": 55,
+      "tardiness": 56,
+      "total_triplets": 56
+    }
+  },
+  "rows": [
+    {
+      "instance": "C104",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        1,
+        1,
+        2
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        6,
+        6,
+        12
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        1,
+        1,
+        2
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        6,
+        6,
+        12
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        1,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        4.670046377709923,
+        34.67004637770992,
+        97.73454147995585
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        7.453728496529038
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        7.453728496529038
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        16
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        7.453728496529038
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        1,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        1,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        6.385164807134515,
+        66.38516480713452
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C104",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        78.35557321465421
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        78.35557321465421
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        25
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        78.35557321465421
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        86.38967905229174
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        86.38967905229174
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        61
+      ]
+    },
+    {
+      "instance": "C108",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        86.38967905229174
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        1,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        4.370726369570548,
+        34.37072636957055,
+        98.91050084429571
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        4.539774474725164
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "budget_exhaustions": [
+        2,
+        2,
+        10
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        1,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        4.370726369570548,
+        34.37072636957055,
+        98.91050084429571
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        2.8656699139528428,
+        62.86566991395284
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        2.8656699139528428,
+        62.86566991395284
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        2.8656699139528428,
+        62.86566991395284
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        2.7018975537530423
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        2.7018975537530423
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        26
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        2.7018975537530423
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        1.7255050019812188
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        1.7255050019812188
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        18
+      ]
+    },
+    {
+      "instance": "C204",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        1.7255050019812188
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        2,
+        2,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        2,
+        2,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        48.162668064928766,
+        108.16266806492877,
+        274.62863642429693
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        6
+      ],
+      "rescues": [
+        2,
+        2,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        121.0685766037443
+      ],
+      "simple_feasible_slots": [
+        2,
+        2,
+        4
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        6
+      ],
+      "rescues": [
+        2,
+        2,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        121.0685766037443
+      ],
+      "simple_feasible_slots": [
+        2,
+        2,
+        4
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        50
+      ]
+    },
+    {
+      "instance": "C207",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        12
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        48.162668064928766,
+        108.16266806492877,
+        395.69721302804123
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        4,
+        4,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        51.11201938826841,
+        171.1120193882685,
+        411.1120193882683
+      ],
+      "simple_feasible_slots": [
+        7,
+        7,
+        7
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        4,
+        4,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        51.11201938826841,
+        171.1120193882685,
+        411.1120193882683
+      ],
+      "simple_feasible_slots": [
+        7,
+        7,
+        7
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        45,
+        52,
+        52
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        7,
+        7,
+        7
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        109.51870606282881,
+        319.51870606282904,
+        739.5187060628286
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        3,
+        3,
+        3
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        48.01199030462355,
+        138.01199030462362,
+        318.0119903046236
+      ],
+      "simple_feasible_slots": [
+        13,
+        13,
+        13
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        3,
+        3,
+        3
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        48.01199030462355,
+        138.01199030462362,
+        318.0119903046236
+      ],
+      "simple_feasible_slots": [
+        13,
+        13,
+        13
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        6,
+        6,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        100.92569471795103,
+        280.92569471795116,
+        640.9256947179512
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        2,
+        3,
+        3
+      ],
+      "tardiness": [
+        15.846140626563852,
+        45.84614062656385,
+        105.84614062656385
+      ],
+      "simple_feasible_slots": [
+        20,
+        20,
+        20
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        2,
+        3,
+        3
+      ],
+      "tardiness": [
+        15.846140626563852,
+        45.84614062656385,
+        105.84614062656385
+      ],
+      "simple_feasible_slots": [
+        20,
+        20,
+        20
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        45.648031461880436,
+        164.30556038928617,
+        404.30556038928626
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        1,
+        3,
+        3
+      ],
+      "tardiness": [
+        26.06225774829855,
+        56.06225774829855,
+        116.06225774829855
+      ],
+      "simple_feasible_slots": [
+        1,
+        14,
+        14
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        1,
+        3,
+        3
+      ],
+      "tardiness": [
+        26.06225774829855,
+        56.06225774829855,
+        116.06225774829855
+      ],
+      "simple_feasible_slots": [
+        1,
+        14,
+        14
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R106",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        39.85243755795494,
+        122.93930911784489,
+        362.9393091178449
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        36.87758929027163,
+        125.10818000290809,
+        305.10818000290834
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        36.87758929027163,
+        125.10818000290809,
+        305.10818000290834
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        36.87758929027163,
+        125.10818000290809,
+        305.10818000290834
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        7.254174623119468,
+        37.25417462311947,
+        97.25417462311941
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        7.254174623119468,
+        37.25417462311947,
+        97.25417462311941
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        31.082501083368328,
+        91.08250108336833,
+        211.0825010833683
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        1,
+        4
+      ],
+      "rescues": [
+        2,
+        3,
+        3
+      ],
+      "tardiness": [
+        0,
+        11.19129954432492,
+        199.1282636830978
+      ],
+      "simple_feasible_slots": [
+        8,
+        8,
+        8
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        1,
+        4
+      ],
+      "rescues": [
+        2,
+        3,
+        3
+      ],
+      "tardiness": [
+        0,
+        11.19129954432492,
+        199.1282636830978
+      ],
+      "simple_feasible_slots": [
+        8,
+        8,
+        8
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "instance": "R108",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        4,
+        7
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        35.726659042539836,
+        130.10925813118965,
+        498.0462222699625
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        1,
+        1,
+        2
+      ],
+      "tardiness": [
+        38.931382623432825,
+        112.47595209655447,
+        260.581823921445
+      ],
+      "simple_feasible_slots": [
+        2,
+        2,
+        4
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        1,
+        1,
+        2
+      ],
+      "tardiness": [
+        38.931382623432825,
+        112.47595209655447,
+        260.581823921445
+      ],
+      "simple_feasible_slots": [
+        2,
+        2,
+        4
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        24,
+        25,
+        25
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        4,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        51.54950162719726,
+        155.0940711003189,
+        407.2534757663061
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        2,
+        2
+      ],
+      "rescues": [
+        2,
+        2,
+        3
+      ],
+      "tardiness": [
+        18.939027344132256,
+        74.87805468826451,
+        166.47659445177112
+      ],
+      "simple_feasible_slots": [
+        5,
+        5,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        2,
+        2
+      ],
+      "rescues": [
+        2,
+        2,
+        3
+      ],
+      "tardiness": [
+        18.939027344132256,
+        74.87805468826451,
+        166.47659445177112
+      ],
+      "simple_feasible_slots": [
+        5,
+        5,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        4,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        34.6235130621931,
+        150.56254040632535,
+        426.6020728138459
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        2,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        0,
+        51.421824559341616,
+        235.9335720855119
+      ],
+      "simple_feasible_slots": [
+        10,
+        10,
+        10
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        2,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        0,
+        51.421824559341616,
+        235.9335720855119
+      ],
+      "simple_feasible_slots": [
+        10,
+        10,
+        10
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        5,
+        7
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        64.76155989916828,
+        206.18338445850986,
+        570.6951319846801
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        3,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        31.96472511850851,
+        326.5936912136516
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        3,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        31.96472511850851,
+        326.5936912136516
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        9,
+        77,
+        85
+      ]
+    },
+    {
+      "instance": "R112",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        3,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        31.96472511850851,
+        326.5936912136516
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        2,
+        4
+      ],
+      "rescues": [
+        2,
+        2,
+        4
+      ],
+      "tardiness": [
+        0,
+        40.97180216780214,
+        263.8592661940095
+      ],
+      "simple_feasible_slots": [
+        1,
+        4,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        2,
+        4
+      ],
+      "rescues": [
+        2,
+        2,
+        4
+      ],
+      "tardiness": [
+        0,
+        40.97180216780214,
+        263.8592661940095
+      ],
+      "simple_feasible_slots": [
+        1,
+        4,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        1,
+        7,
+        14
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        4,
+        8
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.476860823714105,
+        143.00421644973903,
+        498.5400149691486
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        3,
+        8
+      ],
+      "tardiness": [
+        27.035372492047657,
+        87.0353724920476,
+        207.0353724920476
+      ],
+      "simple_feasible_slots": [
+        1,
+        3,
+        10
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        3,
+        8
+      ],
+      "tardiness": [
+        27.035372492047657,
+        87.0353724920476,
+        207.0353724920476
+      ],
+      "simple_feasible_slots": [
+        1,
+        3,
+        10
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        7,
+        7,
+        7
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        5,
+        10
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        27.035372492047657,
+        120.90776978298072,
+        578.0582554768944
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        2
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        3,
+        3,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        3
+      ],
+      "tardiness": [
+        52.40490356743277,
+        119.2533940457568,
+        299.2533940457571
+      ],
+      "simple_feasible_slots": [
+        0,
+        1,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        3,
+        3,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        3
+      ],
+      "tardiness": [
+        52.40490356743277,
+        119.2533940457568,
+        299.2533940457571
+      ],
+      "simple_feasible_slots": [
+        0,
+        1,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        18,
+        20,
+        20
+      ]
+    },
+    {
+      "instance": "R201",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        3,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        52.40490356743277,
+        142.40490356743254,
+        395.5281220137572
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        1,
+        2,
+        2
+      ],
+      "tardiness": [
+        0,
+        0,
+        86.69910037948796
+      ],
+      "simple_feasible_slots": [
+        2,
+        5,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        3
+      ],
+      "rescues": [
+        1,
+        2,
+        2
+      ],
+      "tardiness": [
+        0,
+        0,
+        86.69910037948796
+      ],
+      "simple_feasible_slots": [
+        2,
+        5,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        2,
+        32
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        2,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        23.392720609204844,
+        74.58231874556634,
+        281.2814191250543
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        157.03397931920938
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        157.03397931920938
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        70
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        173.18169859289185
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        24.099019513592793
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        24.099019513592793
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        24.099019513592793
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        3,
+        3,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        3,
+        3,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        2
+      ]
+    },
+    {
+      "instance": "R206",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        7.585774976228663,
+        37.58577497622866,
+        97.58577497622866
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        24.785706498088416,
+        84.78570649808842
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        24.785706498088416,
+        84.78570649808842
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        6
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        2,
+        6,
+        12
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        1,
+        1
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        24.785706498088416,
+        84.78570649808842
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        5
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        28.604573680338262,
+        88.60457368033838,
+        298.90385032863253
+      ],
+      "simple_feasible_slots": [
+        0,
+        10,
+        23
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        2,
+        5
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        28.604573680338262,
+        88.60457368033838,
+        298.90385032863253
+      ],
+      "simple_feasible_slots": [
+        0,
+        10,
+        23
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        5,
+        10,
+        34
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        3,
+        11
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        28.604573680338262,
+        92.84204000959062,
+        511.10427761158815
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        9,
+        21
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        9,
+        21
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        1,
+        6
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        4.237466329252243,
+        212.20042728295562
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        5
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        26.739378883379914,
+        86.73937888338003,
+        294.24086333623666
+      ],
+      "simple_feasible_slots": [
+        0,
+        10,
+        23
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        2,
+        5
+      ],
+      "rescues": [
+        0,
+        1,
+        6
+      ],
+      "tardiness": [
+        26.739378883379914,
+        86.73937888338003,
+        294.24086333623666
+      ],
+      "simple_feasible_slots": [
+        0,
+        10,
+        23
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        8,
+        15,
+        46
+      ]
+    },
+    {
+      "instance": "R208",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        3,
+        11
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        26.739378883379914,
+        90.0442478141531,
+        500.8457062283172
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        3,
+        4,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        42.958655115644646,
+        158.75253584211248,
+        407.10484753976925
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        3,
+        4
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        13.354288688943328,
+        99.14816941541113,
+        287.50048111306785
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        4,
+        4,
+        4
+      ],
+      "budget_exhaustions": [
+        36,
+        38,
+        38
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        4,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        42.958655115644646,
+        158.75253584211248,
+        407.10484753976925
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        3,
+        6,
+        8
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        49.42055327664983,
+        174.6695574721739,
+        606.1688936025232
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        3,
+        6,
+        8
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        49.42055327664983,
+        174.6695574721739,
+        606.1688936025232
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        6,
+        8
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        49.42055327664983,
+        174.6695574721739,
+        606.1688936025232
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        3,
+        4
+      ],
+      "rescues": [
+        2,
+        3,
+        3
+      ],
+      "tardiness": [
+        12.49035201970942,
+        57.14108910865875,
+        287.53093606497987
+      ],
+      "simple_feasible_slots": [
+        3,
+        3,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        2,
+        4
+      ],
+      "rescues": [
+        3,
+        4,
+        3
+      ],
+      "tardiness": [
+        0,
+        18.138525599746004,
+        228.3891989528249
+      ],
+      "simple_feasible_slots": [
+        2,
+        2,
+        2
+      ],
+      "joint_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "budget_exhaustions": [
+        5,
+        20,
+        20
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        6,
+        7
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        43.18117687051823,
+        176.5040618869917,
+        586.8939088433128
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        1,
+        1
+      ],
+      "tardiness": [
+        14.804493814764868,
+        72.35238737842971,
+        312.35238737842974
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        1,
+        1
+      ],
+      "tardiness": [
+        14.804493814764868,
+        72.35238737842971,
+        312.35238737842974
+      ],
+      "simple_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC104",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        5,
+        5
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        14.804493814764868,
+        97.0910321677907,
+        397.0910321677907
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        3,
+        3
+      ],
+      "rescues": [
+        1,
+        1,
+        1
+      ],
+      "tardiness": [
+        32.77032961426903,
+        94.77032961426903,
+        274.77032961426903
+      ],
+      "simple_feasible_slots": [
+        11,
+        11,
+        11
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        2,
+        2
+      ],
+      "rescues": [
+        2,
+        2,
+        2
+      ],
+      "tardiness": [
+        7.385164807134515,
+        39.385164807134515,
+        159.38516480713452
+      ],
+      "simple_feasible_slots": [
+        11,
+        11,
+        11
+      ],
+      "joint_feasible_slots": [
+        1,
+        1,
+        1
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        3,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        34.886343669127655,
+        126.88634366912765,
+        366.88634366912765
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        4,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        26.385164807134515,
+        116.38516480713452,
+        356.3851648071345
+      ],
+      "simple_feasible_slots": [
+        21,
+        21,
+        21
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        4,
+        4
+      ],
+      "rescues": [
+        3,
+        3,
+        3
+      ],
+      "tardiness": [
+        26.385164807134515,
+        116.38516480713452,
+        356.3851648071345
+      ],
+      "simple_feasible_slots": [
+        21,
+        21,
+        21
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        5,
+        7,
+        7
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        62.74871971176404,
+        242.74871971176407,
+        662.7487197117641
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        2,
+        2
+      ],
+      "rescues": [
+        2,
+        2,
+        2
+      ],
+      "tardiness": [
+        0,
+        24.356569485869755,
+        144.35656948586976
+      ],
+      "simple_feasible_slots": [
+        3,
+        3,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        2,
+        2
+      ],
+      "rescues": [
+        2,
+        2,
+        2
+      ],
+      "tardiness": [
+        0,
+        24.356569485869755,
+        144.35656948586976
+      ],
+      "simple_feasible_slots": [
+        3,
+        3,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC106",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        4,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        37.48100812170654,
+        121.83757760757629,
+        361.83757760757635
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        3
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        2
+      ],
+      "tardiness": [
+        27.450944927191358,
+        87.45094492719136,
+        169.62024412904157
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        5
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        1,
+        1
+      ],
+      "rescues": [
+        1,
+        1,
+        3
+      ],
+      "tardiness": [
+        8.197843702778187,
+        38.19784370277819,
+        77.41684057686916
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        4
+      ],
+      "joint_feasible_slots": [
+        2,
+        2,
+        2
+      ],
+      "budget_exhaustions": [
+        14,
+        16,
+        16
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        27.450944927191358,
+        87.45094492719136,
+        251.44670449356477
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        1,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        21.623875383852294,
+        51.623875383852294,
+        223.27124008585423
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        2
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        1,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        1
+      ],
+      "tardiness": [
+        21.623875383852294,
+        51.623875383852294,
+        180.05879634269508
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        1
+      ],
+      "joint_feasible_slots": [
+        0,
+        4,
+        4
+      ],
+      "budget_exhaustions": [
+        0,
+        9,
+        37
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        1,
+        4
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        21.623875383852294,
+        51.623875383852294,
+        261.1019408840042
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC202",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 2,
+      "strategy": "Basic C",
+      "late_orders": [
+        1,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        1
+      ],
+      "tardiness": [
+        27.80448847176251,
+        80.37627079768839,
+        200.37627079768856
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        11
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 2,
+      "strategy": "C-H2",
+      "late_orders": [
+        1,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        1
+      ],
+      "tardiness": [
+        27.80448847176251,
+        80.37627079768839,
+        200.37627079768856
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        11
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        1,
+        1,
+        1
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 2,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        1,
+        2,
+        3
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        27.80448847176251,
+        80.37627079768839,
+        210.1682493436283
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 3,
+      "strategy": "Basic C",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 3,
+      "strategy": "C-H2",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 3,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        0,
+        0,
+        0
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        0,
+        0,
+        0
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 4,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 4,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 4,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 5,
+      "strategy": "Basic C",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 5,
+      "strategy": "C-H2",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "instance": "RC204",
+      "seed": 5,
+      "strategy": "Delayed Baseline",
+      "late_orders": [
+        2,
+        2,
+        2
+      ],
+      "rescues": [
+        0,
+        0,
+        0
+      ],
+      "tardiness": [
+        30.70569816046418,
+        90.70569816046418,
+        210.70569816046407
+      ],
+      "simple_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "joint_feasible_slots": [
+        0,
+        0,
+        0
+      ],
+      "budget_exhaustions": [
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "actual_rescued": -2,
+  "basic_tardiness": 74.10834632253682,
+  "basic_depot_overtime": 0.0,
+  "extra_distance": -63.00687118614587,
+  "formula": "(C-H3 minus C-H2) minus (C-E minus Basic C), all paired cases"
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "instance": "C101",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C102",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 963.2176609217365,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C103",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 1082.4172315568455,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C104",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 889.1467548683258,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C105",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C106",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C107",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C108",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C109",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 828.936866942834,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C201",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 591.5565566715014,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C202",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 719.0017497909885,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C203",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 710.7298605246549,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C204",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 824.3255133442009,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C205",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 588.8759626534237,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C206",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 710.511326920906,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C207",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 588.2863214262125,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "C208",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 591.4228201709918,
+    "max_visit_time_difference": 4.547473508864641e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R101",
+    "orders": 100,
+    "deployed": 20,
+    "distance": 1807.8373685553133,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R102",
+    "orders": 100,
+    "deployed": 18,
+    "distance": 1524.4919016053445,
+    "max_visit_time_difference": 1.4210854715202004e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R103",
+    "orders": 100,
+    "deployed": 15,
+    "distance": 1394.3736652709192,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R104",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 1206.524061115677,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R105",
+    "orders": 100,
+    "deployed": 15,
+    "distance": 1546.776375731468,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R106",
+    "orders": 100,
+    "deployed": 14,
+    "distance": 1337.6919438127088,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R107",
+    "orders": 100,
+    "deployed": 12,
+    "distance": 1198.0395899069135,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R108",
+    "orders": 100,
+    "deployed": 10,
+    "distance": 1084.810663653804,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R109",
+    "orders": 100,
+    "deployed": 13,
+    "distance": 1318.9842116835373,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R110",
+    "orders": 100,
+    "deployed": 12,
+    "distance": 1294.3491369786032,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R111",
+    "orders": 100,
+    "deployed": 12,
+    "distance": 1186.861327920153,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R112",
+    "orders": 100,
+    "deployed": 11,
+    "distance": 1024.453379308857,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R201",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1359.8795102387087,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R202",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1220.0677178586477,
+    "max_visit_time_difference": 7.105427357601002e-15,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R203",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1028.8879621210253,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R204",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 905.2776974494641,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R205",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1135.0403720078934,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R206",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1010.8287482148186,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R207",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 968.3361308342662,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R208",
+    "orders": 100,
+    "deployed": 2,
+    "distance": 821.5532784176341,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R209",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1024.9223408157625,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R210",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1118.442402884904,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "R211",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 920.32369077363,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC101",
+    "orders": 100,
+    "deployed": 16,
+    "distance": 1890.9430225241765,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC102",
+    "orders": 100,
+    "deployed": 15,
+    "distance": 1616.2603665453898,
+    "max_visit_time_difference": 1.4210854715202004e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC103",
+    "orders": 100,
+    "deployed": 13,
+    "distance": 1429.1611543617396,
+    "max_visit_time_difference": 1.4210854715202004e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC104",
+    "orders": 100,
+    "deployed": 11,
+    "distance": 1319.7346838349615,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC105",
+    "orders": 100,
+    "deployed": 16,
+    "distance": 1751.480078516988,
+    "max_visit_time_difference": 1.4210854715202004e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC106",
+    "orders": 100,
+    "deployed": 14,
+    "distance": 1476.8019188865355,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC107",
+    "orders": 100,
+    "deployed": 13,
+    "distance": 1521.372953418948,
+    "max_visit_time_difference": 2.842170943040401e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC108",
+    "orders": 100,
+    "deployed": 12,
+    "distance": 1259.7051015706916,
+    "max_visit_time_difference": 1.4210854715202004e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC201",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1852.6834909347467,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC202",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1392.1203673486878,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC203",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1291.7083524113193,
+    "max_visit_time_difference": 5.684341886080802e-14,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC204",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 963.3104928385383,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC205",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1653.2659588195443,
+    "max_visit_time_difference": 2.2737367544323206e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC206",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 1404.3436906127063,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC207",
+    "orders": 100,
+    "deployed": 4,
+    "distance": 1202.461714654391,
+    "max_visit_time_difference": 0.0,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  },
+  {
+    "instance": "RC208",
+    "orders": 100,
+    "deployed": 3,
+    "distance": 926.0608658214148,
+    "max_visit_time_difference": 1.1368683772161603e-13,
+    "max_distance_difference": 0.0,
+    "status": "PASS"
+  }
+]

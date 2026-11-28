@@ -1,0 +1,355 @@
+{
+  "tests_run": 18,
+  "success": true,
+  "checks": [
+    {
+      "test": "test_01_scarcity_and_stable_ties",
+      "input": "V then F then stable ties",
+      "expected": [
+        8,
+        3,
+        4,
+        2
+      ],
+      "actual": [
+        8,
+        3,
+        4,
+        2
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_02_no_options_revisited",
+      "input": "Simple insertion infeasible initially; same order checked next poll",
+      "expected": [
+        0,
+        [
+          4,
+          14
+        ]
+      ],
+      "actual": [
+        0,
+        [
+          4,
+          14
+        ]
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_03_recalculate_after_commit",
+      "input": "Second risk loses capacity after one success",
+      "expected": [
+        1,
+        0
+      ],
+      "actual": [
+        1,
+        0
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_04_risk_order",
+      "input": "Predicted tardiness descending then due and original position",
+      "expected": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "actual": [
+        6,
+        7,
+        8,
+        9
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_05_distance_budget",
+      "input": "Maximum boundaries for negative, zero and positive minima",
+      "expected": [
+        [
+          -10,
+          -9
+        ],
+        [
+          0,
+          5e-08
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "actual": [
+        [
+          -10,
+          -9
+        ],
+        [
+          0,
+          5e-08
+        ],
+        [
+          10,
+          11
+        ]
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_06_locked_orders_not_movable",
+      "input": "Locked order 3 and inbound leg; negative index rejected",
+      "expected": [
+        3,
+        3,
+        true,
+        "HISTORY_LOCK_CONFLICT"
+      ],
+      "actual": [
+        3,
+        3,
+        true,
+        "HISTORY_LOCK_CONFLICT"
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_07_joint_atomic",
+      "input": "No simple solution; commit swap and insertion together",
+      "expected": [
+        "HISTORY_LOCK_CONFLICT",
+        true,
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2,
+          6,
+          5
+        ],
+        1
+      ],
+      "actual": [
+        "HISTORY_LOCK_CONFLICT",
+        true,
+        [
+          1,
+          4
+        ],
+        [
+          3,
+          2,
+          6,
+          5
+        ],
+        1
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_08_late_other_rejected",
+      "input": "Swap pushes order 5 past its due time 15",
+      "expected": "OTHER_ORDER_TIME_WINDOW_CONFLICT",
+      "actual": "OTHER_ORDER_TIME_WINDOW_CONFLICT",
+      "result": "PASS"
+    },
+    {
+      "test": "test_09_capacity_and_depot_rejected",
+      "input": "Receiver exceeds load 5 or depot due 24",
+      "expected": [
+        "CAPACITY_INFEASIBLE",
+        "DEPOT_DEADLINE_CONFLICT"
+      ],
+      "actual": [
+        "CAPACITY_INFEASIBLE",
+        "DEPOT_DEADLINE_CONFLICT"
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_10_search_budget_reproduces",
+      "input": "Search level 2 forces cutoff; same options and scan twice",
+      "expected": [
+        2,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        2,
+        true,
+        true,
+        true
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_11_revision_rollback",
+      "input": "Stale joint change is rejected; no state changed",
+      "expected": [
+        "STATE_REVISION_CONFLICT",
+        true
+      ],
+      "actual": [
+        "STATE_REVISION_CONFLICT",
+        true
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_12_future_truth_boundary",
+      "input": "Different true release with same observation",
+      "expected": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "actual": [
+        true,
+        false,
+        false,
+        true
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_13_same_history_same_policies",
+      "input": "All four policies, compare strictly before earliest release",
+      "expected": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true,
+        true
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_14_no_delay",
+      "input": "No decision ticks without event",
+      "expected": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "actual": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0
+        ]
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_15_history_and_frozen_event",
+      "input": "Source executed leg and block remain exactly anchored",
+      "expected": [
+        true,
+        true,
+        true,
+        64
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        64
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_16_conservation",
+      "input": "C-S3 executes one joint move, serves each order once",
+      "expected": [
+        1,
+        6,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        1,
+        6,
+        0,
+        0,
+        0
+      ],
+      "result": "PASS"
+    },
+    {
+      "test": "test_17_repeat_determinism",
+      "input": "Repeat complete trajectory and decisions, discard runtime",
+      "expected": true,
+      "actual": true,
+      "result": "PASS"
+    },
+    {
+      "test": "test_18_simple_then_joint",
+      "input": "No simple slot but joint slot exists",
+      "expected": [
+        0,
+        true
+      ],
+      "actual": [
+        0,
+        true
+      ],
+      "result": "PASS"
+    }
+  ],
+  "errors": []
+}

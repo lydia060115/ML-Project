@@ -1,0 +1,643 @@
+{
+  "tests_run": 18,
+  "success": true,
+  "checks": [
+    {
+      "test": "test_01_zero_delay_identity",
+      "input": "Line depot 0 → 1 → 2 → 3 → 0; service 2 / 1 / 1",
+      "expected": {
+        "start": [
+          1,
+          4,
+          6
+        ],
+        "return": 10,
+        "orders": 3,
+        "distance": 6
+      },
+      "actual": {
+        "start": [
+          1.0,
+          4.0,
+          6.0
+        ],
+        "return": 10.0,
+        "orders": 3,
+        "distance": 6.0
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "test_02_full_wait_absorption",
+      "input": "Order 2 opens at 10; 4-unit hold after order 1",
+      "expected": {
+        "normal": [
+          [
+            1,
+            10,
+            12
+          ],
+          16
+        ],
+        "delayed": [
+          [
+            1,
+            10,
+            12
+          ],
+          16
+        ],
+        "earliest_arrival": [
+          4,
+          8
+        ]
+      },
+      "actual": {
+        "normal": [
+          [
+            1.0,
+            10,
+            12.0
+          ],
+          16.0
+        ],
+        "delayed": [
+          [
+            1.0,
+            10,
+            12.0
+          ],
+          16.0
+        ],
+        "earliest_arrival": [
+          4.0,
+          8.0
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "test_03_partial_wait_absorption",
+      "input": "Order 2 opens at 10; 8-unit hold; normal waiting 6",
+      "expected": [
+        [
+          [
+            1,
+            10,
+            12
+          ],
+          16
+        ],
+        [
+          [
+            1,
+            12,
+            14
+          ],
+          18
+        ]
+      ],
+      "actual": [
+        [
+          [
+            1.0,
+            10,
+            12.0
+          ],
+          16.0
+        ],
+        [
+          [
+            1.0,
+            12.0,
+            14.0
+          ],
+          18.0
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_04_delay_propagation",
+      "input": "No waiting; 5-unit hold after order 1",
+      "expected": [
+        [
+          1,
+          9,
+          11
+        ],
+        15
+      ],
+      "actual": [
+        [
+          1.0,
+          9.0,
+          11.0
+        ],
+        15.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_05_exact_due_at_service_start",
+      "input": "Order 2 starts at its deadline 4, completes at 5",
+      "expected": [
+        4,
+        5,
+        0,
+        3
+      ],
+      "actual": [
+        4.0,
+        5.0,
+        0,
+        3
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_06_single_and_multi_vehicle_state",
+      "input": "Single t=0.5; two routes at t=2.5 while order 2 waits for 10",
+      "expected": {
+        "single": [
+          "traveling",
+          [
+            0.5,
+            0
+          ],
+          0.5
+        ],
+        "multi": [
+          [
+            "serving",
+            1,
+            1
+          ],
+          [
+            "waiting",
+            2,
+            2
+          ]
+        ]
+      },
+      "actual": {
+        "single": [
+          "traveling",
+          [
+            0.5,
+            0.0
+          ],
+          0.5
+        ],
+        "multi": [
+          [
+            "serving",
+            1,
+            1
+          ],
+          [
+            "waiting",
+            2,
+            2
+          ]
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "test_07_exact_and_exceeded_capacity",
+      "input": "Demands total 9; capacities 9 and 8",
+      "expected": [
+        9,
+        0,
+        0,
+        {
+          "b:0": 1
+        }
+      ],
+      "actual": [
+        9.0,
+        0.0,
+        0,
+        {
+          "b:0": 1.0
+        }
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_08_exact_depot_deadline",
+      "input": "Actual depot arrival equals due=10",
+      "expected": [
+        10,
+        0,
+        true
+      ],
+      "actual": [
+        10.0,
+        0,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_09_depot_overtime_and_late_completed",
+      "input": "5-unit block, order 2 due=4, depot due=10",
+      "expected": [
+        15,
+        1,
+        5,
+        5,
+        1,
+        5,
+        0,
+        false,
+        true
+      ],
+      "actual": [
+        15.0,
+        1,
+        5.0,
+        5.0,
+        1,
+        5.0,
+        0,
+        false,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_10_completed_history_is_immutable",
+      "input": "Modify detached snapshot; replay at onset and after completing order 2",
+      "expected": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        2,
+        5
+      ],
+      "actual": [
+        [
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        2.0,
+        5.0
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_11_in_transit_and_service_locks",
+      "input": "t=0.5,1,4,7,10,16; customer 2 waits until 10",
+      "expected": [
+        [
+          "traveling",
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          true
+        ],
+        [
+          "serving",
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          true
+        ],
+        [
+          "waiting",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "waiting",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "serving",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "returned",
+          [],
+          [],
+          false
+        ]
+      ],
+      "actual": [
+        [
+          "traveling",
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          true
+        ],
+        [
+          "serving",
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ],
+          true
+        ],
+        [
+          "waiting",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "waiting",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "serving",
+          [
+            2
+          ],
+          [
+            3
+          ],
+          true
+        ],
+        [
+          "returned",
+          [],
+          [],
+          false
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_12_uniqueness_and_completeness",
+      "input": "Multi-car valid plan; then duplicate order 2 and omit order 3",
+      "expected": {
+        "valid": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "invalid": [
+          2,
+          1,
+          1,
+          1,
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "actual": {
+        "valid": [
+          3,
+          0,
+          0,
+          0
+        ],
+        "invalid": [
+          2,
+          1,
+          1,
+          1,
+          [
+            2
+          ],
+          [
+            3
+          ]
+        ]
+      },
+      "status": "PASS"
+    },
+    {
+      "test": "test_13_distance_unchanged_and_return_leg_committed",
+      "input": "Block after last stop; assess t=13 on return leg",
+      "expected": [
+        6,
+        6,
+        15,
+        0,
+        false,
+        15,
+        null
+      ],
+      "actual": [
+        6.0,
+        6.0,
+        15.0,
+        0,
+        false,
+        15.0,
+        null
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_14_future_information_isolation",
+      "input": "Same event onset=3, release=7 vs 11; query before/during hold and at first release",
+      "expected": [
+        true,
+        true,
+        true,
+        [],
+        null,
+        null,
+        false,
+        2,
+        [
+          "affected_vehicle_id",
+          "elapsed_duration",
+          "event_type",
+          "observed_at",
+          "occurred_at",
+          "station_id"
+        ]
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        [],
+        null,
+        null,
+        false,
+        2.0,
+        [
+          "affected_vehicle_id",
+          "elapsed_duration",
+          "event_type",
+          "observed_at",
+          "occurred_at",
+          "station_id"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_15_replay_is_repeatable",
+      "input": "Two identical simulations and scoring calls",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_16_simultaneous_blocks_and_service_completion",
+      "input": "Two vehicle services and their block onsets at t=3, both releases at t=4",
+      "expected": [
+        [
+          "b:0",
+          "b:1"
+        ],
+        [
+          "blocked",
+          "blocked"
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          "traveling",
+          "traveling"
+        ],
+        [
+          "block_released",
+          "block_released"
+        ]
+      ],
+      "actual": [
+        [
+          "b:0",
+          "b:1"
+        ],
+        [
+          "blocked",
+          "blocked"
+        ],
+        [
+          [
+            1
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          "traveling",
+          "traveling"
+        ],
+        [
+          "block_released",
+          "block_released"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_17_a_time_tolerance",
+      "input": "Deadline misses of 5e-8 and 2e-7 around A's 1e-7 tolerance",
+      "expected": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "actual": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_18_observation_schema_keeps_truth_out",
+      "input": "Validate before, at, during and after block; inject hidden release",
+      "expected": [
+        true,
+        false
+      ],
+      "actual": [
+        true,
+        false
+      ],
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

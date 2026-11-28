@@ -1,0 +1,22 @@
+{
+  "version": "enhanced-c-v1",
+  "variants": [
+    "C-Risk",
+    "C-S1",
+    "C-S2",
+    "C-S3"
+  ],
+  "decision_interval": 10,
+  "hold_remaining_eta": 30,
+  "tolerance": 1e-7,
+  "slack_relative_distance_budget": 0.1,
+  "joint_candidates_per_order_vehicle": 200,
+  "counterfactual_multi_tick_limit": 96,
+  "counterfactual_local_probe_limit": 72,
+  "local_order": "interleave relocate and swap, ascending index pairs; insert at ascending index; deduplicate final suffix; cap assessed distinct joint sequences",
+  "pruning": [
+    "receiver total demand after transfer exceeds capacity",
+    "direct arrival after target deadline from committed endpoint"
+  ],
+  "scope": "frozen Phase 2 development only; C-S3 recipient suffix reorder exploratory"
+}

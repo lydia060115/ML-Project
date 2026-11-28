@@ -1,0 +1,134 @@
+{
+  "joint_feasible_distinct_scenario_order_count": 16,
+  "joint_feasible_distinct_ids": [
+    [
+      "sc-146e386041db78d7edc9",
+      69
+    ],
+    [
+      "sc-1fcaf2ce4daccec77ee8",
+      57
+    ],
+    [
+      "sc-4b43cf176eacdabba4e2",
+      50
+    ],
+    [
+      "sc-4b43cf176eacdabba4e2",
+      85
+    ],
+    [
+      "sc-51636a080fcd481cf260",
+      49
+    ],
+    [
+      "sc-5b3c46b5d1b6332e9085",
+      11
+    ],
+    [
+      "sc-5b3c46b5d1b6332e9085",
+      19
+    ],
+    [
+      "sc-626498c0f2aae4ac5c09",
+      30
+    ],
+    [
+      "sc-634a017b45b53ab09d0d",
+      49
+    ],
+    [
+      "sc-65464f1c08d0d8f8ff1e",
+      19
+    ],
+    [
+      "sc-7a7bbdc76b4ee7f7f4b1",
+      96
+    ],
+    [
+      "sc-93941f2fa6ae7360f3a2",
+      16
+    ],
+    [
+      "sc-c375bdbf0877b4b1e316",
+      53
+    ],
+    [
+      "sc-cdf8549f5e62d07e6388",
+      52
+    ],
+    [
+      "sc-d491722dc11999112b63",
+      50
+    ],
+    [
+      "sc-d532ea6165fc411cf015",
+      40
+    ]
+  ],
+  "any_budget_exhausted_distinct_scenario_order_count": 263,
+  "all_receivers_proven_infeasible_at_some_decision_distinct_scenario_order_count": 145,
+  "slack_changed_choices": [
+    {
+      "scenario_id": "sc-a3b9bb0863181d1195fa",
+      "instance": "C201",
+      "duration": 30.0,
+      "order_id": 90,
+      "decided_at": 2972.4288775768177,
+      "distance_premium": 0.8231444680158617,
+      "actual_receiver_min_slack": 79.01870148001854,
+      "shortest_min_slack": 78.7222378923766,
+      "slack_only_followups_executed": [],
+      "projected_receiver_min_slack": 79.01870148001854
+    },
+    {
+      "scenario_id": "sc-95cab6fa0f6f2b2a2c52",
+      "instance": "R103",
+      "duration": 120.0,
+      "order_id": 21,
+      "decided_at": 120.1246117974981,
+      "distance_premium": 0.051189966212639604,
+      "actual_receiver_min_slack": 4.455996254682475,
+      "shortest_min_slack": 4.433240541086576,
+      "slack_only_followups_executed": [],
+      "projected_receiver_min_slack": 4.455996254682475
+    },
+    {
+      "scenario_id": "sc-95cab6fa0f6f2b2a2c52",
+      "instance": "R103",
+      "duration": 120.0,
+      "order_id": 72,
+      "decided_at": 140.12461179749812,
+      "distance_premium": 0.08276446324232012,
+      "actual_receiver_min_slack": 6.740742622901934,
+      "shortest_min_slack": 0.03958838968375744,
+      "slack_only_followups_executed": [],
+      "projected_receiver_min_slack": 6.740742622901934
+    },
+    {
+      "scenario_id": "sc-7f7241f58e1d34358b02",
+      "instance": "R203",
+      "duration": 120.0,
+      "order_id": 97,
+      "decided_at": 788.0,
+      "distance_premium": 0.012081578234088397,
+      "actual_receiver_min_slack": 3.850494098843342,
+      "shortest_min_slack": 1.5384842197171338,
+      "slack_only_followups_executed": [],
+      "projected_receiver_min_slack": 10.7155751005713
+    },
+    {
+      "scenario_id": "sc-d491722dc11999112b63",
+      "instance": "R209",
+      "duration": 60.0,
+      "order_id": 54,
+      "decided_at": 519.4838567531775,
+      "distance_premium": 0.2588229806834761,
+      "actual_receiver_min_slack": 16.903855909512117,
+      "shortest_min_slack": 5.148544941605337,
+      "slack_only_followups_executed": [],
+      "projected_receiver_min_slack": 18.944614861862533
+    }
+  ],
+  "slack_gains_from_selected_vs_shortest": 29.993534335567375
+}

@@ -1,0 +1,192 @@
+{
+  "rescue_vs_distance": {
+    "axes": {
+      "benefit": "actual_rescued",
+      "cost": "extra_distance"
+    },
+    "points": [
+      {
+        "strategy": "Delayed Baseline",
+        "benefit": 0,
+        "cost": 0.0
+      },
+      {
+        "strategy": "Basic C",
+        "benefit": 118,
+        "cost": 2653.9648837880814
+      },
+      {
+        "strategy": "C-S3",
+        "benefit": 124,
+        "cost": 3119.9619376082073
+      },
+      {
+        "strategy": "C-H1",
+        "benefit": 127,
+        "cost": 3089.849585656978
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 127,
+        "cost": 3089.849585656978
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 110,
+        "cost": 2466.3389388433297
+      },
+      {
+        "strategy": "C-H3",
+        "benefit": 117,
+        "cost": 2839.2167695260805
+      }
+    ],
+    "nondominated": [
+      {
+        "strategy": "Delayed Baseline",
+        "benefit": 0,
+        "cost": 0.0
+      },
+      {
+        "strategy": "Basic C",
+        "benefit": 118,
+        "cost": 2653.9648837880814
+      },
+      {
+        "strategy": "C-H1",
+        "benefit": 127,
+        "cost": 3089.849585656978
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 127,
+        "cost": 3089.849585656978
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 110,
+        "cost": 2466.3389388433297
+      }
+    ]
+  },
+  "rescue_vs_decision_p95": {
+    "axes": {
+      "benefit": "actual_rescued",
+      "cost": "decision_p95_seconds"
+    },
+    "points": [
+      {
+        "strategy": "Basic C",
+        "benefit": 118,
+        "cost": 0.022223860048688947
+      },
+      {
+        "strategy": "C-S3",
+        "benefit": 124,
+        "cost": 0.19791142023168504
+      },
+      {
+        "strategy": "C-H1",
+        "benefit": 127,
+        "cost": 0.18664802494458854
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 127,
+        "cost": 0.055757564934901895
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 110,
+        "cost": 0.021879624831490217
+      },
+      {
+        "strategy": "C-H3",
+        "benefit": 117,
+        "cost": 0.05419428520835936
+      }
+    ],
+    "nondominated": [
+      {
+        "strategy": "Basic C",
+        "benefit": 118,
+        "cost": 0.022223860048688947
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 127,
+        "cost": 0.055757564934901895
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 110,
+        "cost": 0.021879624831490217
+      }
+    ]
+  },
+  "tardiness_vs_cost_per_rescue": {
+    "axes": {
+      "benefit": "tardiness_reduction",
+      "cost": "distance_cost_per_rescued"
+    },
+    "points": [
+      {
+        "strategy": "Basic C",
+        "benefit": 5607.796697574262,
+        "cost": 22.491227828712553
+      },
+      {
+        "strategy": "C-S3",
+        "benefit": 6077.923573835868,
+        "cost": 25.160983367808125
+      },
+      {
+        "strategy": "C-H1",
+        "benefit": 6273.295108492179,
+        "cost": 24.32952429651164
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 6273.295108492179,
+        "cost": 24.32952429651164
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 5265.255738959895,
+        "cost": 22.421263080393906
+      },
+      {
+        "strategy": "C-H3",
+        "benefit": 5856.645803555275,
+        "cost": 24.266809995949405
+      }
+    ],
+    "nondominated": [
+      {
+        "strategy": "Basic C",
+        "benefit": 5607.796697574262,
+        "cost": 22.491227828712553
+      },
+      {
+        "strategy": "C-H1",
+        "benefit": 6273.295108492179,
+        "cost": 24.32952429651164
+      },
+      {
+        "strategy": "C-H2",
+        "benefit": 6273.295108492179,
+        "cost": 24.32952429651164
+      },
+      {
+        "strategy": "C-E",
+        "benefit": 5265.255738959895,
+        "cost": 22.421263080393906
+      },
+      {
+        "strategy": "C-H3",
+        "benefit": 5856.645803555275,
+        "cost": 24.266809995949405
+      }
+    ]
+  }
+}

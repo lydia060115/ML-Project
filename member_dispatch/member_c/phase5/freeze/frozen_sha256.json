@@ -1,0 +1,15 @@
+{
+  "files": {
+    "event_counts.json": "d29d0dd475e716f3fead4fcabd1bc2a57b3647d9cb417b62db91994d7f02fef5",
+    "experiment_A.json": "ce106682e19210911587ecf36a35c1b797fbfab96556df4e9662252d32fdb0a5",
+    "experiment_B.json": "8449ba259c7870c9a908fadf452430a301753aec08df3137eb92b3dc49d04c0f",
+    "input_sha256.json": "30f52b4e8cc260672fa450ac1899c1d0e3acb95c2162381c8f382d03ed52c9eb",
+    "normal_reference.json": "f23e555e0d7aa3d9dbca50c4c77db80a8979b46e21aa551052c575c66fbee6a1",
+    "physical_event_map.json": "906734bd53494803d0eec390b8114a01d846242947ce4104ee04f821c1787a73",
+    "strategy_freeze.json": "bf591abfde81b97e5079d28a06127e3d92be29536bf6ccc2a583dda5478370f2"
+  },
+  "frozen_offline": true,
+  "generation_script_sha256": "ba26ad6b5858ca0403b23eee8689a07ca2015c86d12d4fbd43c22eb2cf60b3ea",
+  "held_out_policy_runs": 0,
+  "repeated_event_manifest_generation_equal": true
+}

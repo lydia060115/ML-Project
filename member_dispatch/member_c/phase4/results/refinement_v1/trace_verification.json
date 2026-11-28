@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "trace_counts": {
+    "Basic C": 126,
+    "C-H1": 126,
+    "C-H1-exact": 126,
+    "C-H2-adaptive": 126,
+    "C-E": 126,
+    "C-H3": 126
+  },
+  "maximum_numeric_difference": 4.547473508864641e-13,
+  "checks": [
+    "routes",
+    "legs and clocks",
+    "depot",
+    "fleet",
+    "block anchor",
+    "unique orders and loads",
+    "service timing and rescore"
+  ]
+}
