@@ -1,0 +1,18 @@
+{
+  "A_scores.parquet": {
+    "bytes": 26673118,
+    "sha256": "144f2f017006e8d74cfff7ec41e91e12c035622c8866b296de73b37db83fa3ee"
+  },
+  "train_snapshots.parquet": {
+    "bytes": 40194579,
+    "sha256": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f"
+  },
+  "validation_outcomes.parquet": {
+    "bytes": 2352403,
+    "sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a"
+  },
+  "validation_snapshots.parquet": {
+    "bytes": 15208857,
+    "sha256": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4"
+  }
+}
