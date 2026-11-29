@@ -17,9 +17,11 @@ Delay families:
   courier_block      one courier stops for `level` minutes after a random stop
 
 Distance is Solomon's unit distance and also the unit travel time; service times and
-time windows are the instance's own. Nothing is re-assigned between couriers - that is
-member C's layer - so this module measures fragility and the two levers a dispatcher
-holds without a transfer: shed work, or add capacity.
+time windows are the instance's own. The depot deadline is the depot's own time window
+and is checked on every return, because B's plan rides within 0.42 minutes of it.
+Nothing is re-assigned between couriers - that is member C's layer - so this module
+measures fragility and the two levers a dispatcher holds without a transfer: shed work,
+or add capacity.
 """
 
 import argparse
@@ -97,9 +99,11 @@ def replay_route(instance, table, route, response, block):
             clock += block['minutes']
     distance += instance['distance'][current][0]
     clock += table[current][0]
+    overrun = max(0.0, clock - nodes[0]['due'])
     return {'served_on_time': served, 'late_stops': late, 'lateness_minutes': lateness,
             'worst_lateness_minutes': worst, 'unserved': len(dropped),
             'distance': distance, 'finish_time': clock,
+            'depot_return': clock, 'depot_overrun': overrun,
             'unserved_node_ids': [int(nodes[n]['id']) for n in dropped],
             'order': [int(nodes[n]['id']) for n in order]}
 
@@ -111,12 +115,17 @@ def resplit_route(instance, table, route, block):
     clock, current = nodes[0]['ready'], 0
     distance, seg_stops, cur_load = 0.0, 0, 0.0
     served, done = 0, 0
+    overrun_minutes, overrun_vehicles = 0.0, 0
     for node in route[1:-1]:
         start = max(clock + table[current][node], nodes[node]['ready'])
         over_load = cur_load + nodes[node]['demand'] > capacity + 1e-9
         if (start > nodes[node]['due'] + 1e-9 or over_load) and seg_stops:
             distance += instance['distance'][current][0]
             segments.append(seg_stops)
+            back = clock + table[current][0]
+            if back > nodes[0]['due'] + 1e-9:
+                overrun_minutes += back - nodes[0]['due']
+                overrun_vehicles += 1
             clock, current, seg_stops, cur_load = nodes[0]['ready'], 0, 0, 0.0
             start = max(clock + table[current][node], nodes[node]['ready'])
         if start > nodes[node]['due'] + 1e-9:
@@ -132,11 +141,17 @@ def resplit_route(instance, table, route, block):
         if block is not None and done == block['after_stops'] + 1:
             clock += block['minutes']
     distance += instance['distance'][current][0]
+    back = clock + table[current][0]
+    if back > nodes[0]['due'] + 1e-9:
+        overrun_minutes += back - nodes[0]['due']
+        overrun_vehicles += 1
     if seg_stops:
         segments.append(seg_stops)
     return {'served_on_time': served, 'late_stops': 0, 'lateness_minutes': 0.0,
             'worst_lateness_minutes': 0.0, 'unserved': len(dropped),
             'distance': distance, 'couriers': len(segments),
+            'depot_return': back, 'depot_overrun': overrun_minutes,
+            'depot_overrun_vehicles': overrun_vehicles,
             'unserved_node_ids': [int(nodes[n]['id']) for n in dropped]}
 
 
@@ -146,17 +161,23 @@ def replay_instance(instance, routes, response, family, level, seed):
     block = block_plan(routes, level, rng) if family == 'courier_block' else None
     totals = {'served_on_time': 0, 'late_stops': 0, 'lateness_minutes': 0.0,
               'worst_lateness_minutes': 0.0, 'unserved': 0, 'distance': 0.0,
-              'couriers': 0, 'unserved_node_ids': []}
+              'couriers': 0, 'depot_overrun_minutes': 0.0, 'depot_overrun_vehicles': 0,
+              'max_depot_overrun': 0.0, 'unserved_node_ids': []}
     for index, route in enumerate(routes):
         blocked = block if (block is not None and block['route'] == index) else None
         if response == 'resplit':
             row = resplit_route(instance, table, route, blocked)
             totals['couriers'] += row['couriers']
+            totals['depot_overrun_vehicles'] += row['depot_overrun_vehicles']
         else:
             row = replay_route(instance, table, route, response, blocked)
             totals['couriers'] += 1
+            if row['depot_overrun'] > 1e-9:
+                totals['depot_overrun_vehicles'] += 1
         for key in ('served_on_time', 'late_stops', 'lateness_minutes', 'unserved', 'distance'):
             totals[key] += row[key]
+        totals['depot_overrun_minutes'] += row['depot_overrun']
+        totals['max_depot_overrun'] = max(totals['max_depot_overrun'], row['depot_overrun'])
         totals['worst_lateness_minutes'] = max(totals['worst_lateness_minutes'], row['worst_lateness_minutes'])
         totals['unserved_node_ids'].extend(row['unserved_node_ids'])
     return totals
@@ -205,13 +226,17 @@ def main():
         control = replay_instance(instance, routes, 'as_is', 'none', 1.0, 0)
         if control['late_stops'] or control['served_on_time'] != checked['served_customers']:
             raise SystemExit(f"the delay-free replay breaks the plan on {name}")
+        if control['depot_overrun_vehicles']:
+            raise SystemExit(f"B's plan already returns after the depot deadline on {name}")
         block = {
             'fleet': instance['fleet'],
             'capacity': instance['capacity'],
             'baseline': {'served': checked['served_customers'], 'couriers': checked['vehicles_used'],
                          'distance': checked['total_distance'], 'distance_reported': reported},
             'control': {'served_on_time': control['served_on_time'],
-                        'late_stops': control['late_stops'], 'distance': control['distance']},
+                        'late_stops': control['late_stops'], 'distance': control['distance'],
+                        'depot_overrun_vehicles': control['depot_overrun_vehicles'],
+                        'depot_overrun_minutes': control['depot_overrun_minutes']},
             'scenarios': [],
         }
         for family, levels in FAMILIES.items():
@@ -230,12 +255,15 @@ def main():
                                      'lateness_minutes': round(row['lateness_minutes'], 3),
                                      'worst_lateness_minutes': round(row['worst_lateness_minutes'], 3),
                                      'unserved': row['unserved'],
+                                     'depot_overrun_vehicles': row['depot_overrun_vehicles'],
+                                     'depot_overrun_minutes': round(row['depot_overrun_minutes'], 3),
                                      'distance': round(row['distance'], 3)})
         report['instances'][name] = block
         probe = next(s for s in block['scenarios']
                      if s['family'] == 'travel_multiplier' and s['level'] == 1.25 and s['seed'] == 1)
         print(f"{name}: {checked['vehicles_used']} couriers {checked['total_distance']:.2f} "
               f"| x1.25 late {probe['responses']['as_is']['late_stops']} "
+              f"depot-late {probe['responses']['as_is']['depot_overrun_vehicles']} "
               f"| shed {probe['responses']['shed']['unserved']} "
               f"| resplit {probe['responses']['resplit']['couriers']}", flush=True)
 
