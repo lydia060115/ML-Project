@@ -1,0 +1,12 @@
+{
+  "validation_grid_rows": 66,
+  "historical_policy_rows": 201,
+  "pairwise_rows": 75,
+  "weekly_rows": 1206,
+  "fixed_alpha_validation_rows": 222,
+  "historical_submissions_verified": 5,
+  "historical_endpoint_sequence_comparisons": 30,
+  "figures": 10,
+  "frozen_sha256": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+  "status": "passed"
+}

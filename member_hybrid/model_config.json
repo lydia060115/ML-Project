@@ -1,0 +1,80 @@
+{
+  "method": "within-round percentile midrank fusion",
+  "alpha": 0.9,
+  "recommended_validation_policy": "B4",
+  "challenger_status": "diagnostic only",
+  "base_models": {
+    "w1/edge_mean": {
+      "sha256": "bd3d58cb94a581ecfe5b0a607b39360e0734dc064ac564a1d555f8009e132e5a",
+      "bytes": 358195
+    },
+    "w2/edge_mean": {
+      "sha256": "6ba04e5d3a038533ec1d841766e32a6fdefbcc038cad81774e3b7a5dd800f082",
+      "bytes": 359000
+    },
+    "w1/edge_schedule_median": {
+      "sha256": "11bdd6c738143aefe7263b13ed162243613505f4eaf1db32e05bb72cf804b271",
+      "bytes": 369629
+    },
+    "w2/edge_schedule_median": {
+      "sha256": "83a080b870273b0fd7ff95086a241f9404263b2375f33ae7ce94e0cdc7529691",
+      "bytes": 375597
+    },
+    "w1/B0": {
+      "sha256": "463678c006ba3513814ef81a88684516805260c32efe86c45cfec1f0457cec85",
+      "bytes": 357434
+    },
+    "w1/B2": {
+      "sha256": "0b8b3ef565ed4ec4133c5da4ba03f00d81c6b74d05709897be6971c7cb076f0a",
+      "bytes": 357167
+    },
+    "w2/B0": {
+      "sha256": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+      "bytes": 358822
+    },
+    "w2/B2": {
+      "sha256": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd",
+      "bytes": 358426
+    },
+    "w2/original": {
+      "sha256": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1",
+      "bytes": 845131
+    },
+    "w2/enhanced": {
+      "sha256": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d",
+      "bytes": 847433
+    },
+    "w2/order_weighted": {
+      "sha256": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9",
+      "bytes": 849437
+    },
+    "w2/without_workload": {
+      "sha256": "8eda6fc6ac98e0a5174f65d789eb34bbf9e20e00d4c4b649e7751d3a708ff2b3",
+      "bytes": 846578
+    },
+    "w1/order_weighted": {
+      "sha256": "d282d8a5b69a6689bfd2aadd1b6b34636a87cf46b3de803cfa02553d43c704da",
+      "bytes": 846403
+    }
+  },
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "scoring": "B ETA - remaining; C late probability; A global deduplication and backfill",
+  "seed": 42,
+  "validation_seeds": {
+    "w1": 20261127,
+    "w2": 20261124
+  },
+  "protocol_sha256": "95cbc5db8102f3ef6f4dce19d2300208a90d8a97c296f4dc26a5bdb52994edb6",
+  "validation_sha256": "c40ddb77c1b52392e51cbee77fca0e9e5b5ca0e368b1d3626cd6ec0178d515bf",
+  "fusion_sha256": "433a1916d6d90e473c475c9e38ff0d135189a750dfd7daf5491caf4b16b2c9dc",
+  "replay_sha256": "1e476a8f82294b800dd3f5dc2aaea274e47cf98e11f004ce564c8333ec35e0fb",
+  "inference_sha256": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e"
+}

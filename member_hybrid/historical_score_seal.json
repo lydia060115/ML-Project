@@ -1,0 +1,130 @@
+{
+  "clean": {
+    "signature": {
+      "freeze": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+      "archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "ordered_keys": "d16f87cf6d9529740a6711f5671649559c74484356ccdcbfec84847c7e3c3a47",
+      "scorer": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e",
+      "historical": "839b1d24ca7d91d436060cdf852ed8e8e900b1dec9159a1e5070f59037af231b"
+    },
+    "sha256": "bba36f88ce4eab505f53b8abe2ef76ef4dd2fab94767aacfbb660670670c732c",
+    "times": {
+      "B0": 1.5754972002469003,
+      "B2": 1.7974324002861977,
+      "B4": 6.693117800168693,
+      "original": 8.836016200017184,
+      "enhanced": 8.728886200115085,
+      "order_weighted": 9.378574199974537,
+      "without_workload": 9.022672300226986,
+      "EDF": 0.006543000228703022,
+      "Logistic": 13.894589599687606
+    },
+    "rows": 2600831,
+    "reused_scores": {
+      "B0": "08ef4f7261f8185c526ffb118bec4e3d94e1c29dd25915e3fd0f95ed4214c099",
+      "B2": "e849cbf939d7d75298acb8ca71f95a7c441563d6376610b42e5361ffeb054455"
+    }
+  },
+  "noise_only": {
+    "signature": {
+      "freeze": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+      "archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "ordered_keys": "d16f87cf6d9529740a6711f5671649559c74484356ccdcbfec84847c7e3c3a47",
+      "scorer": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e",
+      "historical": "839b1d24ca7d91d436060cdf852ed8e8e900b1dec9159a1e5070f59037af231b"
+    },
+    "sha256": "38651b2d94b20579dc6d4afcfd31a5f119f16298f820616e6912817777373f13",
+    "times": {
+      "B0": 2.2310851998627186,
+      "B2": 2.7633819999173284,
+      "B4": 6.669496699701995,
+      "original": 5.807491200044751,
+      "enhanced": 6.182006200309843,
+      "order_weighted": 6.537429099902511,
+      "without_workload": 5.645808399654925,
+      "EDF": 0.005638099741190672,
+      "Logistic": 8.675825700163841
+    },
+    "rows": 2600831,
+    "reused_scores": {
+      "B0": "c82d59b4796c3902a89359660f5a842117ef6d5297313b9f75b7828b28081a4a",
+      "B2": "8b0546732bd8efd3d685bf265fa48c4c02fded638ff1e4ee9c3231a5fa321696"
+    }
+  },
+  "missing_only": {
+    "signature": {
+      "freeze": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+      "archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "ordered_keys": "d16f87cf6d9529740a6711f5671649559c74484356ccdcbfec84847c7e3c3a47",
+      "scorer": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e",
+      "historical": "839b1d24ca7d91d436060cdf852ed8e8e900b1dec9159a1e5070f59037af231b"
+    },
+    "sha256": "3dd93ebe6700769ee031025a92f61c56aa0f996a663b0c02b23ba5372ce501ae",
+    "times": {
+      "B0": 1.9725571000017226,
+      "B2": 1.8813994000665843,
+      "B4": 6.5301522999070585,
+      "original": 8.60002230014652,
+      "enhanced": 9.294181100092828,
+      "order_weighted": 10.695607400033623,
+      "without_workload": 9.875195199623704,
+      "EDF": 0.021994699724018574
+    },
+    "rows": 2600831,
+    "reused_scores": {
+      "B0": "1b095be570ff363c3736f38c601987aab8cfc76b1523f4b0e78c9145dd5519d0",
+      "B2": "6c2051938a5a95e2ec7f86417f0ddd9dbbcd036a7ef4397e9e5dcea2b0b0447a"
+    }
+  },
+  "outage_only": {
+    "signature": {
+      "freeze": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+      "archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "ordered_keys": "d16f87cf6d9529740a6711f5671649559c74484356ccdcbfec84847c7e3c3a47",
+      "scorer": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e",
+      "historical": "839b1d24ca7d91d436060cdf852ed8e8e900b1dec9159a1e5070f59037af231b"
+    },
+    "sha256": "deaf921aeb42066ec5b78f616f49a1d6080ac1e88e33653149f304bdf2649b37",
+    "times": {
+      "B0": 3.436535299755633,
+      "B2": 3.6700118998996913,
+      "B4": 8.907209299970418,
+      "original": 8.681935400236398,
+      "enhanced": 8.929911199957132,
+      "order_weighted": 13.505115299951285,
+      "without_workload": 11.789598099887371,
+      "EDF": 0.008822500240057707
+    },
+    "rows": 2600831,
+    "reused_scores": {
+      "B0": "185c7a2de91ffe2bafa845c86e4416177e8adf1a9466430733ae00e6d0257fb0",
+      "B2": "c9e03c26655b76821a894a4d5195370bad8e45469d3993b75eb67aefc07603dd"
+    }
+  },
+  "mixed": {
+    "signature": {
+      "freeze": "8abb22075c7b0414cfe87e61ca041186ff89e9267048d660086e32d93751048f",
+      "archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "ordered_keys": "d16f87cf6d9529740a6711f5671649559c74484356ccdcbfec84847c7e3c3a47",
+      "scorer": "1a59c165a98e3fb116c58a61eabbce56dcca7172343d7ab4803cff37c34b531e",
+      "historical": "839b1d24ca7d91d436060cdf852ed8e8e900b1dec9159a1e5070f59037af231b"
+    },
+    "sha256": "4dec4130fb27ae75fa7330ffeda7f4efd445d0c97babb82336027a535e367d09",
+    "times": {
+      "B0": 4.509442300070077,
+      "B2": 4.021550999954343,
+      "B4": 9.544647899921983,
+      "original": 8.807249300181866,
+      "enhanced": 10.955761900171638,
+      "order_weighted": 10.864692999981344,
+      "without_workload": 8.84561670012772,
+      "EDF": 0.006550499703735113
+    },
+    "rows": 2600831,
+    "reused_scores": {
+      "B0": "131ce5bb332003044118a7670e398d4ef8ffe9f03e5decffc3acb76e0c53d136",
+      "B2": "a82d59ab8f7ed41b26fdbb8efbf5dd1f551ac2a555ee204df5b35b39bec73456",
+      "B4": "0427dc107d45506e93ff419fd6854b8b417f43590f7249503497e512dcb8026c"
+    }
+  }
+}
