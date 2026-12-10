@@ -1,0 +1,11 @@
+{
+  "status": "FROZEN_BEFORE_FIRST_HELD_OUT_POLICY",
+  "shared_risk_cohorts_sha256": "75f7ff9d0d65b1865ed7e95f14b4382d9c971f1cc9b1f4dc90bb39765e36fac2",
+  "approval_sha256": "5e1a0a6f52d47b3cddf10b81ba6fd9adb2a29416712e1fd53f565a3ea1c3f8b4",
+  "evaluation_config_sha256": "5518b73d67de1c06cd46a16c43aa5d71660c96ec94d1ed7933bf9f3c0e4464ca",
+  "input_freeze_sha256": "589735de7f52bd50ce324687edec887de763d68ebb0f39c0dfef67a87378bf78",
+  "snapshot_rule": "first chronological public joint-search snapshot per unique physical event where a joint search occurs; preselected before strategy execution",
+  "normal_count": 14,
+  "baseline_physical_count": 276,
+  "held_out_policy_runs_before_freeze": 0
+}

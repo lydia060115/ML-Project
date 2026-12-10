@@ -1,0 +1,31 @@
+{
+  "version": "basic-c-v1",
+  "observation": "0.2-phase2",
+  "scoring": "c-dynamic-v1",
+  "time_tolerance": 1e-07,
+  "development_instances": 42,
+  "delayed_pairs": 126,
+  "held_out_policy_runs": 0,
+  "decision_interval": 10,
+  "fixed_remaining_hold_eta": 30,
+  "shared_cohort": "Union of eligible predicted-late donor orders at start, 10-unit polls, and release on matched fixed baseline",
+  "distance_ties": "Within 1e-7 of global minimum, then lexical vehicle ID and numeric insertion index",
+  "manifests": {
+    "scenarios_sha256": "29ee8376b2d5f6a59086c6f40987abb8fcf8c30eeb1a8cf90587c21bb2fd3a1c",
+    "split_sha256": "03de0993931d6296b310654a2875ab49fee4171d1162a11352676a8c89995023"
+  },
+  "phase1_dependencies_sha256": "7be5c2973b784536c46884d338106a3ff80f4c7d760e56ef8ccae35300a4ce39",
+  "p1_provenance_sha256": "9756b2697eb17c1246c3a17e97555b22af1e77b81b4d5f4592863224db317d50",
+  "phase2_code_sha256": {
+    "eta.py": "c4f45e23688f7fe2b5a8c34ce90929fa156ac43a8e4bd8744a0f135327f69ad6",
+    "evaluation.py": "2884848ff1ac3bab4724657fbf66043d5d1976338bdd1056926296da5e8e5104",
+    "online.py": "9896dfb978cfbe81e4257816db530eabe3fb02e9726bb6dfebe846b2f69f280a",
+    "policy.py": "bc1b2701e859b14b85ca15df254217808d6c9b1ef3213a44e47e07d0f7f559ea",
+    "run_phase2.py": "be359e28271a2121b7f9bdb866b16a1590c87b63758a5218548ead39094742ab",
+    "test_phase2.py": "935f16ff2d2627cb9156236eb075f21e680882a7e0df9a398ea9ce216e5f8054",
+    "visualize_phase2.py": "82629341ef15fd2855f4186f59584d744ad2e0bc8da05a2a53b8b85a37924fc9"
+  },
+  "frozen_risk_cohorts_sha256": "1659d0f8ec4caa8678dd6f5be3bad81180092cc5076456037c5a2ac47f8f5ee4",
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

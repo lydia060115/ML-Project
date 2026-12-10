@@ -1,0 +1,34 @@
+{
+  "A|Basic C": {
+    "scenario_id": "p5-478c7481879f9847907738b4",
+    "instance": "C207",
+    "seed": 4,
+    "duration": 120.0,
+    "elapsed_seconds": 0.06929960008710623,
+    "decision_index_zero_based": 11
+  },
+  "A|C-H2": {
+    "scenario_id": "p5-478c7481879f9847907738b4",
+    "instance": "C207",
+    "seed": 4,
+    "duration": 120.0,
+    "elapsed_seconds": 0.1667260997928679,
+    "decision_index_zero_based": 11
+  },
+  "B|Basic C": {
+    "scenario_id": "p5-c9a5318f9cc53c0242bf8786",
+    "instance": "R206",
+    "seed": 3,
+    "duration": 120.0,
+    "elapsed_seconds": 0.03726179990917444,
+    "decision_index_zero_based": 10
+  },
+  "B|C-H2": {
+    "scenario_id": "p5-c9a5318f9cc53c0242bf8786",
+    "instance": "R206",
+    "seed": 3,
+    "duration": 120.0,
+    "elapsed_seconds": 0.0729316002689302,
+    "decision_index_zero_based": 11
+  }
+}

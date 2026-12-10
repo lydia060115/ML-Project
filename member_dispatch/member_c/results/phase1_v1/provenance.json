@@ -1,0 +1,20 @@
+{
+  "protocol": "solomon-c-phase1-v1",
+  "scoring_version": "c-dynamic-v1",
+  "time_tolerance": 1e-07,
+  "dependencies_sha256": "7be5c2973b784536c46884d338106a3ff80f4c7d760e56ef8ccae35300a4ce39",
+  "scenarios_sha256": "29ee8376b2d5f6a59086c6f40987abb8fcf8c30eeb1a8cf90587c21bb2fd3a1c",
+  "split_sha256": "03de0993931d6296b310654a2875ab49fee4171d1162a11352676a8c89995023",
+  "code_sha256": {
+    "analysis.py": "b0dd6dab3952971bab858ae5b0a77498d03b8d69a68e3fd8a1763ca1c7a418fd",
+    "inputs.py": "4e7c5ddd2c25644c42575c69ff3eed876ab28a2b2fc932c7be9328e164f220c8",
+    "replay.py": "a457c07ddd683c716aee8e1fcade48b14619c15f31ddf535a6995e700462dc73",
+    "run.py": "ae3b96fda3db7ac858994b64473e6ba11e3e147ffe730e18753906b48ee9bd2a",
+    "scoring.py": "d78aff95e6049f3c2c106dc8290bbf1bdc6878e4589177be3166648a4df1d1f9",
+    "test_phase1.py": "d72b782512edfb04f0fe82d370a56c518c0ef189ef1d1068c1a250e6ae7dc157",
+    "validation.py": "296e36ef0d45d6f9bf153f6f1c7a645a71ee3556575e5d32b9e84011569c9034"
+  },
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "matplotlib": "3.11.2"
+}

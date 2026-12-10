@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "matches": {
+    "Basic C": 126,
+    "C-H1": 126,
+    "C-H2": 126,
+    "C-E": 126,
+    "C-H3": 126
+  },
+  "fingerprints_sha256": "da95ab7a0e02340fb6b5566047a0268f7a0d2926f24ae21e4541817b4bdef484",
+  "excluded": "latency measurements"
+}

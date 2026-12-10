@@ -1,0 +1,21 @@
+{
+  "recorded_at_local_date": "2026-11-29",
+  "record_type": "user-reported team approval, original teammate messages not supplied",
+  "authorizing_attachment": "Member C — Phase 5B Final Evaluation, Phase 6 Delivery and GitHub Release",
+  "common_protocol_approved": true,
+  "recipient_unlocked_suffix_reorder_approved": true,
+  "authorized_policies": [
+    "Basic C",
+    "C-H2"
+  ],
+  "c_h2_method": "exact",
+  "c_h2_joint_budget": 200,
+  "authorized_post_acceptance_actions": [
+    "Phase 6 package",
+    "normal commit",
+    "normal push"
+  ],
+  "decision_latency_limit": null,
+  "prior_approval_history": "../APPROVAL_STATUS.md",
+  "historical_freeze_sha256": "589735de7f52bd50ce324687edec887de763d68ebb0f39c0dfef67a87378bf78"
+}

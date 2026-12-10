@@ -1,0 +1,23 @@
+{
+  "config_sha256": "9702ee49a52fb61222fa6725112610267703dfa448f1fdc7ad1b1203ef46d709",
+  "phase2_cohort_sha256": "1659d0f8ec4caa8678dd6f5be3bad81180092cc5076456037c5a2ac47f8f5ee4",
+  "phase3_provenance_sha256": "18dd3cb896272430bbf2050922269a26b68ea25ba513fa631a5ebdfd4f71715f",
+  "phase1_dependency_sha256": "7be5c2973b784536c46884d338106a3ff80f4c7d760e56ef8ccae35300a4ce39",
+  "score": "c-dynamic-v1",
+  "scenario_manifest_sha256": "29ee8376b2d5f6a59086c6f40987abb8fcf8c30eeb1a8cf90587c21bb2fd3a1c",
+  "split_sha256": "03de0993931d6296b310654a2875ab49fee4171d1162a11352676a8c89995023",
+  "held_out_strategy_runs": 0,
+  "development_scenarios": 126,
+  "python": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "phase4_code_sha256": {
+    "analyse_phase4.py": "2f53c0dc66023415d6957aca3998af373ab5e06a87d28b7904554323187de72c",
+    "hybrid.py": "fe046353cadba31d573b539179e6179e2ff0b434f1f65c399c4b30f5299afcec",
+    "paths.py": "ba6696ed12541901d5c6cd335989a8cdc2a18cb30b07bfe12af7c496e66cfbf1",
+    "review.py": "3012a65be5970ff48c1e66cf388b83ff25140ec46bd18b1ea961e07d6c665398",
+    "risk_trigger.py": "f1730d63d925d86c2b4fac198135a09aa6f57faccac3263c6011651c12045c55",
+    "run_phase4.py": "23a1df6f09f7090df7cc97f4370bf96798221f46ab6b30ff720e31d883198a00",
+    "search.py": "00d3e3a5016bbcb12c217b857178e9388a2f361a33d73ff91428e98dd9f97b19",
+    "test_phase4.py": "dae8f1dd2c03455ab3f2b1fb6c2c6c0c69d74b9c66a58564833da1b7a72ec35c"
+  }
+}

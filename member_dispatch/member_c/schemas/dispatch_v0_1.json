@@ -1,0 +1,383 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 1 policy observable state",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "kind",
+    "schema_version",
+    "instance",
+    "as_of",
+    "events",
+    "couriers",
+    "risk_orders",
+    "eligible_order_ids",
+    "known_orders"
+  ],
+  "properties": {
+    "kind": {
+      "const": "observation"
+    },
+    "schema_version": {
+      "const": "0.1-phase1"
+    },
+    "instance": {
+      "type": "string"
+    },
+    "as_of": {
+      "type": "number",
+      "minimum": 0
+    },
+    "events": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/event"
+      }
+    },
+    "couriers": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/courier"
+      }
+    },
+    "risk_orders": {
+      "type": "array",
+      "maxItems": 0
+    },
+    "eligible_order_ids": {
+      "type": "array",
+      "items": {
+        "type": "integer",
+        "minimum": 1
+      }
+    },
+    "known_orders": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/order"
+      }
+    }
+  },
+  "$defs": {
+    "position": {
+      "oneOf": [
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "node_id",
+            "xy"
+          ],
+          "properties": {
+            "node_id": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "xy": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        },
+        {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "from_node_id",
+            "to_node_id",
+            "progress",
+            "xy"
+          ],
+          "properties": {
+            "from_node_id": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "to_node_id": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "progress": {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 1
+            },
+            "xy": {
+              "type": "array",
+              "items": {
+                "type": "number"
+              },
+              "minItems": 2,
+              "maxItems": 2
+            }
+          }
+        }
+      ]
+    },
+    "leg": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "from_node_id",
+        "to_node_id",
+        "departed_at",
+        "arrived_at",
+        "distance"
+      ],
+      "properties": {
+        "from_node_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "to_node_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "departed_at": {
+          "type": "number",
+          "minimum": 0
+        },
+        "arrived_at": {
+          "type": "number",
+          "minimum": 0
+        },
+        "distance": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "event": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "event_type",
+        "affected_vehicle_id",
+        "station_id",
+        "occurred_at",
+        "observed_at",
+        "elapsed_duration"
+      ],
+      "properties": {
+        "event_type": {
+          "enum": [
+            "block_started",
+            "block_ongoing",
+            "block_released"
+          ]
+        },
+        "affected_vehicle_id": {
+          "type": "string"
+        },
+        "station_id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "occurred_at": {
+          "type": "number",
+          "minimum": 0
+        },
+        "observed_at": {
+          "type": "number",
+          "minimum": 0
+        },
+        "elapsed_duration": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "order": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "x",
+        "y",
+        "demand",
+        "ready",
+        "due",
+        "service"
+      ],
+      "properties": {
+        "id": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "x": {
+          "type": "number"
+        },
+        "y": {
+          "type": "number"
+        },
+        "demand": {
+          "type": "number",
+          "minimum": 0
+        },
+        "ready": {
+          "type": "number",
+          "minimum": 0
+        },
+        "due": {
+          "type": "number",
+          "minimum": 0
+        },
+        "service": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "courier": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "vehicle_id",
+        "as_of",
+        "phase",
+        "position",
+        "active_order_id",
+        "completed_ids",
+        "executed_legs",
+        "locked_ids",
+        "pending_ids",
+        "remaining_route",
+        "picked_up_load",
+        "onboard_load",
+        "remaining_capacity",
+        "committed_load",
+        "distance_so_far",
+        "available_at_estimate",
+        "estimated_depot_return_at",
+        "depot_return_at",
+        "can_receive_more"
+      ],
+      "properties": {
+        "vehicle_id": {
+          "type": "string"
+        },
+        "as_of": {
+          "type": "number",
+          "minimum": 0
+        },
+        "phase": {
+          "enum": [
+            "at_depot",
+            "traveling",
+            "waiting",
+            "serving",
+            "blocked",
+            "returned"
+          ]
+        },
+        "position": {
+          "$ref": "#/$defs/position"
+        },
+        "active_order_id": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "completed_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "executed_legs": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/leg"
+          }
+        },
+        "locked_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "pending_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          }
+        },
+        "remaining_route": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "picked_up_load": {
+          "type": "number",
+          "minimum": 0
+        },
+        "onboard_load": {
+          "type": "number",
+          "minimum": 0
+        },
+        "remaining_capacity": {
+          "type": "number"
+        },
+        "committed_load": {
+          "type": "number",
+          "minimum": 0
+        },
+        "distance_so_far": {
+          "type": "number",
+          "minimum": 0
+        },
+        "available_at_estimate": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "estimated_depot_return_at": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "depot_return_at": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "can_receive_more": {
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

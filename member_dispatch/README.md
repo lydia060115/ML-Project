@@ -1,6 +1,6 @@
 # Dispatch · 调度与路线基线原型
 
-B 的初始分单策略、与三种基线的对照、完整实例验证及网页接入示例见 [B 的实验报告](member_b.md)。
+B 的初始分单策略、与三种基线的对照、完整实例验证及网页接入示例见 [B 的实验报告](member_b.md)。D 把 B 的时刻零计划放进三族延误里，测破窗速度与两种补救（退回、加车）的代价，见 [D 的实验报告](member_d.md)。
 
 本部分先在标准 Solomon VRPTW 环境中比较三种静态任务分配和路线方法。给定客户位置、服务时间、容量和时间窗，所有请求在开始时已知，车辆从同一仓库出发并返仓。当前阶段完成可行性试跑，临时转派规则及机器学习模块属于后续工作。
 
@@ -40,6 +40,9 @@ python -m venv .venv-dispatch
 - `results/pilot_summary.txt` 为便于阅读的结果摘要。
 - `code/audit_dispatch_readiness.py` 是此前 LaDe 数据状态重建与候选接手人筛选审计，可指定原始上海文件单独运行。
 - `results/lade_readiness_summary.json` 记录此前 2022-06-03 至 06-16 的数据可用性审计，该审计按截止时间抽查订单。
+- `code/member_d_robustness.py` 把 B 的 `results/b_100.json` 作为固定计划，跑三族延误 × 三档 × 五种子下的三种响应，输出 `results/d_100.json` 与 `results/d_comparison.csv`。
+- `code/member_d_plan_compare.py` 让 A 的最小插入与 B 的计划面对同一批场景，输出 `results/d_plan_compare.json` 与 `results/d_plan_compare.csv`。
+- `code/check_member_d_results.py` 独立重放上述结果并逐格比对，同时复核 B 的计划本身。
 
 ## 后续方向和限制
 

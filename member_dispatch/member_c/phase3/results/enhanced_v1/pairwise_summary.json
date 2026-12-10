@@ -1,0 +1,168 @@
+[
+  {
+    "from": "Basic C",
+    "to": "C-Risk",
+    "cases": 126,
+    "net_on_time_gain": -5,
+    "total_tardiness_reduction": -229.5190932427001,
+    "total_depot_overtime_reduction": 2.7344412311931023,
+    "extra_distance": 32.59790973795339,
+    "outcomes": {
+      "on_time": {
+        "tied": 124,
+        "worsened": 2
+      },
+      "tardiness": {
+        "tied": 119,
+        "worsened": 5,
+        "improved": 2
+      },
+      "depot": {
+        "tied": 124,
+        "improved": 1,
+        "worsened": 1
+      }
+    }
+  },
+  {
+    "from": "C-Risk",
+    "to": "C-S1",
+    "cases": 126,
+    "net_on_time_gain": 0,
+    "total_tardiness_reduction": 0.0,
+    "total_depot_overtime_reduction": 0.0,
+    "extra_distance": -16.936154457358953,
+    "outcomes": {
+      "on_time": {
+        "tied": 126
+      },
+      "tardiness": {
+        "tied": 126
+      },
+      "depot": {
+        "tied": 126
+      }
+    }
+  },
+  {
+    "from": "C-S1",
+    "to": "C-S2",
+    "cases": 126,
+    "net_on_time_gain": 0,
+    "total_tardiness_reduction": 15.204941451319655,
+    "total_depot_overtime_reduction": 0.0,
+    "extra_distance": 27.25834642701784,
+    "outcomes": {
+      "on_time": {
+        "tied": 126
+      },
+      "tardiness": {
+        "tied": 125,
+        "improved": 1
+      },
+      "depot": {
+        "tied": 126
+      }
+    }
+  },
+  {
+    "from": "C-S2",
+    "to": "C-S3",
+    "cases": 126,
+    "net_on_time_gain": 11,
+    "total_tardiness_reduction": 684.4410280529875,
+    "total_depot_overtime_reduction": -3.484998734791759,
+    "extra_distance": 423.0769521125136,
+    "outcomes": {
+      "on_time": {
+        "tied": 115,
+        "improved": 11
+      },
+      "tardiness": {
+        "tied": 114,
+        "improved": 11,
+        "worsened": 1
+      },
+      "depot": {
+        "tied": 125,
+        "worsened": 1
+      }
+    }
+  },
+  {
+    "from": "Basic C",
+    "to": "C-S1",
+    "cases": 126,
+    "net_on_time_gain": -5,
+    "total_tardiness_reduction": -229.5190932427001,
+    "total_depot_overtime_reduction": 2.7344412311931023,
+    "extra_distance": 15.661755280594434,
+    "outcomes": {
+      "on_time": {
+        "tied": 124,
+        "worsened": 2
+      },
+      "tardiness": {
+        "tied": 119,
+        "worsened": 5,
+        "improved": 2
+      },
+      "depot": {
+        "tied": 124,
+        "improved": 1,
+        "worsened": 1
+      }
+    }
+  },
+  {
+    "from": "Basic C",
+    "to": "C-S2",
+    "cases": 126,
+    "net_on_time_gain": -5,
+    "total_tardiness_reduction": -214.31415179138045,
+    "total_depot_overtime_reduction": 2.7344412311931023,
+    "extra_distance": 42.920101707612275,
+    "outcomes": {
+      "on_time": {
+        "tied": 124,
+        "worsened": 2
+      },
+      "tardiness": {
+        "tied": 118,
+        "worsened": 5,
+        "improved": 3
+      },
+      "depot": {
+        "tied": 124,
+        "improved": 1,
+        "worsened": 1
+      }
+    }
+  },
+  {
+    "from": "Basic C",
+    "to": "C-S3",
+    "cases": 126,
+    "net_on_time_gain": 6,
+    "total_tardiness_reduction": 470.126876261607,
+    "total_depot_overtime_reduction": -0.7505575035986567,
+    "extra_distance": 465.99705382012587,
+    "outcomes": {
+      "on_time": {
+        "tied": 114,
+        "improved": 10,
+        "worsened": 2
+      },
+      "tardiness": {
+        "tied": 108,
+        "improved": 12,
+        "worsened": 6
+      },
+      "depot": {
+        "tied": 123,
+        "improved": 1,
+        "worsened": 2
+      }
+    }
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "independent_reexecution": true,
+  "matched_development_pairs": 126,
+  "byte_identical_artifacts": [
+    "repeatability.json",
+    "diagnostics_summary.json",
+    "frozen_risk_cohorts.jsonl",
+    "diagnostics_by_order.jsonl",
+    "decisions_and_candidates.jsonl",
+    "transfers.jsonl",
+    "development_traces.jsonl"
+  ],
+  "paired_metrics_match_excluding_timing": true
+}

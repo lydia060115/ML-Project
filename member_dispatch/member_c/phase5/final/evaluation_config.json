@@ -1,0 +1,20 @@
+{
+  "selection": "first chronological public joint-search snapshot per unique physical event where a joint search occurs; preselected before strategy execution",
+  "order": "sort by physical sha256; Normal and Delayed Baseline risk cohorts written before policies; policies run Basic C then C-H2",
+  "bootstrap": {
+    "seed": 4204,
+    "iterations": 2000,
+    "cluster": "instance",
+    "stratified_by": "instance_family",
+    "arms": [
+      "A",
+      "B"
+    ]
+  },
+  "hold_remaining_estimate": 30,
+  "interval": 10,
+  "exact_budget": 200,
+  "arrivals_score_basis": "service_started_at",
+  "hard_acceptance": "no integrity/history/fleet/capacity defects; no new customer lateness, unserved, new depot overtime or worse inherited overtime relative to Delayed Baseline",
+  "measurements": "same process and existing Phase 4 decision timing, offline audit and I/O excluded; no approved production threshold"
+}

@@ -1,0 +1,420 @@
+{
+  "success": true,
+  "tests_run": 23,
+  "checks": [
+    {
+      "test": "test_01_zero_delay",
+      "input": "Two vehicles, no event",
+      "expected": [
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_02_no_risk",
+      "input": "Deadlines beyond all observable forecasts",
+      "expected": [
+        0,
+        0,
+        true
+      ],
+      "actual": [
+        0,
+        0,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_03_rescue",
+      "input": "Only order 2 is at risk",
+      "expected": [
+        1,
+        0,
+        [
+          2
+        ]
+      ],
+      "actual": [
+        1,
+        0,
+        [
+          2
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_04_capacity",
+      "input": "Vehicle load 4 + order demand 2, cap 5",
+      "expected": [
+        "CAPACITY_INFEASIBLE",
+        "CAPACITY_INFEASIBLE"
+      ],
+      "actual": [
+        "CAPACITY_INFEASIBLE",
+        "CAPACITY_INFEASIBLE"
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_05_other_window",
+      "input": "Insert order 2 before order 5, which was due at 8",
+      "expected": [
+        false,
+        [
+          5
+        ]
+      ],
+      "actual": [
+        false,
+        [
+          5
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_06_depot_window",
+      "input": "Receiver original return 11, all insertions after cutoff 13",
+      "expected": [
+        true,
+        null
+      ],
+      "actual": [
+        true,
+        null
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_07_inherited_overtime",
+      "input": "Donor projected over depot due 30; shortened suffix",
+      "expected": [
+        true,
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_08_completed_locked",
+      "input": "Order 1 complete at event onset",
+      "expected": "HISTORY_LOCK_CONFLICT",
+      "actual": "HISTORY_LOCK_CONFLICT",
+      "status": "PASS"
+    },
+    {
+      "test": "test_09_unfinished_locks",
+      "input": "Same active order 2 in travel, wait, service",
+      "expected": [
+        [
+          "traveling",
+          "waiting",
+          "serving"
+        ],
+        [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          "HISTORY_LOCK_CONFLICT",
+          "HISTORY_LOCK_CONFLICT",
+          "HISTORY_LOCK_CONFLICT"
+        ]
+      ],
+      "actual": [
+        [
+          "traveling",
+          "waiting",
+          "serving"
+        ],
+        [
+          [
+            2
+          ],
+          [
+            2
+          ],
+          [
+            2
+          ]
+        ],
+        [
+          "HISTORY_LOCK_CONFLICT",
+          "HISTORY_LOCK_CONFLICT",
+          "HISTORY_LOCK_CONFLICT"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_10_returned_ineligible",
+      "input": "Receiver returning at 8 and already back at 11",
+      "expected": [
+        [
+          "traveling",
+          "returned"
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          "NO_AVAILABLE_COURIER",
+          "NO_AVAILABLE_COURIER"
+        ]
+      ],
+      "actual": [
+        [
+          "traveling",
+          "returned"
+        ],
+        [
+          false,
+          false
+        ],
+        [
+          "NO_AVAILABLE_COURIER",
+          "NO_AVAILABLE_COURIER"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_11_once_only",
+      "input": "Already sent order cannot move a second time",
+      "expected": "ALREADY_TRANSFERRED",
+      "actual": "ALREADY_TRANSFERRED",
+      "status": "PASS"
+    },
+    {
+      "test": "test_12_atomic",
+      "input": "Invalid then valid proposal; preserve both source snapshots",
+      "expected": [
+        "HISTORY_LOCK_CONFLICT",
+        true,
+        1,
+        false,
+        true
+      ],
+      "actual": [
+        "HISTORY_LOCK_CONFLICT",
+        true,
+        1,
+        false,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_13_stale",
+      "input": "Submit revision 0 after revision 1",
+      "expected": "STATE_REVISION_CONFLICT",
+      "actual": "STATE_REVISION_CONFLICT",
+      "status": "PASS"
+    },
+    {
+      "test": "test_14_recalculate",
+      "input": "Receiver can accept demand 2 once, not twice, and forecasts use current revision",
+      "expected": [
+        [
+          2
+        ],
+        1,
+        1,
+        0,
+        true
+      ],
+      "actual": [
+        [
+          2
+        ],
+        1,
+        1,
+        0,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_15_minimum_distance",
+      "input": "Two potential receiver vehicles and multiple positions",
+      "expected": [
+        true,
+        true,
+        "b:2"
+      ],
+      "actual": [
+        true,
+        true,
+        "b:2"
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_16_no_recipient",
+      "input": "Only donor deployed",
+      "expected": [
+        0,
+        0,
+        true,
+        [
+          1,
+          2,
+          4,
+          3,
+          5
+        ]
+      ],
+      "actual": [
+        0,
+        0,
+        true,
+        [
+          1,
+          2,
+          4,
+          3,
+          5
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_17_release_before_decision",
+      "input": "Release coincides with 20-unit polling",
+      "expected": [
+        [
+          4,
+          14,
+          24
+        ],
+        [
+          "block_started",
+          "block_ongoing",
+          "block_released"
+        ]
+      ],
+      "actual": [
+        [
+          4,
+          14,
+          24
+        ],
+        [
+          "block_started",
+          "block_ongoing",
+          "block_released"
+        ]
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_18_immutable_block",
+      "input": "Apply during block; inspect anchored interval and served/leg prefix",
+      "expected": [
+        true,
+        true,
+        true,
+        64
+      ],
+      "actual": [
+        true,
+        true,
+        true,
+        64
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_19_full_unique_orders",
+      "input": "Replay to return after reassignment",
+      "expected": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "actual": [
+        5,
+        0,
+        0,
+        0,
+        0
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_20_eta_observable_only",
+      "input": "Different future durations; nominal ETA uses t+30=44 then travel 1",
+      "expected": [
+        true,
+        45,
+        45,
+        false,
+        false
+      ],
+      "actual": [
+        true,
+        45.0,
+        45.0,
+        false,
+        false
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_21_same_history_same_decisions",
+      "input": "Compare everything visible before first release at 24",
+      "expected": [
+        true,
+        true
+      ],
+      "actual": [
+        true,
+        true
+      ],
+      "status": "PASS"
+    },
+    {
+      "test": "test_22_deterministic",
+      "input": "Complete repeated run; omit measurements",
+      "expected": true,
+      "actual": true,
+      "status": "PASS"
+    },
+    {
+      "test": "test_23_depot_tolerance_no_new_violation",
+      "input": "Original return within depot tolerance; proposed return outside tolerance",
+      "expected": [
+        "DEPOT_DEADLINE_CONFLICT"
+      ],
+      "actual": [
+        "DEPOT_DEADLINE_CONFLICT"
+      ],
+      "status": "PASS"
+    }
+  ],
+  "errors": []
+}

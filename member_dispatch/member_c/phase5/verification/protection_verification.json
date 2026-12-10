@@ -1,0 +1,10 @@
+{
+  "status": "PASS",
+  "matched_sha256_files": 10540,
+  "git_head": "4e84430bd289299ada6aa99ad9bad308ab68a109",
+  "git_status": "## c...origin/c",
+  "historical_bundle_counts": {
+    "phase3": 45,
+    "phase4": 49
+  }
+}

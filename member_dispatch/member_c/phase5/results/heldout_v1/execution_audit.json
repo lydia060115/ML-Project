@@ -1,0 +1,30 @@
+{
+  "normal_rescored": 14,
+  "delayed_baseline_rescored": 276,
+  "strategy_trajectories_rescored": 552,
+  "actions_reapplied_and_prefix_checked": 560,
+  "future_fields_absent_from_audited_observable_states": true,
+  "physical_delayed_events": 276,
+  "held_out_strategy_runs": 552,
+  "violation_totals": {
+    "Basic C:newly_late": 0,
+    "Basic C:newly_unserved": 0,
+    "Basic C:newly_overtime_vehicles": 0,
+    "Basic C:worsened_inherited_overtime_vehicles": 0,
+    "Basic C:hard_constraint_violations": 0,
+    "C-H2:newly_late": 0,
+    "C-H2:newly_unserved": 0,
+    "C-H2:newly_overtime_vehicles": 0,
+    "C-H2:worsened_inherited_overtime_vehicles": 0,
+    "C-H2:hard_constraint_violations": 0
+  },
+  "violating_events": [],
+  "release_gate_on_actual_constraints": "PASS",
+  "execution_seconds_including_io": 37.64944430021569,
+  "candidate_equivalence_snapshots": 170,
+  "phase5b_python_source_sha256": {
+    "audit.py": "42b46bebe2c599950f97cabc291237fa80ef45e6c634a9de9313a7d4bc0504ad",
+    "frozen.py": "e479096b325fbf628411a5850d45860aa72b0b7f7dbfbbc9561603a4979a1792",
+    "run_evaluation.py": "959f2e19aa51088d3b8e719c3a692fbfa7a35da99c80c7634bd20f2650b5eef8"
+  }
+}

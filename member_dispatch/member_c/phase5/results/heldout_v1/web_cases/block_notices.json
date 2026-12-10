@@ -1,0 +1,14 @@
+[
+  {
+    "affected_vehicle_id": "b:1",
+    "station_id": 36,
+    "event_type": "block_started",
+    "observed_at": 338.9575310413681
+  },
+  {
+    "affected_vehicle_id": "b:1",
+    "station_id": 36,
+    "event_type": "block_released",
+    "observed_at": 458.9575310413681
+  }
+]
