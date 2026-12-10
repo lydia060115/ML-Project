@@ -1,0 +1,9 @@
+{
+  "candidate_scores_compared": 2568244,
+  "bit_exact_scores": true,
+  "max_score_absolute_difference": 0.0,
+  "allowed_absolute_tolerance": 1e-09,
+  "all_group_ranking_and_weekly_metrics_exact": true,
+  "original_model_sha256": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+  "original_scores_sha256": "6a47b5cdce75b466c3b1ac9cbaf2c2e192067642c521acb9de7af35105110be3"
+}

@@ -1,0 +1,60 @@
+{
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "test_pool": {
+    "missing_candidate_fields": 0,
+    "invalid_time_order": 0,
+    "rows_with_duplicate_order_id": 0,
+    "eligible_orders": 332319,
+    "eligible_late_orders": 8170,
+    "unknown_outcomes": 0,
+    "eligible_orders_accepted_before_start": 560,
+    "eligible_orders_without_pickup_observed_before_end": 0,
+    "region_rounds_with_candidates": 51372,
+    "candidate_rows": 2600831
+  },
+  "outcomes_sha256": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+  "config_sha256": "f565180bdd024c5c5f79edbe9894e7ab28ce252f5bc9a746a6d6368de3639d67",
+  "official_benchmark_sha256": "1e476a8f82294b800dd3f5dc2aaea274e47cf98e11f004ce564c8333ec35e0fb",
+  "candidate_keys_in_all_scenarios_exact": true,
+  "all_B0_B2_K10_replays_exact": true,
+  "scoring_timing": {
+    "clean": {
+      "B0": {
+        "rows": 100000,
+        "median_seconds": 0.08269700012169778,
+        "rows_per_second": 1209233.7068193397
+      },
+      "B2": {
+        "rows": 100000,
+        "median_seconds": 0.08076880010776222,
+        "rows_per_second": 1238101.8396531756
+      },
+      "B4": {
+        "rows": 100000,
+        "median_seconds": 0.24241050006821752,
+        "rows_per_second": 412523.3848032931
+      }
+    },
+    "mixed": {
+      "B0": {
+        "rows": 100000,
+        "median_seconds": 0.17967939982190728,
+        "rows_per_second": 556546.8278451338
+      },
+      "B2": {
+        "rows": 100000,
+        "median_seconds": 0.17242070008069277,
+        "rows_per_second": 579976.7658593201
+      },
+      "B4": {
+        "rows": 100000,
+        "median_seconds": 0.4841239999514073,
+        "rows_per_second": 206558.6502838885
+      }
+    }
+  },
+  "timing_protocol": "Three rotating warmed runs on 100,000 evenly spaced rows, four CPU threads; feature preparation plus inference, excluding I/O and validation."
+}

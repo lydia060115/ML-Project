@@ -1,0 +1,33 @@
+Traceback (most recent call last):
+  File "<WORKSPACE>\B_robustness\test\score_test.py", line 177, in <module>
+    main()
+    ~~~~^^
+  File "<WORKSPACE>\B_robustness\test\score_test.py", line 173, in main
+    score_stage(args.archive, args.output)
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\test\score_test.py", line 78, in score_stage
+    models, model_records = read_models()
+                            ~~~~~~~~~~~^^
+  File "<WORKSPACE>\B_robustness\test\score_test.py", line 54, in read_models
+    booster = load_model(model_file)
+  File "<WORKSPACE>\B_robustness\models.py", line 90, in load_model
+    booster = lgb.Booster(model_str=Path(path).read_text(encoding="utf-8"))
+              ^^^^^^^^^^^
+AttributeError: module 'lightgbm' has no attribute 'Booster'
+Retry after importing the same LightGBM 4.6.0 from a readable workspace runtime; the system temp package had an access error.
+B0 clean: 2,600,831 finite scores -> B_test_scores.parquet
+B2 clean: 2,600,831 finite scores -> B2_test_clean_scores.parquet
+clean: checked keys, hashes and predictions in 5.2s
+B0 noise_only: 2,600,831 finite scores -> B0_test_noise_only_scores.parquet
+B2 noise_only: 2,600,831 finite scores -> B2_test_noise_only_scores.parquet
+noise_only: checked keys, hashes and predictions in 9.0s
+B0 missing_only: 2,600,831 finite scores -> B0_test_missing_only_scores.parquet
+B2 missing_only: 2,600,831 finite scores -> B2_test_missing_only_scores.parquet
+missing_only: checked keys, hashes and predictions in 9.9s
+B0 outage_only: 2,600,831 finite scores -> B0_test_outage_only_scores.parquet
+B2 outage_only: 2,600,831 finite scores -> B2_test_outage_only_scores.parquet
+outage_only: checked keys, hashes and predictions in 8.2s
+B0 mixed: 2,600,831 finite scores -> B0_test_mixed_scores.parquet
+B2 mixed: 2,600,831 finite scores -> B2_test_mixed_scores.parquet
+mixed: checked keys, hashes and predictions in 9.1s
+Frozen 10 submissions before opening outcomes: <WORKSPACE>\B_robustness\test\B_score_audit.json

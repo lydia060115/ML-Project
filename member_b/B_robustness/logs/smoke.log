@@ -1,0 +1,63 @@
+2026-11-24 16:15:30,155 INFO Checked validation inputs (120,532 rows per view)
+2026-11-24 16:15:30,592 INFO Phase 1: replay the unchanged B0 LightGBM model
+2026-11-24 16:15:30,850 INFO B0 clean     coverages K5/K10/K20: 89.0909%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:15:31,083 INFO B0 corrupted coverages K5/K10/K20: 88.4848%/99.3939%/100.0000% in 0.2s
+2026-11-24 16:15:31,090 INFO Phases 2 and 3: train same-budget feature corruption controls and run A replay
+2026-11-24 16:15:31,143 INFO Checked train inputs (8 rows per view)
+2026-11-24 16:15:31,144 INFO Fitting B1 (8 rows, 8 corrupted-view rows, indicators=False)
+2026-11-24 16:15:31,158 ERROR Experiment failed
+Traceback (most recent call last):
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 308, in main
+    run(args.smoke, args.raw_data)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 255, in run
+    booster, attempt = train_candidate(name, fraction, mask, train, categories, models_dir)
+                       ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 148, in train_candidate
+    raise ValueError(f"{name} did not reach the common tree budget")
+ValueError: B1 did not reach the common tree budget
+Retry with 2022-07-01 through 2022-07-02 training. The first two May days contained only eight rows, insufficient for a 120-tree smoke fit.
+2026-11-24 16:16:03,130 INFO Checked validation inputs (120,532 rows per view)
+2026-11-24 16:16:03,573 INFO Phase 1: replay the unchanged B0 LightGBM model
+2026-11-24 16:16:03,918 INFO B0 clean     coverages K5/K10/K20: 89.0909%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:04,213 INFO B0 corrupted coverages K5/K10/K20: 88.4848%/99.3939%/100.0000% in 0.3s
+2026-11-24 16:16:04,214 INFO Phases 2 and 3: train same-budget feature corruption controls and run A replay
+2026-11-24 16:16:04,448 INFO Checked train inputs (166,127 rows per view)
+2026-11-24 16:16:04,454 INFO Fitting B1 (166,127 rows, 166,127 corrupted-view rows, indicators=False)
+2026-11-24 16:16:04,803 INFO B1 fit and saved in 0.3s
+2026-11-24 16:16:04,806 INFO Fitting B2_c50 (166,127 rows, 83,064 corrupted-view rows, indicators=False)
+2026-11-24 16:16:05,242 INFO B2_c50 fit and saved in 0.4s
+2026-11-24 16:16:05,542 INFO B1 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:05,861 INFO B1 corrupted coverages K5/K10/K20: 90.3030%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:06,123 INFO B2_c50 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:06,391 INFO B2_c50 corrupted coverages K5/K10/K20: 90.9091%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:06,589 INFO Checked train inputs (166,127 rows per view)
+2026-11-24 16:16:06,589 INFO Fitting B3 (166,127 rows, 83,064 corrupted-view rows, indicators=True)
+2026-11-24 16:16:06,926 INFO B3 fit and saved in 0.3s
+2026-11-24 16:16:07,174 INFO B3 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.2s
+2026-11-24 16:16:07,429 INFO B3 corrupted coverages K5/K10/K20: 90.9091%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:16:07,430 INFO Selection: B2=B2_c50. Deployment candidate B0 (B0)
+2026-11-24 16:16:07,431 INFO Smoke test passed
+2026-11-24 16:18:29,784 INFO Checked validation inputs (120,532 rows per view)
+2026-11-24 16:18:30,477 INFO Phase 1: replay the unchanged B0 LightGBM model
+2026-11-24 16:18:30,777 INFO B0 clean     coverages K5/K10/K20: 89.0909%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:18:31,060 INFO B0 corrupted coverages K5/K10/K20: 88.4848%/99.3939%/100.0000% in 0.3s
+2026-11-24 16:18:31,109 INFO Phases 2 and 3: train same-budget feature corruption controls and run A replay
+2026-11-24 16:18:31,410 INFO Loaded audited aligned training views (166,127 candidates, 7 matrix columns)
+2026-11-24 16:18:31,414 INFO Fitting B1 (166,127 rows, 166,127 corrupted-view rows, indicators=False)
+2026-11-24 16:18:31,887 INFO B1 fit and saved in 0.5s
+2026-11-24 16:18:31,890 INFO Fitting B2_c50 (166,127 rows, 83,064 corrupted-view rows, indicators=False)
+2026-11-24 16:18:32,181 INFO B2_c50 fit and saved in 0.3s
+2026-11-24 16:18:32,361 INFO Checked validation inputs (120,532 rows per view)
+2026-11-24 16:18:33,014 INFO B1 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:18:33,285 INFO B1 corrupted coverages K5/K10/K20: 90.3030%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:18:33,527 INFO B2_c50 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.2s
+2026-11-24 16:18:33,768 INFO B2_c50 corrupted coverages K5/K10/K20: 90.9091%/99.0909%/100.0000% in 0.2s
+2026-11-24 16:18:34,163 INFO Loaded audited aligned training views (166,127 candidates, 10 matrix columns)
+2026-11-24 16:18:34,163 INFO Fitting B3 (166,127 rows, 83,064 corrupted-view rows, indicators=True)
+2026-11-24 16:18:34,435 INFO B3 fit and saved in 0.3s
+2026-11-24 16:18:34,639 INFO Checked validation inputs (120,532 rows per view)
+2026-11-24 16:18:35,345 INFO B3 clean     coverages K5/K10/K20: 91.2121%/99.0909%/100.0000% in 0.2s
+2026-11-24 16:18:35,644 INFO B3 corrupted coverages K5/K10/K20: 90.9091%/99.0909%/100.0000% in 0.3s
+2026-11-24 16:18:35,647 INFO Selection: B2=B2_c50. Deployment candidate B0 (B0)
+2026-11-24 16:18:35,649 INFO Smoke test passed

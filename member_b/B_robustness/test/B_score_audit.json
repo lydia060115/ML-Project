@@ -1,0 +1,420 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "evaluation_split": "test",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "status": "scores_frozen",
+  "model_fit_performed": false,
+  "test_outcomes_read_during_scoring": false,
+  "score_columns": [
+    "region_id",
+    "snapshot",
+    "order_id",
+    "score"
+  ],
+  "score_formula": "predicted_pickup_eta_minutes - remaining",
+  "model_records": {
+    "B0": {
+      "variant": "B0_original",
+      "sha256": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "trees": 120
+    },
+    "B2": {
+      "variant": "B2_c75",
+      "sha256": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd",
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "trees": 120
+    }
+  },
+  "selected_validation_variant": "B2_c75",
+  "runtime": {
+    "python": "3.13.14",
+    "lightgbm": "4.6.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "pyarrow": "25.0.1"
+  },
+  "runs": [
+    {
+      "model": "B0",
+      "scenario": "clean",
+      "score_file": "submissions/B_test_scores.parquet",
+      "score_sha256": "08ef4f7261f8185c526ffb118bec4e3d94e1c29dd25915e3fd0f95ed4214c099",
+      "snapshot_sha256": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -2693.4062865583733,
+        "0.01": -402.2597237097077,
+        "0.05": -177.17618063506154,
+        "0.25": -109.09852336371137,
+        "0.5": -89.10913453752035,
+        "0.75": -67.90563498474626,
+        "0.95": -17.683000452104906,
+        "0.99": 31.296766052025426,
+        "1": 39371.73615379201
+      },
+      "negative_eta_predictions": 105,
+      "missing_feature_rows": {
+        "waiting": 0,
+        "courier_open_orders": 0
+      },
+      "corrupted_candidate_rows": 0
+    },
+    {
+      "model": "B2",
+      "scenario": "clean",
+      "score_file": "submissions/B2_test_clean_scores.parquet",
+      "score_sha256": "e849cbf939d7d75298acb8ca71f95a7c441563d6376610b42e5361ffeb054455",
+      "snapshot_sha256": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -3454.726890477392,
+        "0.01": -401.64707266231903,
+        "0.05": -181.9329232866005,
+        "0.25": -108.83018799628104,
+        "0.5": -88.7232180540268,
+        "0.75": -67.63345979805172,
+        "0.95": -16.636087541482162,
+        "0.99": 32.05878062561675,
+        "1": 36901.66768707782
+      },
+      "negative_eta_predictions": 111,
+      "missing_feature_rows": {
+        "waiting": 0,
+        "courier_open_orders": 0
+      },
+      "corrupted_candidate_rows": 0
+    },
+    {
+      "model": "B0",
+      "scenario": "noise_only",
+      "score_file": "submissions/B0_test_noise_only_scores.parquet",
+      "score_sha256": "c82d59b4796c3902a89359660f5a842117ef6d5297313b9f75b7828b28081a4a",
+      "snapshot_sha256": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -2693.4062865583733,
+        "0.01": -402.42887125085326,
+        "0.05": -177.1767128673539,
+        "0.25": -109.109640080769,
+        "0.5": -89.10210910171946,
+        "0.75": -67.868121596093,
+        "0.95": -17.541522447164212,
+        "0.99": 31.465959026459732,
+        "1": 39371.73615379201
+      },
+      "negative_eta_predictions": 107,
+      "missing_feature_rows": {
+        "waiting": 0,
+        "courier_open_orders": 0
+      },
+      "corrupted_candidate_rows": 833322
+    },
+    {
+      "model": "B2",
+      "scenario": "noise_only",
+      "score_file": "submissions/B2_test_noise_only_scores.parquet",
+      "score_sha256": "8b0546732bd8efd3d685bf265fa48c4c02fded638ff1e4ee9c3231a5fa321696",
+      "snapshot_sha256": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -3454.726890477392,
+        "0.01": -401.72657680563975,
+        "0.05": -181.9329232866005,
+        "0.25": -108.83322460324229,
+        "0.5": -88.6969923676057,
+        "0.75": -67.53645288488885,
+        "0.95": -16.500299037747958,
+        "0.99": 32.05878062561675,
+        "1": 36901.66768707782
+      },
+      "negative_eta_predictions": 116,
+      "missing_feature_rows": {
+        "waiting": 0,
+        "courier_open_orders": 0
+      },
+      "corrupted_candidate_rows": 833322
+    },
+    {
+      "model": "B0",
+      "scenario": "missing_only",
+      "score_file": "submissions/B0_test_missing_only_scores.parquet",
+      "score_sha256": "1b095be570ff363c3736f38c601987aab8cfc76b1523f4b0e78c9145dd5519d0",
+      "snapshot_sha256": "ae5333a1dc6f31308068a6da6dab20cb553b793bc47f64072e3698df5754f016",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -2612.5151048341404,
+        "0.01": -418.4920524067086,
+        "0.05": -182.35938965308105,
+        "0.25": -109.65946131577437,
+        "0.5": -89.22865556833216,
+        "0.75": -67.83707227682021,
+        "0.95": -16.73392874552041,
+        "0.99": 31.10115528805266,
+        "1": 39371.73615379201
+      },
+      "negative_eta_predictions": 104,
+      "missing_feature_rows": {
+        "waiting": 261024,
+        "courier_open_orders": 260634
+      },
+      "corrupted_candidate_rows": 495478
+    },
+    {
+      "model": "B2",
+      "scenario": "missing_only",
+      "score_file": "submissions/B2_test_missing_only_scores.parquet",
+      "score_sha256": "6c2051938a5a95e2ec7f86417f0ddd9dbbcd036a7ef4397e9e5dcea2b0b0447a",
+      "snapshot_sha256": "ae5333a1dc6f31308068a6da6dab20cb553b793bc47f64072e3698df5754f016",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -3425.8197227802543,
+        "0.01": -395.55788204919645,
+        "0.05": -183.6376352385562,
+        "0.25": -109.03438907949362,
+        "0.5": -88.75853169138847,
+        "0.75": -67.4415988827234,
+        "0.95": -17.09637905922483,
+        "0.99": 31.499903173638643,
+        "1": 36901.66768707782
+      },
+      "negative_eta_predictions": 122,
+      "missing_feature_rows": {
+        "waiting": 261024,
+        "courier_open_orders": 260634
+      },
+      "corrupted_candidate_rows": 495478
+    },
+    {
+      "model": "B0",
+      "scenario": "outage_only",
+      "score_file": "submissions/B0_test_outage_only_scores.parquet",
+      "score_sha256": "185c7a2de91ffe2bafa845c86e4416177e8adf1a9466430733ae00e6d0257fb0",
+      "snapshot_sha256": "2f64f59593ce1baf3cb98e3f015c078d35445fdf2d755e247e8765c0d7ec5564",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -2693.4062865583733,
+        "0.01": -403.1515307649361,
+        "0.05": -177.43315469323034,
+        "0.25": -109.13693906556546,
+        "0.5": -89.10913453752035,
+        "0.75": -67.90563498474626,
+        "0.95": -17.599398949302753,
+        "0.99": 31.2870358221373,
+        "1": 39371.73615379201
+      },
+      "negative_eta_predictions": 105,
+      "missing_feature_rows": {
+        "waiting": 14457,
+        "courier_open_orders": 14457
+      },
+      "corrupted_candidate_rows": 14457
+    },
+    {
+      "model": "B2",
+      "scenario": "outage_only",
+      "score_file": "submissions/B2_test_outage_only_scores.parquet",
+      "score_sha256": "c9e03c26655b76821a894a4d5195370bad8e45469d3993b75eb67aefc07603dd",
+      "snapshot_sha256": "2f64f59593ce1baf3cb98e3f015c078d35445fdf2d755e247e8765c0d7ec5564",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -3454.726890477392,
+        "0.01": -401.4508162192785,
+        "0.05": -182.00641987357483,
+        "0.25": -108.84630129583121,
+        "0.5": -88.73050209460484,
+        "0.75": -67.61054758130831,
+        "0.95": -16.72969775391858,
+        "0.99": 32.05878062561675,
+        "1": 36901.66768707782
+      },
+      "negative_eta_predictions": 117,
+      "missing_feature_rows": {
+        "waiting": 14457,
+        "courier_open_orders": 14457
+      },
+      "corrupted_candidate_rows": 14457
+    },
+    {
+      "model": "B0",
+      "scenario": "mixed",
+      "score_file": "submissions/B0_test_mixed_scores.parquet",
+      "score_sha256": "131ce5bb332003044118a7670e398d4ef8ffe9f03e5decffc3acb76e0c53d136",
+      "snapshot_sha256": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -2693.4062865583733,
+        "0.01": -419.0485398362932,
+        "0.05": -182.56600015650247,
+        "0.25": -109.6963423303265,
+        "0.5": -89.1900949996002,
+        "0.75": -67.83707227682021,
+        "0.95": -16.46651642097659,
+        "0.99": 32.156633768888895,
+        "1": 39371.73615379201
+      },
+      "negative_eta_predictions": 106,
+      "missing_feature_rows": {
+        "waiting": 274086,
+        "courier_open_orders": 274948
+      },
+      "corrupted_candidate_rows": 1183744
+    },
+    {
+      "model": "B2",
+      "scenario": "mixed",
+      "score_file": "submissions/B2_test_mixed_scores.parquet",
+      "score_sha256": "a82d59ab8f7ed41b26fdbb8efbf5dd1f551ac2a555ee204df5b35b39bec73456",
+      "snapshot_sha256": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "duplicate_candidate_keys": 0,
+      "missing_scores": 0,
+      "non_finite_scores": 0,
+      "score_quantiles_minutes": {
+        "0": -3454.726890477392,
+        "0.01": -395.58527608640065,
+        "0.05": -183.74722176260684,
+        "0.25": -109.04968549851026,
+        "0.5": -88.72293205621122,
+        "0.75": -67.36421370204701,
+        "0.95": -16.980752133126195,
+        "0.99": 32.05878062561675,
+        "1": 36901.66768707782
+      },
+      "negative_eta_predictions": 133,
+      "missing_feature_rows": {
+        "waiting": 274086,
+        "courier_open_orders": 274948
+      },
+      "corrupted_candidate_rows": 1183744
+    }
+  ],
+  "candidate_manifest_counts": {
+    "candidate_rows": 2600831,
+    "eligible_orders": 332319,
+    "eligible_orders_accepted_before_start": 560,
+    "region_rounds_with_candidates": 51372
+  },
+  "input_manifest_sha256": "0aa7596c85a898be813684bf1b30e1d633c6d3e77124e88f4fae2a40d8a92f6e",
+  "scoring_seconds": 41.4805325998459
+}
