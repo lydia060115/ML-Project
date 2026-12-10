@@ -1,0 +1,22 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "data_year": 2022,
+  "metric_note": "known_alert_precision excludes alerts with unknown outcome; confirmed_hit_share_all_alerts includes them in the denominator and is a conservative supplemental ratio, not standard precision",
+  "results": {
+    "10": {
+      "unknown_alerts": 560,
+      "unknown_alert_share": 0.00323075680478152,
+      "confirmed_hit_share_all_alerts": 0.03935177172395491
+    },
+    "5": {
+      "unknown_alerts": 559,
+      "unknown_alert_share": 0.00513579067288964,
+      "confirmed_hit_share_all_alerts": 0.05168865532321488
+    },
+    "20": {
+      "unknown_alerts": 560,
+      "unknown_alert_share": 0.0022958064635151256,
+      "confirmed_hit_share_all_alerts": 0.029447817548980623
+    }
+  }
+}

@@ -1,0 +1,385 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "split": "test",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "candidate_rows_per_scenario": 2600831,
+  "eligible_orders": 332319,
+  "known_late_orders": 8170,
+  "unknown_outcomes": 0,
+  "scenarios": [
+    "clean",
+    "noise_only",
+    "missing_only",
+    "outage_only",
+    "mixed"
+  ],
+  "budgets": [
+    5,
+    10,
+    20
+  ],
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "model_params_equal": true,
+  "original_model_sha256": "e00984011bb483336777ef94110bbba2c8b5a16d67cfe90d84c85c1f00c7622e",
+  "enhanced_model_sha256": "f27d4592a1f6e170cdd4e9edade2a881aa106879149bdd5159712dc508983f51",
+  "a_scorer_sha256": "1e476a8f82294b800dd3f5dc2aaea274e47cf98e11f004ce564c8333ec35e0fb",
+  "original_metrics_match_current_a_scorer": true,
+  "rows": [
+    {
+      "scenario": "clean",
+      "K": 5,
+      "Original C": {
+        "coverage": 0.7729498164014688,
+        "precision_known_alerts": 0.05621177999519329,
+        "alert_count": 112343,
+        "identified_late": 6315,
+        "median_lead_minutes": 91.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.7724602203182375,
+        "precision_known_alerts": 0.05623423953237634,
+        "alert_count": 112227,
+        "identified_late": 6311,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "clean",
+      "K": 10,
+      "Original C": {
+        "coverage": 0.9303549571603427,
+        "precision_known_alerts": 0.04311352111717394,
+        "alert_count": 176302,
+        "identified_late": 7601,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9320685434516524,
+        "precision_known_alerts": 0.04320150680501739,
+        "alert_count": 176267,
+        "identified_late": 7615,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "clean",
+      "K": 20,
+      "Original C": {
+        "coverage": 0.996328029375765,
+        "precision_known_alerts": 0.03272322343851129,
+        "alert_count": 248753,
+        "identified_late": 8140,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.996328029375765,
+        "precision_known_alerts": 0.03269929901379878,
+        "alert_count": 248935,
+        "identified_late": 8140,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "noise_only",
+      "K": 5,
+      "Original C": {
+        "coverage": 0.7643818849449204,
+        "precision_known_alerts": 0.0555674194294663,
+        "alert_count": 112386,
+        "identified_late": 6245,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.7692778457772338,
+        "precision_known_alerts": 0.055971644595641606,
+        "alert_count": 112289,
+        "identified_late": 6285,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "noise_only",
+      "K": 10,
+      "Original C": {
+        "coverage": 0.9298653610771114,
+        "precision_known_alerts": 0.04309914448453491,
+        "alert_count": 176268,
+        "identified_late": 7597,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9291309669522644,
+        "precision_known_alerts": 0.043066571354007106,
+        "alert_count": 176262,
+        "identified_late": 7591,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "noise_only",
+      "K": 20,
+      "Original C": {
+        "coverage": 0.9960832313341493,
+        "precision_known_alerts": 0.032735317779565565,
+        "alert_count": 248600,
+        "identified_late": 8138,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9958384332925336,
+        "precision_known_alerts": 0.03269531391278838,
+        "alert_count": 248843,
+        "identified_late": 8136,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "missing_only",
+      "K": 5,
+      "Original C": {
+        "coverage": 0.7673194614443084,
+        "precision_known_alerts": 0.05549948652572683,
+        "alert_count": 112956,
+        "identified_late": 6269,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.7747858017135862,
+        "precision_known_alerts": 0.05622968003268961,
+        "alert_count": 112574,
+        "identified_late": 6330,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "missing_only",
+      "K": 10,
+      "Original C": {
+        "coverage": 0.9302325581395349,
+        "precision_known_alerts": 0.043039006931545325,
+        "alert_count": 176584,
+        "identified_late": 7600,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9340269277845777,
+        "precision_known_alerts": 0.04322631078080392,
+        "alert_count": 176536,
+        "identified_late": 7631,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "missing_only",
+      "K": 20,
+      "Original C": {
+        "coverage": 0.9953488372093023,
+        "precision_known_alerts": 0.03287795293099754,
+        "alert_count": 247339,
+        "identified_late": 8132,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9957160342717258,
+        "precision_known_alerts": 0.0326954997970347,
+        "alert_count": 248811,
+        "identified_late": 8135,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "outage_only",
+      "K": 5,
+      "Original C": {
+        "coverage": 0.7714810281517748,
+        "precision_known_alerts": 0.05609248184536523,
+        "alert_count": 112368,
+        "identified_late": 6303,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.7719706242350062,
+        "precision_known_alerts": 0.056184579751458734,
+        "alert_count": 112255,
+        "identified_late": 6307,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "outage_only",
+      "K": 10,
+      "Original C": {
+        "coverage": 0.9299877600979192,
+        "precision_known_alerts": 0.04310701864869312,
+        "alert_count": 176259,
+        "identified_late": 7598,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9320685434516524,
+        "precision_known_alerts": 0.043193910310950774,
+        "alert_count": 176298,
+        "identified_late": 7615,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "outage_only",
+      "K": 20,
+      "Original C": {
+        "coverage": 0.996328029375765,
+        "precision_known_alerts": 0.032736778604464105,
+        "alert_count": 248650,
+        "identified_late": 8140,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.996328029375765,
+        "precision_known_alerts": 0.03270337158101115,
+        "alert_count": 248904,
+        "identified_late": 8140,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "mixed",
+      "K": 5,
+      "Original C": {
+        "coverage": 0.7611995104039168,
+        "precision_known_alerts": 0.05499792177012124,
+        "alert_count": 113077,
+        "identified_late": 6219,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.7673194614443084,
+        "precision_known_alerts": 0.05563345284157467,
+        "alert_count": 112684,
+        "identified_late": 6269,
+        "median_lead_minutes": 90.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "mixed",
+      "K": 10,
+      "Original C": {
+        "coverage": 0.9239902080783354,
+        "precision_known_alerts": 0.04276714594876327,
+        "alert_count": 176514,
+        "identified_late": 7549,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9304773561811506,
+        "precision_known_alerts": 0.043074970393748975,
+        "alert_count": 176483,
+        "identified_late": 7602,
+        "median_lead_minutes": 120.0,
+        "unknown_alert_count": 0
+      }
+    },
+    {
+      "scenario": "mixed",
+      "K": 20,
+      "Original C": {
+        "coverage": 0.9940024479804161,
+        "precision_known_alerts": 0.03282445524985146,
+        "alert_count": 247407,
+        "identified_late": 8121,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      },
+      "Enhanced C": {
+        "coverage": 0.9951040391676866,
+        "precision_known_alerts": 0.03269156533487744,
+        "alert_count": 248688,
+        "identified_late": 8130,
+        "median_lead_minutes": 180.0,
+        "unknown_alert_count": 0
+      }
+    }
+  ],
+  "clean_to_mixed_coverage_decline": {
+    "5": {
+      "Original C": {
+        "clean_coverage": 0.7729498164014688,
+        "mixed_coverage": 0.7611995104039168,
+        "decline_percentage_points": 1.1750305997552002,
+        "relative_decline_percent": 1.5201900237529669
+      },
+      "Enhanced C": {
+        "clean_coverage": 0.7724602203182375,
+        "mixed_coverage": 0.7673194614443084,
+        "decline_percentage_points": 0.5140758873929063,
+        "relative_decline_percent": 0.6655046743780771
+      }
+    },
+    "10": {
+      "Original C": {
+        "clean_coverage": 0.9303549571603427,
+        "mixed_coverage": 0.9239902080783354,
+        "decline_percentage_points": 0.6364749082007237,
+        "relative_decline_percent": 0.6841205104591387
+      },
+      "Enhanced C": {
+        "clean_coverage": 0.9320685434516524,
+        "mixed_coverage": 0.9304773561811506,
+        "decline_percentage_points": 0.15911872705017815,
+        "relative_decline_percent": 0.17071569271174727
+      }
+    },
+    "20": {
+      "Original C": {
+        "clean_coverage": 0.996328029375765,
+        "mixed_coverage": 0.9940024479804161,
+        "decline_percentage_points": 0.23255813953488857,
+        "relative_decline_percent": 0.2334152334152383
+      },
+      "Enhanced C": {
+        "clean_coverage": 0.996328029375765,
+        "mixed_coverage": 0.9951040391676866,
+        "decline_percentage_points": 0.1223990208078396,
+        "relative_decline_percent": 0.12285012285012893
+      }
+    }
+  },
+  "interpretation_limit": "Original C formal Test results were inspected before this Enhanced C Test comparison. Enhanced C was trained on corrupted Train data and evaluated on Validation before this run; no Test labels were used to train or tune it. This is not an independent blind test."
+}

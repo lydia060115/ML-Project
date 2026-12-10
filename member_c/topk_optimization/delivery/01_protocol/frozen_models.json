@@ -1,0 +1,676 @@
+{
+  "frozen_at_utc": "2026-11-26T06:18:18.034+00:00",
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "plan_sha256": "29c0f3eb1490bd02cc636bf54095da2454bf24635e4dd0f9e57f70b3c720178b",
+  "selection_sha256": "dfbdde4f48d2cec4acfc75c37b1cbf245d579505602397826fee2576c41e35d1",
+  "selected_model": "order_weighted",
+  "source_window": "window_2",
+  "training_cutoff_exclusive": "2022-08-20T00:00:00",
+  "training_labels_last_known": "2022-08-19 21:56:00",
+  "training_rows": 5453640,
+  "training_audit": {
+    "period": {
+      "id": "window_2",
+      "train_start_inclusive": "2022-05-03T00:00:00",
+      "train_cutoff_exclusive": "2022-08-20T00:00:00",
+      "validation_start_inclusive": "2022-08-20T00:00:00",
+      "validation_end_exclusive": "2022-09-25T00:00:00",
+      "mixed_training": "Use fingerprinted historical Mixed train Parquet, aligned to historical Clean before applying the common stable row order."
+    },
+    "train_rows": 5453640,
+    "train_orders": 714095,
+    "train_positive_rows": 202690,
+    "train_positive_orders": 20846,
+    "validation_rows": 2568244,
+    "candidate_orders": 323731,
+    "known_late": 7218,
+    "unknown": 560,
+    "carry_in": 566,
+    "open_at_end": 567,
+    "train_last_pickup": "2022-08-19 21:56:00",
+    "train_negative_rows": 5250950,
+    "validation_known_nonlate": 315953,
+    "train_dates": [
+      "2022-05-03 08:30:00",
+      "2022-08-19 19:30:00"
+    ],
+    "validation_dates": [
+      "2022-08-20 00:00:00",
+      "2022-09-24 23:30:00"
+    ],
+    "first_training_pickup": "2022-05-03 16:34:00",
+    "train_validation_order_overlap": 0,
+    "region_categories": [
+      0,
+      5,
+      6,
+      8,
+      12,
+      15,
+      17,
+      19,
+      20,
+      21,
+      23,
+      24,
+      26,
+      28,
+      30,
+      31,
+      35,
+      36,
+      39,
+      42,
+      43,
+      47,
+      49,
+      53,
+      54,
+      56,
+      59,
+      61,
+      62,
+      67
+    ],
+    "training_population": {
+      "orders_in_period": 742756,
+      "missing_required_fields": 0,
+      "invalid_time_order": 0,
+      "rows_with_duplicate_order_id": 0,
+      "completed_at_or_after_period_end": 573,
+      "clean_orders": 742183,
+      "late_orders": 21102,
+      "early_pickups": 188848,
+      "within_window": 532233
+    },
+    "validation_population": {
+      "missing_candidate_fields": 0,
+      "invalid_time_order": 0,
+      "rows_with_duplicate_order_id": 0,
+      "eligible_orders": 323731,
+      "eligible_late_orders": 7218,
+      "unknown_outcomes": 560,
+      "eligible_orders_accepted_before_start": 566,
+      "eligible_orders_without_pickup_observed_before_end": 567,
+      "region_rounds_with_candidates": 50677,
+      "candidate_rows": 2568244
+    },
+    "train_key_sha256": "0a479fea71f8836d784a04280ce85ffab681216ff994fd5f702964108c8ed982",
+    "validation_key_sha256": "720f8418e253bdc8c572b66e103de2e58cacc9285bf642a7f16737dc4de2d122",
+    "raw_duplicate_order_rows": 0,
+    "feature_allowlist": [
+      "remaining",
+      "waiting",
+      "clock_sin",
+      "clock_cos",
+      "window_minutes",
+      "region_id",
+      "courier_open_orders"
+    ]
+  },
+  "planned_models": [
+    "original",
+    "enhanced",
+    "order_weighted",
+    "lambdarank"
+  ],
+  "models": {
+    "original": {
+      "model": "original",
+      "configuration": {
+        "n_estimators": 240,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "objective": "binary"
+      },
+      "training_view": "clean",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "rows": 5453640,
+      "positive_rows": 202690,
+      "ordered_key_sha256": "96d30feb15894506079c368df41b26a75b9a7239e88186e2031599828b7f30c7",
+      "keyed_label_sha256": "ebb05e991700a7b86a6ca92b99a209a09cf33358dfb33a47315c09e145b7b9d4",
+      "missing_by_feature": {
+        "remaining": 0,
+        "waiting": 0,
+        "clock_sin": 0,
+        "clock_cos": 0,
+        "window_minutes": 0,
+        "region_id": 0,
+        "courier_open_orders": 0
+      },
+      "train_seconds": 14.929014899767935,
+      "trees": 240,
+      "tree_shortfall_note": null,
+      "model_bytes": 845131,
+      "model_sha256": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1",
+      "reload_score_sample_exact": true,
+      "weights": null,
+      "queries": null,
+      "recipe": {
+        "id": "original",
+        "view": "clean",
+        "objective": "binary",
+        "weight": "uniform"
+      },
+      "weight_rule": "uniform",
+      "training_file_sha256": "ccc46c2c28306656be59cde12cacf42486a9309b713a194233542fc2884dc1a4",
+      "file": "models/original.txt",
+      "source_model_sha256": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1"
+    },
+    "enhanced": {
+      "model": "enhanced",
+      "configuration": {
+        "n_estimators": 240,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "objective": "binary"
+      },
+      "training_view": "mixed",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "rows": 5453640,
+      "positive_rows": 202690,
+      "ordered_key_sha256": "96d30feb15894506079c368df41b26a75b9a7239e88186e2031599828b7f30c7",
+      "keyed_label_sha256": "ebb05e991700a7b86a6ca92b99a209a09cf33358dfb33a47315c09e145b7b9d4",
+      "missing_by_feature": {
+        "remaining": 0,
+        "waiting": 575219,
+        "clock_sin": 0,
+        "clock_cos": 0,
+        "window_minutes": 0,
+        "region_id": 0,
+        "courier_open_orders": 577591
+      },
+      "train_seconds": 15.50984640000388,
+      "trees": 240,
+      "tree_shortfall_note": null,
+      "model_bytes": 847433,
+      "model_sha256": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d",
+      "reload_score_sample_exact": true,
+      "weights": null,
+      "queries": null,
+      "recipe": {
+        "id": "enhanced",
+        "view": "mixed",
+        "objective": "binary",
+        "weight": "uniform"
+      },
+      "weight_rule": "uniform",
+      "training_file_sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+      "file": "models/enhanced.txt",
+      "source_model_sha256": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d"
+    },
+    "order_weighted": {
+      "model": "order_weighted",
+      "configuration": {
+        "n_estimators": 240,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "objective": "binary"
+      },
+      "training_view": "mixed",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "rows": 5453640,
+      "positive_rows": 202690,
+      "ordered_key_sha256": "96d30feb15894506079c368df41b26a75b9a7239e88186e2031599828b7f30c7",
+      "keyed_label_sha256": "ebb05e991700a7b86a6ca92b99a209a09cf33358dfb33a47315c09e145b7b9d4",
+      "missing_by_feature": {
+        "remaining": 0,
+        "waiting": 575219,
+        "clock_sin": 0,
+        "clock_cos": 0,
+        "window_minutes": 0,
+        "region_id": 0,
+        "courier_open_orders": 577591
+      },
+      "train_seconds": 15.805927900131792,
+      "trees": 240,
+      "tree_shortfall_note": null,
+      "model_bytes": 849437,
+      "model_sha256": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9",
+      "reload_score_sample_exact": true,
+      "weights": {
+        "orders": 714095,
+        "rows_before": 5453640,
+        "rows_after": 5453640,
+        "all_positive_and_finite": true,
+        "mean_weight": 1.0,
+        "total_weight": 5453640.0,
+        "target_per_order_total": 7.637135115075726,
+        "max_absolute_per_order_weight_error": 5.062616992290714e-14,
+        "snapshot_counts_per_order_quantiles": {
+          "0": 1.0,
+          "0.01": 1.0,
+          "0.1": 1.0,
+          "0.5": 4.0,
+          "0.9": 14.0,
+          "0.99": 64.0,
+          "1": 322.0
+        },
+        "sample_weight_quantiles": {
+          "0": 0.02371781091638424,
+          "0.01": 0.036716995745556376,
+          "0.1": 0.07792995015383393,
+          "0.5": 0.587471931928902,
+          "0.9": 2.545711705025242,
+          "0.99": 7.637135115075726,
+          "1": 7.637135115075726
+        }
+      },
+      "queries": null,
+      "recipe": {
+        "id": "order_weighted",
+        "view": "mixed",
+        "objective": "binary",
+        "weight": "N/(M*n_i) within the eligible current training window, mean one and equal total per order"
+      },
+      "weight_rule": "N/(M*n_i) within the eligible current training window, mean one and equal total per order",
+      "training_file_sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+      "file": "models/order_weighted.txt",
+      "source_model_sha256": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9"
+    },
+    "lambdarank": {
+      "model": "lambdarank",
+      "configuration": {
+        "n_estimators": 240,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "min_child_samples": 20,
+        "n_jobs": 4,
+        "random_state": 42,
+        "verbosity": -1,
+        "objective": "lambdarank",
+        "metric": "ndcg",
+        "label_gain": [
+          0,
+          1
+        ],
+        "lambdarank_truncation_level": 13,
+        "eval_at": [
+          10
+        ]
+      },
+      "training_view": "mixed",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "rows": 5453640,
+      "positive_rows": 202690,
+      "ordered_key_sha256": "96d30feb15894506079c368df41b26a75b9a7239e88186e2031599828b7f30c7",
+      "keyed_label_sha256": "ebb05e991700a7b86a6ca92b99a209a09cf33358dfb33a47315c09e145b7b9d4",
+      "missing_by_feature": {
+        "remaining": 0,
+        "waiting": 575219,
+        "clock_sin": 0,
+        "clock_cos": 0,
+        "window_minutes": 0,
+        "region_id": 0,
+        "courier_open_orders": 577591
+      },
+      "train_seconds": 28.07545239990577,
+      "trees": 240,
+      "tree_shortfall_note": null,
+      "model_bytes": 848670,
+      "model_sha256": "df80ec3ff8d4171f9fa69d12152e77046db817565a5fa328c1ab89a3f8767ecc",
+      "reload_score_sample_exact": true,
+      "weights": null,
+      "queries": {
+        "groups": 111042,
+        "rows": 5453640,
+        "size_sum_equals_rows": true,
+        "single_candidate": 4201,
+        "all_negative": 61186,
+        "all_positive": 1101,
+        "mixed_relevance": 48755,
+        "over_10_mixed_relevance": 43517,
+        "over_10_share": 0.391896759784586,
+        "size_quantiles": {
+          "0": 1.0,
+          "0.01": 1.0,
+          "0.1": 4.0,
+          "0.5": 23.0,
+          "0.9": 129.0,
+          "0.99": 353.0,
+          "1": 896.0
+        }
+      },
+      "recipe": {
+        "id": "lambdarank",
+        "view": "mixed",
+        "objective": "lambdarank",
+        "weight": "uniform",
+        "query_group": [
+          "region_id",
+          "snapshot"
+        ],
+        "group_policy": "Keep all training groups; confirm group sizes sum to rows and keys and labels stay aligned. Report single, all-negative, all-positive, mixed relevance, and >10 mixed relevance counts.",
+        "metric": "ndcg",
+        "eval_at": [
+          10
+        ],
+        "label_gain": [
+          0,
+          1
+        ],
+        "lambdarank_truncation_level": 13,
+        "validation_metric_policy": "Use only known 0/1 validation outcomes for auxiliary NDCG and report excluded rows and groups; leave all candidates eligible in business replay.",
+        "score": "unbounded finite raw priority score"
+      },
+      "weight_rule": "uniform",
+      "training_file_sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+      "file": "models/lambdarank.txt",
+      "source_model_sha256": "df80ec3ff8d4171f9fa69d12152e77046db817565a5fa328c1ab89a3f8767ecc"
+    }
+  },
+  "environments": {
+    "model": {
+      "python_version": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "lightgbm": "4.6.0",
+        "numpy": "2.5.5",
+        "pandas": "3.1.1",
+        "pyarrow": "25.0.1",
+        "scikit-learn": "1.9.1",
+        "joblib": "1.6.0",
+        "scipy": "1.18.1",
+        "threadpoolctl": "3.8.0"
+      }
+    },
+    "corruption": {
+      "python_version": "3.13.13 | packaged by Anaconda, Inc. | (main, Apr 14 2026, 06:12:50) [MSC v.1942 64 bit (AMD64)]",
+      "platform": "Windows-11-10.0.26200-SP0",
+      "packages": {
+        "numpy": "2.5.3",
+        "pandas": "3.0.6",
+        "pyarrow": "25.0.1"
+      }
+    }
+  },
+  "input_archive_sha256": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+  "test_experiment": {
+    "start_inclusive": "2022-09-25T00:00:00",
+    "end_exclusive": "2022-11-01T00:00:00",
+    "final_training_cutoff_exclusive": "2022-08-20T00:00:00",
+    "reuse": "A Window 2 artifact can become the final model if recipe, environment, inputs, code/config and model hashes all match the locked final fit.",
+    "scenarios": [
+      "clean",
+      "noise_only",
+      "missing_only",
+      "outage_only",
+      "mixed"
+    ],
+    "budgets": [
+      5,
+      10,
+      20
+    ],
+    "steps": [
+      "freeze model and selection, code, data and evaluator fingerprints",
+      "score all candidate views without outcomes",
+      "verify unique complete finite scores and matching keys across the views; write score-file hashes",
+      "read outcomes only after valid score seal; replay with A",
+      "publish Historical Test results, archived comparisons, and fixed paired analyses"
+    ],
+    "interpretation": "Previously viewed retrospective period; no tuning, model or seed selection, threshold or feature changes from its results."
+  },
+  "evaluation_rules": {
+    "primary_budget": 10,
+    "supplemental_budgets": [
+      5,
+      20
+    ],
+    "selection": "Use pinned A Grader, order rounds by time then region, sort by descending finite score and ascending order_id, globally deduplicate already alerted orders and backfill when possible. No score threshold.",
+    "metrics": [
+      "Hit Count",
+      "Alert Count",
+      "Coverage",
+      "Precision",
+      "Median Lead Time",
+      "Early Coverage@60min",
+      "Outage Window Hits"
+    ],
+    "early": "Number of first alerts of known late eligible orders with remaining >= 60 minutes divided by all known late eligible orders.",
+    "outage": "Count hits whose selected snapshot is marked as in outage. Also report the exposed known-late cohort size and its ever-hit count separately.",
+    "weekly": "Coverage by first eligibility; alerts and their lead time by alert issue week; retain terminal partial week."
+  },
+  "grader_sha256": {
+    "a_grader": "1e476a8f82294b800dd3f5dc2aaea274e47cf98e11f004ce564c8333ec35e0fb",
+    "a_helper": "b1af0bfd343ab79663862b025dbd87f93b5897e3eff102e30867af8b071b0a72"
+  },
+  "code_sha256": {
+    "historical_freeze.py": "5e719827ff3a53b220f4f3307aa3094aef46f519ee58329f1ad94965742c896f",
+    "run_historical.py": "7b106348258559be5bd769a68fea5fa69d5da9d3b1ca22fc2a8e9d806c3bcd96",
+    "historical_replay.py": "24ded113b8198d93fbe385ae010b584c96de780bccae024f4ae342601688ceb3",
+    "historical_timing.py": "fa4ce9a4b53f97b6d7f9ba8faa4c00ea8251af23ba3ac540ca3a9dc592fd36ae",
+    "validate_optimization.py": "656e3bf8420540722ef4add39ce1c23d23900bba8d2a7c79684e6b6b63ef7664",
+    "run_paired.py": "8a9de82db6665c69a3272e37864a93cc10edc9d90d177f5a35b7f40358acd29e",
+    "fit_optimization.py": "925e0ef45357f77cacbd05dc41a53d820a8e6ee27bb61ea66fa89e997beaff5a",
+    "audit_support.py": "f4790cc8d676484b185537bcd0ee83a4df08e6ae2b1d1aaa48c816aefbd8f7d9",
+    "optimization_support.py": "41388c1a3a9f68c5323910d1071ae0ec7ed25f2731cf7051f0a54073890329e0"
+  },
+  "c_historical_source_revision": "d3ce5b8edf3ed5e870052e7c5a128237c92fffaa",
+  "selection_rule": {
+    "budget": 10,
+    "severity": "moderate",
+    "scenarios": [
+      "noise_only",
+      "mixed_corruption"
+    ],
+    "seeds": {
+      "window_1": [
+        20261127,
+        20261128
+      ],
+      "window_2": [
+        20261124,
+        20261125,
+        20261126
+      ]
+    },
+    "comparison": "Within each window and scenario compute the arithmetic mean for each model across those exact paired seeds. Subtract the greater of the two baseline means. Compute from unrounded integer hits and denominators.",
+    "constraints": {
+      "clean_coverage_min_delta_vs_original_pp": -1,
+      "clean_scope": "each window",
+      "mixed_early_coverage_min_delta_vs_enhanced_pp": 0,
+      "mixed_scope": "mean across the fixed seeds in each window",
+      "early_lead_minutes_inclusive": 60
+    },
+    "ranking": [
+      "constraints pass first",
+      "maximize minimum of four Coverage differences",
+      "maximize mean of four differences",
+      "minimize mean alerts across four cells after averaging seeds within cell",
+      "fixed model order"
+    ],
+    "final_tie_order": [
+      "original",
+      "enhanced",
+      "order_weighted",
+      "lambdarank"
+    ],
+    "new_candidate_gate": {
+      "minimum_delta_pp_gte": 0,
+      "mean_delta_pp_gt": 0,
+      "note": "C's additional conservative criterion, fixed before viewing results."
+    },
+    "fallback": "If no new candidate clears guardrails and gate, choose the highest-ranked feasible baseline; if neither baseline is feasible, retain Original and explicitly report the violated guardrails.",
+    "report": "Publish all four ranks, cell differences, guardrails and exclusion reasons, including unsuccessful or degraded candidates."
+  },
+  "core_comparison": [
+    "enhanced",
+    "order_weighted"
+  ],
+  "analysis_timing": "The current pipeline scores and seals all models and scenarios before opening the outcome members.",
+  "model_file_base": "delivery",
+  "original_local_freeze_sha256": "6342d7001f94a2b1633af2a5cd124afd9c294dd4aeeab7478ecf89417d9d914b"
+}

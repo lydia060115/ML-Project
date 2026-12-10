@@ -1,0 +1,144 @@
+{
+  "candidate_rows": 2568244,
+  "known_late_orders": 7218,
+  "ordered_key_sha256": "720f8418e253bdc8c572b66e103de2e58cacc9285bf642a7f16737dc4de2d122",
+  "clean_and_mixed_outcomes_identical": true,
+  "models": {
+    "original": {
+      "score_comparison": {
+        "archived_key_order_equal": true,
+        "complete_unique_finite_keys": true,
+        "score_rows_changed": 0,
+        "float64_bit_patterns_changed": 0,
+        "max_absolute_error": 0.0,
+        "round_rank_positions_changed": 0,
+        "parquet_bytes_equal": true
+      },
+      "budgets": {
+        "5": {
+          "identified_late": 5567,
+          "alerts": 109974,
+          "known_late_coverage": 0.7712662787475755,
+          "known_alert_precision": 0.050878748274948135,
+          "median_lead_minutes": 101.0,
+          "alerts_with_unknown_outcome": 557,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 109974,
+          "picked_hit_count": 5567,
+          "early_hit_count": 4376,
+          "early_coverage_60min": 0.6062621224715988,
+          "archive_early_hit_count_reconstructed": 4376,
+          "archive_early_coverage_60min_reconstructed": 0.6062621224715988
+        },
+        "10": {
+          "identified_late": 6757,
+          "alerts": 173581,
+          "known_late_coverage": 0.9361318924909947,
+          "known_alert_precision": 0.03905306292299779,
+          "median_lead_minutes": 150.0,
+          "alerts_with_unknown_outcome": 560,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 173581,
+          "picked_hit_count": 6757,
+          "early_hit_count": 5903,
+          "early_coverage_60min": 0.8178165696868939,
+          "archive_early_hit_count_reconstructed": 5903,
+          "archive_early_coverage_60min_reconstructed": 0.8178165696868939
+        },
+        "20": {
+          "identified_late": 7165,
+          "alerts": 242258,
+          "known_late_coverage": 0.9926572457744528,
+          "known_alert_precision": 0.02964443230808695,
+          "median_lead_minutes": 180.0,
+          "alerts_with_unknown_outcome": 560,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 242258,
+          "picked_hit_count": 7165,
+          "early_hit_count": 6823,
+          "early_coverage_60min": 0.9452756996397894,
+          "archive_early_hit_count_reconstructed": 6823,
+          "archive_early_coverage_60min_reconstructed": 0.9452756996397894
+        }
+      },
+      "complete_grader_json_matches_archive": true
+    },
+    "enhanced": {
+      "score_comparison": {
+        "archived_key_order_equal": true,
+        "complete_unique_finite_keys": true,
+        "score_rows_changed": 0,
+        "float64_bit_patterns_changed": 0,
+        "max_absolute_error": 0.0,
+        "round_rank_positions_changed": 0,
+        "parquet_bytes_equal": true
+      },
+      "budgets": {
+        "5": {
+          "identified_late": 5614,
+          "alerts": 109221,
+          "known_late_coverage": 0.7777777777777778,
+          "known_alert_precision": 0.051664795420662234,
+          "median_lead_minutes": 96.5,
+          "alerts_with_unknown_outcome": 559,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 109221,
+          "picked_hit_count": 5614,
+          "early_hit_count": 4480,
+          "early_coverage_60min": 0.6206705458575783,
+          "archive_early_hit_count_reconstructed": 4480,
+          "archive_early_coverage_60min_reconstructed": 0.6206705458575783
+        },
+        "10": {
+          "identified_late": 6813,
+          "alerts": 173562,
+          "known_late_coverage": 0.9438902743142145,
+          "known_alert_precision": 0.03938104761794661,
+          "median_lead_minutes": 150.0,
+          "alerts_with_unknown_outcome": 560,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 173562,
+          "picked_hit_count": 6813,
+          "early_hit_count": 6042,
+          "early_coverage_60min": 0.8370739817123857,
+          "archive_early_hit_count_reconstructed": 6042,
+          "archive_early_coverage_60min_reconstructed": 0.8370739817123857
+        },
+        "20": {
+          "identified_late": 7174,
+          "alerts": 243767,
+          "known_late_coverage": 0.9939041285674702,
+          "known_alert_precision": 0.029497506239540804,
+          "median_lead_minutes": 180.0,
+          "alerts_with_unknown_outcome": 560,
+          "archive_metric_differences": {},
+          "ordered_alert_keys_equal": true,
+          "new_alert_events": 0,
+          "lost_alert_events": 0,
+          "picked_alert_count": 243767,
+          "picked_hit_count": 7174,
+          "early_hit_count": 6914,
+          "early_coverage_60min": 0.9578830701025215,
+          "archive_early_hit_count_reconstructed": 6914,
+          "archive_early_coverage_60min_reconstructed": 0.9578830701025215
+        }
+      },
+      "complete_grader_json_matches_archive": true
+    }
+  }
+}
