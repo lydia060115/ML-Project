@@ -1,0 +1,278 @@
+{
+  "github": {
+    "a": "73988716833ef63857978f8673b08a6a472d61fd",
+    "b": "b825d8fa185d1a02f9b2ccfbe24f3fb1933be6ac",
+    "c": "4e84430bd289299ada6aa99ad9bad308ab68a109",
+    "d": "065f4557ba0a03b292f318df79f3441dbbd49dbd"
+  },
+  "inputs": {
+    "raw_shanghai": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+    "clean_train": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+    "clean_validation": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+    "clean_outcomes": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "mixed_validation": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4",
+    "mixed_outcomes": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "mixed_flags": "5c3bfafca1236b280ae2429e542b170e439cf8845f2507fcf0561f0d58144b2a"
+  },
+  "windows": [
+    {
+      "period": {
+        "id": "window_1",
+        "train_start_inclusive": "2022-05-03T00:00:00",
+        "train_cutoff_exclusive": "2022-07-16T00:00:00",
+        "validation_start_inclusive": "2022-07-16T00:00:00",
+        "validation_end_exclusive": "2022-08-20T00:00:00",
+        "mixed_training": "Build the eligible clean training pool before generating Mixed inside that pool. Use the original Moderate parameters, seed 20261124 and training stream SeedSequence([seed,0]). B early fitting uses a projection of the full pre-shared-window disturbance table. This is a difference in simulation scope, without evidence of label leakage."
+      },
+      "train_rows": 3216535,
+      "train_orders": 430426,
+      "train_positive_rows": 157350,
+      "train_positive_orders": 16830,
+      "validation_rows": 2237927,
+      "candidate_orders": 284225,
+      "known_late": 4006,
+      "unknown": 566,
+      "carry_in": 549,
+      "open_at_end": 573,
+      "train_last_pickup": "2022-07-15 23:32:00",
+      "train_negative_rows": 3059185,
+      "validation_known_nonlate": 279653,
+      "train_dates": [
+        "2022-05-03 08:30:00",
+        "2022-07-15 23:30:00"
+      ],
+      "validation_dates": [
+        "2022-07-16 00:00:00",
+        "2022-08-19 23:30:00"
+      ],
+      "first_training_pickup": "2022-05-03 16:34:00",
+      "train_validation_order_overlap": 0,
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "training_population": {
+        "orders_in_period": 447848,
+        "missing_required_fields": 0,
+        "invalid_time_order": 0,
+        "rows_with_duplicate_order_id": 0,
+        "completed_at_or_after_period_end": 566,
+        "clean_orders": 447282,
+        "late_orders": 17083,
+        "early_pickups": 109085,
+        "within_window": 321114
+      },
+      "validation_population": {
+        "missing_candidate_fields": 0,
+        "invalid_time_order": 0,
+        "rows_with_duplicate_order_id": 0,
+        "eligible_orders": 284225,
+        "eligible_late_orders": 4006,
+        "unknown_outcomes": 566,
+        "eligible_orders_accepted_before_start": 549,
+        "eligible_orders_without_pickup_observed_before_end": 573,
+        "region_rounds_with_candidates": 49736,
+        "candidate_rows": 2237927
+      },
+      "train_key_sha256": "b4d5e2b31021553ac77e992cef6dc4504dcd55307155bb5734335a450720f170",
+      "validation_key_sha256": "5e3241f51581fe2a3eb0c646517929845d57f1f4cdc0278d3497e8d3cb6beb32",
+      "raw_duplicate_order_rows": 0,
+      "feature_allowlist": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ]
+    },
+    {
+      "period": {
+        "id": "window_2",
+        "train_start_inclusive": "2022-05-03T00:00:00",
+        "train_cutoff_exclusive": "2022-08-20T00:00:00",
+        "validation_start_inclusive": "2022-08-20T00:00:00",
+        "validation_end_exclusive": "2022-09-25T00:00:00",
+        "mixed_training": "Use fingerprinted historical Mixed train Parquet, aligned to historical Clean before applying the common stable row order."
+      },
+      "train_rows": 5453640,
+      "train_orders": 714095,
+      "train_positive_rows": 202690,
+      "train_positive_orders": 20846,
+      "validation_rows": 2568244,
+      "candidate_orders": 323731,
+      "known_late": 7218,
+      "unknown": 560,
+      "carry_in": 566,
+      "open_at_end": 567,
+      "train_last_pickup": "2022-08-19 21:56:00",
+      "train_negative_rows": 5250950,
+      "validation_known_nonlate": 315953,
+      "train_dates": [
+        "2022-05-03 08:30:00",
+        "2022-08-19 19:30:00"
+      ],
+      "validation_dates": [
+        "2022-08-20 00:00:00",
+        "2022-09-24 23:30:00"
+      ],
+      "first_training_pickup": "2022-05-03 16:34:00",
+      "train_validation_order_overlap": 0,
+      "region_categories": [
+        0,
+        5,
+        6,
+        8,
+        12,
+        15,
+        17,
+        19,
+        20,
+        21,
+        23,
+        24,
+        26,
+        28,
+        30,
+        31,
+        35,
+        36,
+        39,
+        42,
+        43,
+        47,
+        49,
+        53,
+        54,
+        56,
+        59,
+        61,
+        62,
+        67
+      ],
+      "training_population": {
+        "orders_in_period": 742756,
+        "missing_required_fields": 0,
+        "invalid_time_order": 0,
+        "rows_with_duplicate_order_id": 0,
+        "completed_at_or_after_period_end": 573,
+        "clean_orders": 742183,
+        "late_orders": 21102,
+        "early_pickups": 188848,
+        "within_window": 532233
+      },
+      "validation_population": {
+        "missing_candidate_fields": 0,
+        "invalid_time_order": 0,
+        "rows_with_duplicate_order_id": 0,
+        "eligible_orders": 323731,
+        "eligible_late_orders": 7218,
+        "unknown_outcomes": 560,
+        "eligible_orders_accepted_before_start": 566,
+        "eligible_orders_without_pickup_observed_before_end": 567,
+        "region_rounds_with_candidates": 50677,
+        "candidate_rows": 2568244
+      },
+      "train_key_sha256": "0a479fea71f8836d784a04280ce85ffab681216ff994fd5f702964108c8ed982",
+      "validation_key_sha256": "720f8418e253bdc8c572b66e103de2e58cacc9285bf642a7f16737dc4de2d122",
+      "raw_duplicate_order_rows": 0,
+      "feature_allowlist": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ]
+    }
+  ],
+  "historical_archive": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+  "models": {
+    "w1/edge_mean": {
+      "sha256": "bd3d58cb94a581ecfe5b0a607b39360e0734dc064ac564a1d555f8009e132e5a",
+      "bytes": 358195
+    },
+    "w2/edge_mean": {
+      "sha256": "6ba04e5d3a038533ec1d841766e32a6fdefbcc038cad81774e3b7a5dd800f082",
+      "bytes": 359000
+    },
+    "w1/edge_schedule_median": {
+      "sha256": "11bdd6c738143aefe7263b13ed162243613505f4eaf1db32e05bb72cf804b271",
+      "bytes": 369629
+    },
+    "w2/edge_schedule_median": {
+      "sha256": "83a080b870273b0fd7ff95086a241f9404263b2375f33ae7ce94e0cdc7529691",
+      "bytes": 375597
+    },
+    "w1/B0": {
+      "sha256": "463678c006ba3513814ef81a88684516805260c32efe86c45cfec1f0457cec85",
+      "bytes": 357434
+    },
+    "w1/B2": {
+      "sha256": "0b8b3ef565ed4ec4133c5da4ba03f00d81c6b74d05709897be6971c7cb076f0a",
+      "bytes": 357167
+    },
+    "w2/B0": {
+      "sha256": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+      "bytes": 358822
+    },
+    "w2/B2": {
+      "sha256": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd",
+      "bytes": 358426
+    },
+    "w2/original": {
+      "sha256": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1",
+      "bytes": 845131
+    },
+    "w2/enhanced": {
+      "sha256": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d",
+      "bytes": 847433
+    },
+    "w2/order_weighted": {
+      "sha256": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9",
+      "bytes": 849437
+    },
+    "w2/without_workload": {
+      "sha256": "8eda6fc6ac98e0a5174f65d789eb34bbf9e20e00d4c4b649e7751d3a708ff2b3",
+      "bytes": 846578
+    },
+    "w1/order_weighted": {
+      "sha256": "d282d8a5b69a6689bfd2aadd1b6b34636a87cf46b3de803cfa02553d43c704da",
+      "bytes": 846403
+    }
+  },
+  "w1_c_release_hash": "d282d8a5b69a6689bfd2aadd1b6b34636a87cf46b3de803cfa02553d43c704da",
+  "w1_c_refit_hash": "d282d8a5b69a6689bfd2aadd1b6b34636a87cf46b3de803cfa02553d43c704da",
+  "training_rows": 3216535,
+  "preparation_seconds": 30.342070299666375
+}

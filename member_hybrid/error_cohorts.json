@@ -1,0 +1,6 @@
+{
+  "workload_row_q75": 18.0,
+  "candidate_count_row_q75": 215.0,
+  "alpha": 0.9,
+  "known_late": 8170
+}
