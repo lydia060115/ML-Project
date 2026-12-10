@@ -1,0 +1,6 @@
+numpy>=2.0
+pandas>=2.2
+pyarrow>=26.0
+scikit-learn>=1.6
+threadpoolctl>=3.5
+lightgbm>=4.6

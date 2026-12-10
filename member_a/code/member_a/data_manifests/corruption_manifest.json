@@ -1,0 +1,109 @@
+{
+  "dataset": "lade-p-sh-feature-corruption-v1",
+  "status": "simulated feature errors; rates are experimental assumptions",
+  "config": {
+    "bundle": "<group-provided path>",
+    "raw": "<group-provided path>",
+    "out": "<group-provided path>",
+    "seed": 20261124,
+    "noise_rate": 0.2,
+    "missing_rate": 0.1,
+    "outage_rate": 0.1,
+    "outage_minutes": 60,
+    "waiting_noise_minutes": 5.0,
+    "workload_noise_fraction": 0.2
+  },
+  "noise_definition": {
+    "waiting": "Per-order Gaussian offset, std 5 minutes by default, clipped at zero.",
+    "courier_open_orders": "Shared courier/round rounded Gaussian count error, std max(1, 0.2 * count), clipped at one."
+  },
+  "outage_definition": "Uniformly select eligible courier-days; one contiguous active block per selected day; set both affected features to NaN for all of that courier's candidates in the block.",
+  "inputs_used_for_corruption": "order ID, courier ID, snapshot time, waiting and workload; no outcome labels",
+  "splits": {
+    "train": {
+      "rows": 5453640,
+      "unique_orders": 714095,
+      "affected_rows": 2480812,
+      "affected_fraction": 0.4548910452468443,
+      "eligible_courier_days_for_outage": 49191,
+      "outage_windows": 4919,
+      "outage_rows": 32478,
+      "features": {
+        "waiting": {
+          "visible_noisy_rows": 974687,
+          "random_missing_rows_before_overlap": 545927,
+          "final_missing_rows": 575219,
+          "final_missing_fraction": 0.10547432540468385
+        },
+        "courier_open_orders": {
+          "visible_noisy_rows": 747859,
+          "random_missing_rows_before_overlap": 548543,
+          "final_missing_rows": 577591,
+          "final_missing_fraction": 0.10590926427120236
+        }
+      },
+      "protected_columns_verified_equal": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "remaining",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "late",
+        "pickup_eta_target"
+      ],
+      "source_sha256": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+      "output_sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f"
+    },
+    "validation": {
+      "rows": 2568244,
+      "unique_orders": 323731,
+      "affected_rows": 1162748,
+      "affected_fraction": 0.4527404716997295,
+      "eligible_courier_days_for_outage": 18213,
+      "outage_windows": 1821,
+      "outage_rows": 13552,
+      "features": {
+        "waiting": {
+          "visible_noisy_rows": 454689,
+          "random_missing_rows_before_overlap": 256956,
+          "final_missing_rows": 269117,
+          "final_missing_fraction": 0.10478638322526987
+        },
+        "courier_open_orders": {
+          "visible_noisy_rows": 355805,
+          "random_missing_rows_before_overlap": 253199,
+          "final_missing_rows": 265385,
+          "final_missing_fraction": 0.10333325026749794
+        }
+      },
+      "protected_columns_verified_equal": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "remaining",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes"
+      ],
+      "source_sha256": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+      "output_sha256": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4"
+    }
+  },
+  "validation_outcomes_sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+  "periods": {
+    "training_period": {
+      "start_inclusive": "2022-05-03",
+      "end_exclusive": "2022-08-20"
+    },
+    "validation_period": {
+      "start_inclusive": "2022-08-20",
+      "end_exclusive": "2022-09-25"
+    },
+    "reserved_test_period": {
+      "start_inclusive": "2022-09-25",
+      "end_exclusive": "2022-11-01"
+    }
+  }
+}
