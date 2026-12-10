@@ -1,0 +1,35 @@
+{
+  "development_start": "2022-06-03",
+  "development_end_exclusive": "2022-06-17",
+  "hours": "08:00 inclusive to 19:00 exclusive, every 30 minutes",
+  "assumptions": {
+    "fresh_position_minutes": 30,
+    "activity_within_minutes": 60,
+    "straight_line_radius_km": [
+      2,
+      5
+    ],
+    "probe_orders_per_region_round": 5
+  },
+  "source_gps": {
+    "orders_accepted_before_development_end": 130476,
+    "accept_gps_missing_fraction": 0.4532634354210736,
+    "pickup_gps_missing_fraction": 0.32608295778533986,
+    "gps_records_later_than_parent_event": 0
+  },
+  "courier_state_rows": 135135,
+  "distinct_couriers": 1934,
+  "region_rounds": 8536,
+  "courier_position_fresh_fraction": {
+    "15": 0.2561586561586562,
+    "30": 0.3133015133015133,
+    "60": 0.3744995744995745
+  },
+  "region_round_fraction_with_2_recent_couriers": 0.7628865979381443,
+  "order_round_probes": 41010,
+  "probe_fraction_with_another_recent_courier": 0.8548158985613266,
+  "probe_fraction_with_lighter_receiver_within_2km": 0.5570348695440136,
+  "probe_fraction_with_lighter_receiver_within_5km": 0.6403316264325775,
+  "candidate_pair_rows": 58202,
+  "interpretation": "Observed sampled couriers, event-based locations and geometric feasibility only. No shift roster, reassignment labels or verified reassignment travel times. Probes use deadline order, not a learned risk model."
+}
