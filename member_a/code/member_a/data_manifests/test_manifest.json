@@ -1,0 +1,30 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "training_period": {
+    "start_inclusive": "2022-05-03",
+    "end_exclusive": "2022-08-20"
+  },
+  "validation_period": {
+    "start_inclusive": "2022-08-20",
+    "end_exclusive": "2022-09-25"
+  },
+  "model_scores_computed": false,
+  "test": {
+    "missing_candidate_fields": 0,
+    "invalid_time_order": 0,
+    "rows_with_duplicate_order_id": 0,
+    "eligible_orders": 332319,
+    "eligible_late_orders": 8170,
+    "unknown_outcomes": 0,
+    "eligible_orders_accepted_before_start": 560,
+    "eligible_orders_without_pickup_observed_before_end": 0,
+    "region_rounds_with_candidates": 51372,
+    "candidate_rows": 2600831
+  },
+  "replay_rule": "Reset alert history at test start; include pending carry-in orders; one alert per order per strategy within test.",
+  "outcome_rule": "At cutoff, completed orders have known outcomes; uncompleted orders past deadline are late; other outcomes are unknown."
+}
