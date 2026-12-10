@@ -1,0 +1,90 @@
+{
+  "label": "test_mixed",
+  "split": "test",
+  "k": 20,
+  "n_known_late_orders": 8170,
+  "alerts_with": 247407,
+  "alerts_without": 251692,
+  "hits_with": 8121,
+  "hits_without": 8110,
+  "net_hits": 11,
+  "disposition": {
+    "both_hit": 8076,
+    "with_only": 45,
+    "without_only": 34,
+    "neither": 15,
+    "new_minus_lost": 11,
+    "identity_holds": true,
+    "note": "new hits minus lost hits equals the total hit difference, checked per quota"
+  },
+  "coverage_with_pct": 99.4002,
+  "coverage_without_pct": 99.2656,
+  "gap_pp": 0.1346,
+  "ci95_pp": [
+    -0.0803,
+    0.3043
+  ],
+  "bootstrap": {
+    "reps": 5000,
+    "blocks": 6,
+    "block_days": 7,
+    "seed": 20261126,
+    "anchor": "2022-09-25 (start of the split window)",
+    "resampling": "whole seven-day blocks, with replacement, block count fixed"
+  },
+  "weekly": [
+    {
+      "week_start": "2022-09-25",
+      "n": 1512,
+      "hits_with": 1503,
+      "hits_without": 1496,
+      "gap_pp": 0.463
+    },
+    {
+      "week_start": "2022-10-02",
+      "n": 1327,
+      "hits_with": 1323,
+      "hits_without": 1326,
+      "gap_pp": -0.2261
+    },
+    {
+      "week_start": "2022-10-09",
+      "n": 2233,
+      "hits_with": 2207,
+      "hits_without": 2203,
+      "gap_pp": 0.1791
+    },
+    {
+      "week_start": "2022-10-16",
+      "n": 1841,
+      "hits_with": 1834,
+      "hits_without": 1830,
+      "gap_pp": 0.2173
+    },
+    {
+      "week_start": "2022-10-23",
+      "n": 1092,
+      "hits_with": 1089,
+      "hits_without": 1090,
+      "gap_pp": -0.0916
+    },
+    {
+      "week_start": "2022-10-30",
+      "n": 165,
+      "hits_with": 165,
+      "hits_without": 165,
+      "gap_pp": 0.0
+    }
+  ],
+  "worst_week": {
+    "week_start": "2022-10-02",
+    "n": 1327,
+    "gap_pp": -0.2261
+  },
+  "input_sha256": {
+    "snapshots": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+    "outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+    "with_scores": "b4aa404ef22eb17d2e998261f787d7b8e06f2c6fd933e518470b5b826c802b5b",
+    "without_scores": "6af64c759badb8f33d85b6be980c1c2a07be72dbe4d95251b53e5c697e33a65c"
+  }
+}

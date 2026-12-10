@@ -1,0 +1,977 @@
+{
+  "label": "validation",
+  "cells": [
+    {
+      "tag": "noise_only_low_s20261124",
+      "corruption_class": "noise_only",
+      "level": "low",
+      "seed": 20261124,
+      "noise_rate": 0.1,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.2341,
+        "hits": 6874,
+        "alerts": 172338,
+        "precision_pct": 4.0017
+      },
+      "without_model": {
+        "coverage_pct": 91.8814,
+        "hits": 6632,
+        "alerts": 172648,
+        "precision_pct": 3.8538
+      },
+      "net_hits": 242,
+      "gap_pp": 3.3527,
+      "rows_affected": 432882,
+      "rows_total": 2568244,
+      "affected_fraction": 0.16855174196844225
+    },
+    {
+      "tag": "noise_only_low_s20261125",
+      "corruption_class": "noise_only",
+      "level": "low",
+      "seed": 20261125,
+      "noise_rate": 0.1,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.0956,
+        "hits": 6864,
+        "alerts": 172347,
+        "precision_pct": 3.9956
+      },
+      "without_model": {
+        "coverage_pct": 91.8398,
+        "hits": 6629,
+        "alerts": 172648,
+        "precision_pct": 3.8521
+      },
+      "net_hits": 235,
+      "gap_pp": 3.2558,
+      "rows_affected": 431908,
+      "rows_total": 2568244,
+      "affected_fraction": 0.16817249451376115
+    },
+    {
+      "tag": "noise_only_low_s20261126",
+      "corruption_class": "noise_only",
+      "level": "low",
+      "seed": 20261126,
+      "noise_rate": 0.1,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.0956,
+        "hits": 6864,
+        "alerts": 172385,
+        "precision_pct": 3.9948
+      },
+      "without_model": {
+        "coverage_pct": 92.0338,
+        "hits": 6643,
+        "alerts": 172640,
+        "precision_pct": 3.8604
+      },
+      "net_hits": 221,
+      "gap_pp": 3.0618,
+      "rows_affected": 435282,
+      "rows_total": 2568244,
+      "affected_fraction": 0.1694862326165271
+    },
+    {
+      "tag": "noise_only_middle_s20261124",
+      "corruption_class": "noise_only",
+      "level": "middle",
+      "seed": 20261124,
+      "noise_rate": 0.2,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.9155,
+        "hits": 6851,
+        "alerts": 172373,
+        "precision_pct": 3.9875
+      },
+      "without_model": {
+        "coverage_pct": 91.7567,
+        "hits": 6623,
+        "alerts": 172663,
+        "precision_pct": 3.8483
+      },
+      "net_hits": 228,
+      "gap_pp": 3.1588,
+      "rows_affected": 831510,
+      "rows_total": 2568244,
+      "affected_fraction": 0.32376596616209363
+    },
+    {
+      "tag": "noise_only_middle_s20261125",
+      "corruption_class": "noise_only",
+      "level": "middle",
+      "seed": 20261125,
+      "noise_rate": 0.2,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.1372,
+        "hits": 6867,
+        "alerts": 172365,
+        "precision_pct": 3.997
+      },
+      "without_model": {
+        "coverage_pct": 91.8953,
+        "hits": 6633,
+        "alerts": 172657,
+        "precision_pct": 3.8542
+      },
+      "net_hits": 234,
+      "gap_pp": 3.2419,
+      "rows_affected": 830597,
+      "rows_total": 2568244,
+      "affected_fraction": 0.32341047034471804
+    },
+    {
+      "tag": "noise_only_middle_s20261126",
+      "corruption_class": "noise_only",
+      "level": "middle",
+      "seed": 20261126,
+      "noise_rate": 0.2,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.1094,
+        "hits": 6865,
+        "alerts": 172364,
+        "precision_pct": 3.9958
+      },
+      "without_model": {
+        "coverage_pct": 91.9368,
+        "hits": 6636,
+        "alerts": 172630,
+        "precision_pct": 3.8566
+      },
+      "net_hits": 229,
+      "gap_pp": 3.1726,
+      "rows_affected": 826057,
+      "rows_total": 2568244,
+      "affected_fraction": 0.3216427255354242
+    },
+    {
+      "tag": "noise_only_high_s20261124",
+      "corruption_class": "noise_only",
+      "level": "high",
+      "seed": 20261124,
+      "noise_rate": 0.4,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.5414,
+        "hits": 6824,
+        "alerts": 172361,
+        "precision_pct": 3.972
+      },
+      "without_model": {
+        "coverage_pct": 91.8121,
+        "hits": 6627,
+        "alerts": 172683,
+        "precision_pct": 3.8502
+      },
+      "net_hits": 197,
+      "gap_pp": 2.7293,
+      "rows_affected": 1499404,
+      "rows_total": 2568244,
+      "affected_fraction": 0.5838245898754169
+    },
+    {
+      "tag": "noise_only_high_s20261125",
+      "corruption_class": "noise_only",
+      "level": "high",
+      "seed": 20261125,
+      "noise_rate": 0.4,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.6245,
+        "hits": 6830,
+        "alerts": 172401,
+        "precision_pct": 3.9746
+      },
+      "without_model": {
+        "coverage_pct": 91.9507,
+        "hits": 6637,
+        "alerts": 172682,
+        "precision_pct": 3.856
+      },
+      "net_hits": 193,
+      "gap_pp": 2.6738,
+      "rows_affected": 1498215,
+      "rows_total": 2568244,
+      "affected_fraction": 0.5833616276335114
+    },
+    {
+      "tag": "noise_only_high_s20261126",
+      "corruption_class": "noise_only",
+      "level": "high",
+      "seed": 20261126,
+      "noise_rate": 0.4,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.8601,
+        "hits": 6847,
+        "alerts": 172425,
+        "precision_pct": 3.9839
+      },
+      "without_model": {
+        "coverage_pct": 91.9368,
+        "hits": 6636,
+        "alerts": 172637,
+        "precision_pct": 3.8564
+      },
+      "net_hits": 211,
+      "gap_pp": 2.9233,
+      "rows_affected": 1494079,
+      "rows_total": 2568244,
+      "affected_fraction": 0.5817511887499786
+    },
+    {
+      "tag": "missing_only_low_s20261124",
+      "corruption_class": "missing_only",
+      "level": "low",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.05,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.1094,
+        "hits": 6865,
+        "alerts": 172497,
+        "precision_pct": 3.9927
+      },
+      "without_model": {
+        "coverage_pct": 91.4242,
+        "hits": 6599,
+        "alerts": 172866,
+        "precision_pct": 3.8298
+      },
+      "net_hits": 266,
+      "gap_pp": 3.6852,
+      "rows_affected": 249567,
+      "rows_total": 2568244,
+      "affected_fraction": 0.09717417815441212
+    },
+    {
+      "tag": "missing_only_low_s20261125",
+      "corruption_class": "missing_only",
+      "level": "low",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.05,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.0679,
+        "hits": 6862,
+        "alerts": 172369,
+        "precision_pct": 3.994
+      },
+      "without_model": {
+        "coverage_pct": 91.7706,
+        "hits": 6624,
+        "alerts": 172836,
+        "precision_pct": 3.845
+      },
+      "net_hits": 238,
+      "gap_pp": 3.2973,
+      "rows_affected": 250680,
+      "rows_total": 2568244,
+      "affected_fraction": 0.09760754819246147
+    },
+    {
+      "tag": "missing_only_low_s20261126",
+      "corruption_class": "missing_only",
+      "level": "low",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.05,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.8324,
+        "hits": 6845,
+        "alerts": 172458,
+        "precision_pct": 3.982
+      },
+      "without_model": {
+        "coverage_pct": 91.6597,
+        "hits": 6616,
+        "alerts": 172840,
+        "precision_pct": 3.8403
+      },
+      "net_hits": 229,
+      "gap_pp": 3.1727,
+      "rows_affected": 251472,
+      "rows_total": 2568244,
+      "affected_fraction": 0.09791593010632946
+    },
+    {
+      "tag": "missing_only_middle_s20261124",
+      "corruption_class": "missing_only",
+      "level": "middle",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.7492,
+        "hits": 6839,
+        "alerts": 172595,
+        "precision_pct": 3.9754
+      },
+      "without_model": {
+        "coverage_pct": 91.5351,
+        "hits": 6607,
+        "alerts": 172997,
+        "precision_pct": 3.8315
+      },
+      "net_hits": 232,
+      "gap_pp": 3.2141,
+      "rows_affected": 486730,
+      "rows_total": 2568244,
+      "affected_fraction": 0.1895185971426391
+    },
+    {
+      "tag": "missing_only_middle_s20261125",
+      "corruption_class": "missing_only",
+      "level": "middle",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 95.0263,
+        "hits": 6859,
+        "alerts": 172453,
+        "precision_pct": 3.9903
+      },
+      "without_model": {
+        "coverage_pct": 91.4381,
+        "hits": 6600,
+        "alerts": 172978,
+        "precision_pct": 3.8279
+      },
+      "net_hits": 259,
+      "gap_pp": 3.5882,
+      "rows_affected": 487299,
+      "rows_total": 2568244,
+      "affected_fraction": 0.18974014930045588
+    },
+    {
+      "tag": "missing_only_middle_s20261126",
+      "corruption_class": "missing_only",
+      "level": "middle",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.6661,
+        "hits": 6833,
+        "alerts": 172517,
+        "precision_pct": 3.9737
+      },
+      "without_model": {
+        "coverage_pct": 91.4658,
+        "hits": 6602,
+        "alerts": 172990,
+        "precision_pct": 3.8288
+      },
+      "net_hits": 231,
+      "gap_pp": 3.2003,
+      "rows_affected": 487517,
+      "rows_total": 2568244,
+      "affected_fraction": 0.18982503220099026
+    },
+    {
+      "tag": "missing_only_high_s20261124",
+      "corruption_class": "missing_only",
+      "level": "high",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.2,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.5414,
+        "hits": 6824,
+        "alerts": 172702,
+        "precision_pct": 3.9642
+      },
+      "without_model": {
+        "coverage_pct": 91.5905,
+        "hits": 6611,
+        "alerts": 173211,
+        "precision_pct": 3.8291
+      },
+      "net_hits": 213,
+      "gap_pp": 2.9509,
+      "rows_affected": 923440,
+      "rows_total": 2568244,
+      "affected_fraction": 0.35956085169477664
+    },
+    {
+      "tag": "missing_only_high_s20261125",
+      "corruption_class": "missing_only",
+      "level": "high",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.2,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.9709,
+        "hits": 6855,
+        "alerts": 172685,
+        "precision_pct": 3.9826
+      },
+      "without_model": {
+        "coverage_pct": 91.4381,
+        "hits": 6600,
+        "alerts": 173160,
+        "precision_pct": 3.8239
+      },
+      "net_hits": 255,
+      "gap_pp": 3.5328,
+      "rows_affected": 923836,
+      "rows_total": 2568244,
+      "affected_fraction": 0.35971504265171067
+    },
+    {
+      "tag": "missing_only_high_s20261126",
+      "corruption_class": "missing_only",
+      "level": "high",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.2,
+      "outage_minutes": 60,
+      "outage_rate": 0.0,
+      "with_model": {
+        "coverage_pct": 94.4999,
+        "hits": 6821,
+        "alerts": 172667,
+        "precision_pct": 3.9632
+      },
+      "without_model": {
+        "coverage_pct": 91.729,
+        "hits": 6621,
+        "alerts": 173179,
+        "precision_pct": 3.8356
+      },
+      "net_hits": 200,
+      "gap_pp": 2.7709,
+      "rows_affected": 927233,
+      "rows_total": 2568244,
+      "affected_fraction": 0.3610377362898541
+    },
+    {
+      "tag": "outage_only_low_s20261124",
+      "corruption_class": "outage_only",
+      "level": "low",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.0817,
+        "hits": 6863,
+        "alerts": 172358,
+        "precision_pct": 3.9948
+      },
+      "without_model": {
+        "coverage_pct": 91.8676,
+        "hits": 6631,
+        "alerts": 172644,
+        "precision_pct": 3.8534
+      },
+      "net_hits": 232,
+      "gap_pp": 3.2141,
+      "rows_affected": 6860,
+      "rows_total": 2568244,
+      "affected_fraction": 0.002671085769109166
+    },
+    {
+      "tag": "outage_only_low_s20261125",
+      "corruption_class": "outage_only",
+      "level": "low",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.1094,
+        "hits": 6865,
+        "alerts": 172355,
+        "precision_pct": 3.996
+      },
+      "without_model": {
+        "coverage_pct": 91.6597,
+        "hits": 6616,
+        "alerts": 172651,
+        "precision_pct": 3.8445
+      },
+      "net_hits": 249,
+      "gap_pp": 3.4497,
+      "rows_affected": 6798,
+      "rows_total": 2568244,
+      "affected_fraction": 0.0026469447607003075
+    },
+    {
+      "tag": "outage_only_low_s20261126",
+      "corruption_class": "outage_only",
+      "level": "low",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.054,
+        "hits": 6861,
+        "alerts": 172347,
+        "precision_pct": 3.9939
+      },
+      "without_model": {
+        "coverage_pct": 91.8398,
+        "hits": 6629,
+        "alerts": 172658,
+        "precision_pct": 3.8519
+      },
+      "net_hits": 232,
+      "gap_pp": 3.2142,
+      "rows_affected": 6872,
+      "rows_total": 2568244,
+      "affected_fraction": 0.00267575822234959
+    },
+    {
+      "tag": "outage_only_middle_s20261124",
+      "corruption_class": "outage_only",
+      "level": "middle",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.0817,
+        "hits": 6863,
+        "alerts": 172378,
+        "precision_pct": 3.9943
+      },
+      "without_model": {
+        "coverage_pct": 91.7844,
+        "hits": 6625,
+        "alerts": 172626,
+        "precision_pct": 3.8503
+      },
+      "net_hits": 238,
+      "gap_pp": 3.2973,
+      "rows_affected": 13552,
+      "rows_total": 2568244,
+      "affected_fraction": 0.005276757192852393
+    },
+    {
+      "tag": "outage_only_middle_s20261125",
+      "corruption_class": "outage_only",
+      "level": "middle",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.1233,
+        "hits": 6866,
+        "alerts": 172342,
+        "precision_pct": 3.9969
+      },
+      "without_model": {
+        "coverage_pct": 91.8121,
+        "hits": 6627,
+        "alerts": 172662,
+        "precision_pct": 3.8506
+      },
+      "net_hits": 239,
+      "gap_pp": 3.3112,
+      "rows_affected": 13923,
+      "rows_total": 2568244,
+      "affected_fraction": 0.005421213872202174
+    },
+    {
+      "tag": "outage_only_middle_s20261126",
+      "corruption_class": "outage_only",
+      "level": "middle",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.1649,
+        "hits": 6869,
+        "alerts": 172369,
+        "precision_pct": 3.998
+      },
+      "without_model": {
+        "coverage_pct": 91.826,
+        "hits": 6628,
+        "alerts": 172662,
+        "precision_pct": 3.8512
+      },
+      "net_hits": 241,
+      "gap_pp": 3.3389,
+      "rows_affected": 13923,
+      "rows_total": 2568244,
+      "affected_fraction": 0.005421213872202174
+    },
+    {
+      "tag": "outage_only_high_s20261124",
+      "corruption_class": "outage_only",
+      "level": "high",
+      "seed": 20261124,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.1094,
+        "hits": 6865,
+        "alerts": 172408,
+        "precision_pct": 3.9948
+      },
+      "without_model": {
+        "coverage_pct": 91.826,
+        "hits": 6628,
+        "alerts": 172656,
+        "precision_pct": 3.8513
+      },
+      "net_hits": 237,
+      "gap_pp": 3.2834,
+      "rows_affected": 28216,
+      "rows_total": 2568244,
+      "affected_fraction": 0.010986495052650761
+    },
+    {
+      "tag": "outage_only_high_s20261125",
+      "corruption_class": "outage_only",
+      "level": "high",
+      "seed": 20261125,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.1787,
+        "hits": 6870,
+        "alerts": 172404,
+        "precision_pct": 3.9978
+      },
+      "without_model": {
+        "coverage_pct": 91.6597,
+        "hits": 6616,
+        "alerts": 172633,
+        "precision_pct": 3.8449
+      },
+      "net_hits": 254,
+      "gap_pp": 3.519,
+      "rows_affected": 27179,
+      "rows_total": 2568244,
+      "affected_fraction": 0.010582717218457436
+    },
+    {
+      "tag": "outage_only_high_s20261126",
+      "corruption_class": "outage_only",
+      "level": "high",
+      "seed": 20261126,
+      "noise_rate": 0.0,
+      "missing_rate": 0.0,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.248,
+        "hits": 6875,
+        "alerts": 172399,
+        "precision_pct": 4.0008
+      },
+      "without_model": {
+        "coverage_pct": 92.0615,
+        "hits": 6645,
+        "alerts": 172674,
+        "precision_pct": 3.8608
+      },
+      "net_hits": 230,
+      "gap_pp": 3.1865,
+      "rows_affected": 27154,
+      "rows_total": 2568244,
+      "affected_fraction": 0.01057298294087322
+    },
+    {
+      "tag": "mixed_low_s20261124",
+      "corruption_class": "mixed",
+      "level": "low",
+      "seed": 20261124,
+      "noise_rate": 0.1,
+      "missing_rate": 0.05,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.9016,
+        "hits": 6850,
+        "alerts": 172565,
+        "precision_pct": 3.9824
+      },
+      "without_model": {
+        "coverage_pct": 91.6182,
+        "hits": 6613,
+        "alerts": 172816,
+        "precision_pct": 3.8391
+      },
+      "net_hits": 237,
+      "gap_pp": 3.2834,
+      "rows_affected": 643889,
+      "rows_total": 2568244,
+      "affected_fraction": 0.25071177037695797
+    },
+    {
+      "tag": "mixed_low_s20261125",
+      "corruption_class": "mixed",
+      "level": "low",
+      "seed": 20261125,
+      "noise_rate": 0.1,
+      "missing_rate": 0.05,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.0125,
+        "hits": 6858,
+        "alerts": 172453,
+        "precision_pct": 3.9897
+      },
+      "without_model": {
+        "coverage_pct": 91.7567,
+        "hits": 6623,
+        "alerts": 172809,
+        "precision_pct": 3.845
+      },
+      "net_hits": 235,
+      "gap_pp": 3.2558,
+      "rows_affected": 646365,
+      "rows_total": 2568244,
+      "affected_fraction": 0.2516758532288988
+    },
+    {
+      "tag": "mixed_low_s20261126",
+      "corruption_class": "mixed",
+      "level": "low",
+      "seed": 20261126,
+      "noise_rate": 0.1,
+      "missing_rate": 0.05,
+      "outage_minutes": 30,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.7631,
+        "hits": 6840,
+        "alerts": 172514,
+        "precision_pct": 3.9778
+      },
+      "without_model": {
+        "coverage_pct": 91.7706,
+        "hits": 6624,
+        "alerts": 172838,
+        "precision_pct": 3.8449
+      },
+      "net_hits": 216,
+      "gap_pp": 2.9925,
+      "rows_affected": 651020,
+      "rows_total": 2568244,
+      "affected_fraction": 0.25348837571508004
+    },
+    {
+      "tag": "mixed_middle_s20261124",
+      "corruption_class": "mixed",
+      "level": "middle",
+      "seed": 20261124,
+      "noise_rate": 0.2,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.6661,
+        "hits": 6833,
+        "alerts": 172577,
+        "precision_pct": 3.9723
+      },
+      "without_model": {
+        "coverage_pct": 91.7567,
+        "hits": 6623,
+        "alerts": 172983,
+        "precision_pct": 3.8411
+      },
+      "net_hits": 210,
+      "gap_pp": 2.9094,
+      "rows_affected": 1162748,
+      "rows_total": 2568244,
+      "affected_fraction": 0.4527404716997295
+    },
+    {
+      "tag": "mixed_middle_s20261125",
+      "corruption_class": "mixed",
+      "level": "middle",
+      "seed": 20261125,
+      "noise_rate": 0.2,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 95.248,
+        "hits": 6875,
+        "alerts": 172670,
+        "precision_pct": 3.9945
+      },
+      "without_model": {
+        "coverage_pct": 91.7429,
+        "hits": 6622,
+        "alerts": 173026,
+        "precision_pct": 3.8396
+      },
+      "net_hits": 253,
+      "gap_pp": 3.5051,
+      "rows_affected": 1169274,
+      "rows_total": 2568244,
+      "affected_fraction": 0.4552815075203135
+    },
+    {
+      "tag": "mixed_middle_s20261126",
+      "corruption_class": "mixed",
+      "level": "middle",
+      "seed": 20261126,
+      "noise_rate": 0.2,
+      "missing_rate": 0.1,
+      "outage_minutes": 60,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.583,
+        "hits": 6827,
+        "alerts": 172457,
+        "precision_pct": 3.9716
+      },
+      "without_model": {
+        "coverage_pct": 91.5766,
+        "hits": 6610,
+        "alerts": 173007,
+        "precision_pct": 3.8331
+      },
+      "net_hits": 217,
+      "gap_pp": 3.0064,
+      "rows_affected": 1166820,
+      "rows_total": 2568244,
+      "affected_fraction": 0.45432599083264674
+    },
+    {
+      "tag": "mixed_high_s20261124",
+      "corruption_class": "mixed",
+      "level": "high",
+      "seed": 20261124,
+      "noise_rate": 0.4,
+      "missing_rate": 0.2,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.1674,
+        "hits": 6797,
+        "alerts": 172672,
+        "precision_pct": 3.9492
+      },
+      "without_model": {
+        "coverage_pct": 91.1333,
+        "hits": 6578,
+        "alerts": 173149,
+        "precision_pct": 3.8114
+      },
+      "net_hits": 219,
+      "gap_pp": 3.0341,
+      "rows_affected": 1889611,
+      "rows_total": 2568244,
+      "affected_fraction": 0.7357599200076005
+    },
+    {
+      "tag": "mixed_high_s20261125",
+      "corruption_class": "mixed",
+      "level": "high",
+      "seed": 20261125,
+      "noise_rate": 0.4,
+      "missing_rate": 0.2,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.5137,
+        "hits": 6822,
+        "alerts": 172827,
+        "precision_pct": 3.9601
+      },
+      "without_model": {
+        "coverage_pct": 91.4104,
+        "hits": 6598,
+        "alerts": 173148,
+        "precision_pct": 3.823
+      },
+      "net_hits": 224,
+      "gap_pp": 3.1033,
+      "rows_affected": 1891913,
+      "rows_total": 2568244,
+      "affected_fraction": 0.7366562522875553
+    },
+    {
+      "tag": "mixed_high_s20261126",
+      "corruption_class": "mixed",
+      "level": "high",
+      "seed": 20261126,
+      "noise_rate": 0.4,
+      "missing_rate": 0.2,
+      "outage_minutes": 120,
+      "outage_rate": 0.1,
+      "with_model": {
+        "coverage_pct": 94.5276,
+        "hits": 6823,
+        "alerts": 172773,
+        "precision_pct": 3.962
+      },
+      "without_model": {
+        "coverage_pct": 91.4519,
+        "hits": 6601,
+        "alerts": 173249,
+        "precision_pct": 3.8225
+      },
+      "net_hits": 222,
+      "gap_pp": 3.0757,
+      "rows_affected": 1888167,
+      "rows_total": 2568244,
+      "affected_fraction": 0.7351976681343362
+    }
+  ]
+}

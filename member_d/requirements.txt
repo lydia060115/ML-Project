@@ -1,0 +1,10 @@
+# Dependencies for Member D's delivery package
+# Tested on Python 3.13 / Windows; pip install -r requirements.txt is enough.
+pandas>=2.0
+numpy>=1.24
+pyarrow>=10.0
+lightgbm>=4.3
+scikit-learn>=1.2
+# Reading A/B/C's parquet files requires duckdb: they were written by pyarrow 26,
+# while a local pyarrow 19 fails with "Repetition level histogram size mismatch".
+duckdb>=1.0

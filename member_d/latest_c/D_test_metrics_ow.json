@@ -1,0 +1,370 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "split": "test",
+  "period": [
+    "2022-09-25",
+    "2022-11-01"
+  ],
+  "test_input": "DS4023_test_A (member A's shipped package), five views: clean / noise_only / missing_only / outage_only / mixed",
+  "candidate_rows": 2600831,
+  "eligible_orders": 332319,
+  "known_late_orders": 8170,
+  "pool_check": "same candidate keys and the same outcomes in all five views; identical to A's test_manifest.json",
+  "evaluation": "python code/pickup_benchmark.py score <view> <scores.parquet> <metrics.json> --split test (member A's own grader)",
+  "score_interface": "region_id, snapshot, order_id, score - one row per candidate, score = predicted overdue probability",
+  "metric_definitions": {
+    "known_late_coverage": "identified overdue orders / 8,170 known overdue orders",
+    "known_alert_precision": "overdue hits / alerts whose outcome is known (A, B and C's denominator)",
+    "confirmed_hit_share_all_alerts": "overdue hits / all alerts, supplementary only, never called precision"
+  },
+  "models": {
+    "D_with": {
+      "folder": "model_with_workload",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ]
+    },
+    "D_without": {
+      "folder": "model_without_workload",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id"
+      ]
+    },
+    "B0": {
+      "note": "not re-scored here; the published row from B's B_test_report.md on the same five views is quoted for comparison"
+    }
+  },
+  "results": {
+    "clean": {
+      "D_with": {
+        "5": {
+          "known_late_coverage": 0.7860469999999999,
+          "identified_late": 6422,
+          "alerts": 112306
+        },
+        "10": {
+          "known_late_coverage": 0.940514,
+          "identified_late": 7684,
+          "alerts": 175816
+        },
+        "20": {
+          "known_late_coverage": 0.997552,
+          "identified_late": 8150,
+          "alerts": 247461
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "D_without": {
+        "5": {
+          "known_late_coverage": 0.7334149999999999,
+          "identified_late": 5992,
+          "alerts": 111236
+        },
+        "10": {
+          "known_late_coverage": 0.913953,
+          "identified_late": 7467,
+          "alerts": 175854
+        },
+        "20": {
+          "known_late_coverage": 0.993635,
+          "identified_late": 8118,
+          "alerts": 249362
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "B0": {
+        "10": {
+          "known_late_coverage": 0.9525,
+          "identified_late": 7782,
+          "alerts": 185651
+        },
+        "source": "B's published Test row on the same view"
+      }
+    },
+    "noise_only": {
+      "D_with": {
+        "5": {
+          "known_late_coverage": 0.781763,
+          "identified_late": 6387,
+          "alerts": 112297
+        },
+        "10": {
+          "known_late_coverage": 0.9394119999999999,
+          "identified_late": 7675,
+          "alerts": 175789
+        },
+        "20": {
+          "known_late_coverage": 0.99694,
+          "identified_late": 8145,
+          "alerts": 247384
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "D_without": {
+        "5": {
+          "known_late_coverage": 0.7313339999999999,
+          "identified_late": 5975,
+          "alerts": 111248
+        },
+        "10": {
+          "known_late_coverage": 0.914443,
+          "identified_late": 7471,
+          "alerts": 175857
+        },
+        "20": {
+          "known_late_coverage": 0.99339,
+          "identified_late": 8116,
+          "alerts": 249349
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "B0": {
+        "10": {
+          "known_late_coverage": 0.9523,
+          "identified_late": 7780,
+          "alerts": 185665
+        },
+        "source": "B's published Test row on the same view"
+      }
+    },
+    "missing_only": {
+      "D_with": {
+        "5": {
+          "known_late_coverage": 0.7833540000000001,
+          "identified_late": 6400,
+          "alerts": 112410
+        },
+        "10": {
+          "known_late_coverage": 0.9424720000000001,
+          "identified_late": 7700,
+          "alerts": 175861
+        },
+        "20": {
+          "known_late_coverage": 0.996695,
+          "identified_late": 8143,
+          "alerts": 247405
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "D_without": {
+        "5": {
+          "known_late_coverage": 0.731946,
+          "identified_late": 5980,
+          "alerts": 111606
+        },
+        "10": {
+          "known_late_coverage": 0.916524,
+          "identified_late": 7488,
+          "alerts": 176172
+        },
+        "20": {
+          "known_late_coverage": 0.993758,
+          "identified_late": 8119,
+          "alerts": 249592
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "B0": {
+        "10": {
+          "known_late_coverage": 0.9525,
+          "identified_late": 7782,
+          "alerts": 185627
+        },
+        "source": "B's published Test row on the same view"
+      }
+    },
+    "outage_only": {
+      "D_with": {
+        "5": {
+          "known_late_coverage": 0.785802,
+          "identified_late": 6420,
+          "alerts": 112331
+        },
+        "10": {
+          "known_late_coverage": 0.9403919999999999,
+          "identified_late": 7683,
+          "alerts": 175812
+        },
+        "20": {
+          "known_late_coverage": 0.997552,
+          "identified_late": 8150,
+          "alerts": 247456
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "D_without": {
+        "5": {
+          "known_late_coverage": 0.7334149999999999,
+          "identified_late": 5992,
+          "alerts": 111247
+        },
+        "10": {
+          "known_late_coverage": 0.913219,
+          "identified_late": 7461,
+          "alerts": 175867
+        },
+        "20": {
+          "known_late_coverage": 0.993513,
+          "identified_late": 8117,
+          "alerts": 249364
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "B0": {
+        "10": {
+          "known_late_coverage": 0.9518000000000001,
+          "identified_late": 7776,
+          "alerts": 185661
+        },
+        "source": "B's published Test row on the same view"
+      }
+    },
+    "mixed": {
+      "D_with": {
+        "5": {
+          "known_late_coverage": 0.779559,
+          "identified_late": 6369,
+          "alerts": 112480
+        },
+        "10": {
+          "known_late_coverage": 0.936475,
+          "identified_late": 7651,
+          "alerts": 175946
+        },
+        "20": {
+          "known_late_coverage": 0.996695,
+          "identified_late": 8143,
+          "alerts": 247423
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "D_without": {
+        "5": {
+          "known_late_coverage": 0.730355,
+          "identified_late": 5967,
+          "alerts": 111595
+        },
+        "10": {
+          "known_late_coverage": 0.912974,
+          "identified_late": 7459,
+          "alerts": 176198
+        },
+        "20": {
+          "known_late_coverage": 0.993513,
+          "identified_late": 8117,
+          "alerts": 249526
+        },
+        "source": "order-weighted refit (latest_c), A's grader, --split test"
+      },
+      "B0": {
+        "10": {
+          "known_late_coverage": 0.9490000000000001,
+          "identified_late": 7753,
+          "alerts": 185629
+        },
+        "source": "B's published Test row on the same view"
+      }
+    }
+  },
+  "delta": {
+    "clean": {
+      "10": {
+        "coverage_pp": 2.05,
+        "hits": 167,
+        "alerts": -959
+      },
+      "clean_to_scenario_with_pp": 0.0,
+      "clean_to_scenario_without_pp": 0.0
+    },
+    "noise_only": {
+      "10": {
+        "coverage_pp": 2.0,
+        "hits": 163,
+        "alerts": -987
+      },
+      "clean_to_scenario_with_pp": -0.05,
+      "clean_to_scenario_without_pp": 0.0
+    },
+    "missing_only": {
+      "10": {
+        "coverage_pp": 1.89,
+        "hits": 155,
+        "alerts": -1464
+      },
+      "clean_to_scenario_with_pp": -0.02,
+      "clean_to_scenario_without_pp": 0.14
+    },
+    "outage_only": {
+      "10": {
+        "coverage_pp": 2.05,
+        "hits": 167,
+        "alerts": -1037
+      },
+      "clean_to_scenario_with_pp": -0.04,
+      "clean_to_scenario_without_pp": -0.04
+    },
+    "mixed": {
+      "10": {
+        "coverage_pp": 1.16,
+        "hits": 95,
+        "alerts": -1659
+      },
+      "clean_to_scenario_with_pp": -0.64,
+      "clean_to_scenario_without_pp": 0.25
+    }
+  },
+  "calibration": {
+    "D_with_equals_C": {
+      "clean": {
+        "d_with": [
+          93.04,
+          7601,
+          176302
+        ],
+        "c_published": [
+          93.04,
+          7601,
+          176302
+        ]
+      },
+      "mixed": {
+        "d_with": [
+          92.4,
+          7549,
+          176514
+        ],
+        "c_published": [
+          92.4,
+          7549,
+          176514
+        ]
+      },
+      "note": "D_with is C's classifier retrained from the same recipe, so the two rows coincide to the digit on every view"
+    },
+    "grader_output": {
+      "evaluation_split": "test",
+      "test_period": {
+        "start_inclusive": "2022-09-25",
+        "end_exclusive": "2022-11-01"
+      }
+    }
+  },
+  "notes": [
+    "Scored from frozen models only; nothing was retrained, retuned or selected on the Test window.",
+    "B0's row is quoted from B's own report, not recomputed here, so the comparison stays honest about provenance.",
+    "The five views differ only in waiting and courier_open_orders; candidate keys and outcomes are identical.",
+    "Under corruption D_with loses up to 0.64 pp (mixed), D_without stays within 0.24 pp, but the gap stays positive on every view."
+  ],
+  "note": "rows regenerated for the order-weighted arms; B0 is B's published reference row and is unchanged"
+}

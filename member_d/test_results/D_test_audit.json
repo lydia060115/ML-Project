@@ -1,0 +1,425 @@
+{
+  "protocol": "DS4023 independent Test, member A's DS4023_test_A, A's pickup_benchmark.py --split test",
+  "split": "test",
+  "period": {
+    "start": "2022-09-25",
+    "end": "2022-11-01"
+  },
+  "interface": {
+    "columns": [
+      "region_id",
+      "snapshot",
+      "order_id",
+      "score"
+    ],
+    "dtypes": [
+      "int64",
+      "int64",
+      "int64",
+      "float64"
+    ],
+    "rows_per_file": 2600831
+  },
+  "models": {
+    "D_with": {
+      "model_txt": "model_with_workload\\D_model.txt",
+      "sha256_model_txt": "f40b0c76190a5d679ae852dadb4f540ade4a1462267dbc05ca93b95bda032ed4",
+      "sha256_model_joblib": "010f1e3298b0d834a08f2b4c0f552eddb13765b5a473504e2df584027c4161a9",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "feature_count": 7,
+      "region_categories": 30,
+      "objective": null,
+      "num_trees": null
+    },
+    "D_without": {
+      "model_txt": "model_without_workload\\D_model.txt",
+      "sha256_model_txt": "3e5da6df24e90792551665406c5b76dd88812b60271b876cd53534a44001e14a",
+      "sha256_model_joblib": "d0b86da6536e7ba0f5e7c23d71d98654b0adf953a3c0c125c69a86688c26b1b0",
+      "features": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id"
+      ],
+      "feature_count": 6,
+      "region_categories": 30,
+      "objective": null,
+      "num_trees": null
+    }
+  },
+  "inputs": {
+    "clean": {
+      "sha256_test_snapshots": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "sha256_test_outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+    },
+    "noise_only": {
+      "sha256_test_snapshots": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9",
+      "sha256_test_outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+    },
+    "missing_only": {
+      "sha256_test_snapshots": "ae5333a1dc6f31308068a6da6dab20cb553b793bc47f64072e3698df5754f016",
+      "sha256_test_outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+    },
+    "outage_only": {
+      "sha256_test_snapshots": "2f64f59593ce1baf3cb98e3f015c078d35445fdf2d755e247e8765c0d7ec5564",
+      "sha256_test_outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+    },
+    "mixed": {
+      "sha256_test_snapshots": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+      "sha256_test_outcomes": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b"
+    }
+  },
+  "files": {
+    "D_with_test_clean_scores.parquet": {
+      "sha256": "75debdcbe865744fb40a7cda06fe374513731bfac1b771fc3a17685117fab3d0",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.000941,
+        "max": 0.992852,
+        "mean": 0.03559
+      },
+      "score_quantiles": {
+        "0.01": 0.002054,
+        "0.05": 0.003251,
+        "0.25": 0.007729,
+        "0.5": 0.015802,
+        "0.75": 0.031921,
+        "0.95": 0.141121,
+        "0.99": 0.367714
+      }
+    },
+    "D_without_test_clean_scores.parquet": {
+      "sha256": "fef11e41bbf1727de86da42dfd9352de77a267df787992cfbc6740f7bd49cd1c",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.00098,
+        "max": 0.986477,
+        "mean": 0.038554
+      },
+      "score_quantiles": {
+        "0.01": 0.003249,
+        "0.05": 0.004145,
+        "0.25": 0.009029,
+        "0.5": 0.018935,
+        "0.75": 0.032909,
+        "0.95": 0.172514,
+        "0.99": 0.320215
+      }
+    },
+    "D_with_test_noise_only_scores.parquet": {
+      "sha256": "1ce0966ef5db8a80f06cd9a8a0e746a42bbc81644e54275a042c43a8090651d0",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.000941,
+        "max": 0.992852,
+        "mean": 0.035854
+      },
+      "score_quantiles": {
+        "0.01": 0.002056,
+        "0.05": 0.003262,
+        "0.25": 0.007751,
+        "0.5": 0.015857,
+        "0.75": 0.032125,
+        "0.95": 0.141947,
+        "0.99": 0.369442
+      }
+    },
+    "D_without_test_noise_only_scores.parquet": {
+      "sha256": "ab96c9175d58732c99ccbc94c9af0b891c940b98c384335676e1c1032443a6ce",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.00098,
+        "max": 0.986477,
+        "mean": 0.038549
+      },
+      "score_quantiles": {
+        "0.01": 0.003249,
+        "0.05": 0.004145,
+        "0.25": 0.009029,
+        "0.5": 0.018935,
+        "0.75": 0.032916,
+        "0.95": 0.172469,
+        "0.99": 0.319956
+      }
+    },
+    "D_with_test_missing_only_scores.parquet": {
+      "sha256": "48e641cb01670e3ed08b43f396d7b83729dd03cce672f74d4b46a9e33a3bc043",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.000941,
+        "max": 0.992852,
+        "mean": 0.03795
+      },
+      "score_quantiles": {
+        "0.01": 0.002138,
+        "0.05": 0.003431,
+        "0.25": 0.008408,
+        "0.5": 0.018175,
+        "0.75": 0.036674,
+        "0.95": 0.143341,
+        "0.99": 0.357058
+      }
+    },
+    "D_without_test_missing_only_scores.parquet": {
+      "sha256": "11d1012d17b148db50018a46a393843ee9cddc50d674e9b6fea9546c11d8b397",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.00098,
+        "max": 0.992864,
+        "mean": 0.039446
+      },
+      "score_quantiles": {
+        "0.01": 0.003284,
+        "0.05": 0.004228,
+        "0.25": 0.0091,
+        "0.5": 0.019348,
+        "0.75": 0.033848,
+        "0.95": 0.173492,
+        "0.99": 0.309972
+      }
+    },
+    "D_with_test_outage_only_scores.parquet": {
+      "sha256": "a896659cb2f42864896a8c0744442f000a5dd4dcac8100ef5127f9b28c11d377",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.000941,
+        "max": 0.992852,
+        "mean": 0.035722
+      },
+      "score_quantiles": {
+        "0.01": 0.002056,
+        "0.05": 0.003262,
+        "0.25": 0.007755,
+        "0.5": 0.0159,
+        "0.75": 0.032154,
+        "0.95": 0.141433,
+        "0.99": 0.367172
+      }
+    },
+    "D_without_test_outage_only_scores.parquet": {
+      "sha256": "a1cf12364e2dd217d4efb8fc25d952c6b96ad997fa7582f4d5b22015ff6500d2",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.00098,
+        "max": 0.986477,
+        "mean": 0.038609
+      },
+      "score_quantiles": {
+        "0.01": 0.003249,
+        "0.05": 0.004148,
+        "0.25": 0.009031,
+        "0.5": 0.018935,
+        "0.75": 0.032948,
+        "0.95": 0.172504,
+        "0.99": 0.319869
+      }
+    },
+    "D_with_test_mixed_scores.parquet": {
+      "sha256": "b4aa404ef22eb17d2e998261f787d7b8e06f2c6fd933e518470b5b826c802b5b",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.000949,
+        "max": 0.992852,
+        "mean": 0.038396
+      },
+      "score_quantiles": {
+        "0.01": 0.002139,
+        "0.05": 0.003442,
+        "0.25": 0.008476,
+        "0.5": 0.018362,
+        "0.75": 0.037102,
+        "0.95": 0.145346,
+        "0.99": 0.359771
+      }
+    },
+    "D_without_test_mixed_scores.parquet": {
+      "sha256": "6af64c759badb8f33d85b6be980c1c2a07be72dbe4d95251b53e5c697e33a65c",
+      "rows": 2600831,
+      "columns": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "score"
+      ],
+      "dtypes": [
+        "int64",
+        "int64",
+        "int64",
+        "float64"
+      ],
+      "keys_in_order_of_test_snapshots": true,
+      "unique_keys": true,
+      "recomputed_rows": 1000,
+      "max_abs_difference": 0.0,
+      "score_distribution": {
+        "min": 0.00098,
+        "max": 0.992864,
+        "mean": 0.039505
+      },
+      "score_quantiles": {
+        "0.01": 0.003284,
+        "0.05": 0.004229,
+        "0.25": 0.009102,
+        "0.5": 0.019364,
+        "0.75": 0.033909,
+        "0.95": 0.173549,
+        "0.99": 0.310138
+      }
+    }
+  },
+  "checks": []
+}

@@ -1,0 +1,29 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_count": 16,
+    "python": "3.13.5",
+    "lightgbm": "4.7.0",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3",
+    "cpu_model": "13th Gen Intel Core i7-13620H",
+    "memory_gb": 15.7
+  },
+  "threads": 4,
+  "view_rows": 2600831,
+  "sample_rows": 100000,
+  "sample_stride": 26,
+  "sample_scoring_ms_median": 334.76,
+  "sample_scoring_ms_min": 314.23,
+  "sample_scoring_ms_max": 343.41,
+  "sample_rows_per_second": 298723,
+  "full_scoring_seconds": 7.72,
+  "full_rows_per_second": 337001,
+  "grading_seconds": 7.44,
+  "end_to_end_seconds_for_the_whole_view": 15.15,
+  "warmup_passes": 2,
+  "timed_passes": 5,
+  "statistic": "median of the timed passes",
+  "note": "single process; LightGBM n_jobs=4 as shipped in the model record"
+}

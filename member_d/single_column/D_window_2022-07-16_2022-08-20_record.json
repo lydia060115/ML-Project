@@ -1,0 +1,92 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "window": "window_2022-07-16_2022-08-20",
+  "split": "validation",
+  "candidates": 2237927,
+  "orders": 284225,
+  "known_late_orders": 4006,
+  "unknown_outcome_orders": 566,
+  "boundary_orders_accepted_before_start": {
+    "count": 549,
+    "window_start": "2022-07-16 00:00:00",
+    "accept_time_min": "2022-07-11 08:46:00",
+    "accept_time_max": "2022-07-15 23:23:00",
+    "calendar_days": 5,
+    "share_of_pool_orders": 0.001932,
+    "definition": "orders that appear in this window's candidate pool while their accept_time is earlier than the window start, i.e. they were accepted before the cut and are absent from that window's training set",
+    "source": "raw 0000.parquet accept_time joined on order_id against this window's candidate keys"
+  },
+  "train_rows": 3216535,
+  "train_late_rows": 157350,
+  "train_rows_corrupted": 3216535,
+  "model_params": {
+    "n_estimators": 240,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "min_child_samples": 20,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "region_categories": 30,
+  "construction": "one telemetry column taken from the corrupted view, everything else - keys, remaining, clock, window, labels, row order, row count - from the clean view",
+  "views": {
+    "d_clean": {
+      "waiting_source": "clean",
+      "orders_source": "clean",
+      "rows": 2237927,
+      "sha256": "e0fef7097611144be4839d02aa466d99fc33639df1ac1f6e4205b399fef742fa",
+      "waiting_missing_rows": 0,
+      "orders_missing_rows": 0
+    },
+    "d_wait_corrupted": {
+      "waiting_source": "corrupted",
+      "orders_source": "clean",
+      "rows": 2237927,
+      "sha256": "c791ea9de6b213bfda78d2cf510ac72cf2132bf42bae3735fda3df858f974c9e",
+      "waiting_missing_rows": 234670,
+      "orders_missing_rows": 0
+    },
+    "d_orders_corrupted": {
+      "waiting_source": "clean",
+      "orders_source": "corrupted",
+      "rows": 2237927,
+      "sha256": "72998cfa7d5f46df104ce24e4940481fb9703641d0aff1c74a8fa35117d76354",
+      "waiting_missing_rows": 0,
+      "orders_missing_rows": 236714
+    },
+    "d_both_corrupted": {
+      "waiting_source": "corrupted",
+      "orders_source": "corrupted",
+      "rows": 2237927,
+      "sha256": "9c1a7abd5e44d7b1a81dcfe424c48b362f7edd9f46a2e5e645ee2e777ffe31ac",
+      "waiting_missing_rows": 234670,
+      "orders_missing_rows": 236714
+    }
+  },
+  "rows_changed": {
+    "waiting_total": 634572,
+    "waiting_value_only": 399902,
+    "waiting_blanked": 234670,
+    "courier_open_orders_total": 540196,
+    "courier_open_orders_value_only": 303482,
+    "courier_open_orders_blanked": 236714,
+    "note": "rows whose value (including NaN) differs between the clean and corrupted views"
+  },
+  "models": {
+    "Original_with": "a358fd701e7d1ec6f22e8d6e94d76204e4f4480d0ff3d3dbd37b5fe462acf72d",
+    "Original_without": "76ad2918fb0be95b8ae10aa8f783b86570e672193972a1fc271fa01350bb5ee3",
+    "Improved_with": "f25989e2a4820b25093b4ca2b7a32c75da3edfbb3ab107fa536029e80b702624",
+    "Improved_without": "6d98414c0eceffc820826fea31ed7a34b1f0d50995832b28a9f864dc66e15790"
+  },
+  "clean_bundle": {
+    "validation_snapshots_sha256": "0fa7ba774b253f530340f711320b8ffc5653fd42a4ac4b13d62b5590bb97064b",
+    "validation_outcomes_sha256": "c06e95d572f7245e42c4c6a79d459d29564b6a7ccbccbbfd5ccc0ed9dd72e769",
+    "train_snapshots_sha256": "e7e6894a24c9707dd68ce05f0ea41d2d0b2d90d6a7e01004735a0fa87777b7dd"
+  },
+  "corrupted_bundle": {
+    "validation_snapshots_sha256": "4bf1a80c2da4514f95dc19ea72a5b0ad9d0cdb97e66652e4517ab8430f8813c5",
+    "train_snapshots_sha256": "2a05a99944608af577326a0812298ec336213eb6bf3cccb70b0007911f54a0a3"
+  },
+  "grader": "A's pickup_benchmark.score_submission(..., 'score', 'validation')"
+}

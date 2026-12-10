@@ -1,0 +1,206 @@
+{
+  "label": "test_mixed_ow",
+  "split": "test",
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "budget": 10,
+  "comparison": "Improved with courier_open_orders minus Improved without, paired on the same view",
+  "alerts": {
+    "with_alerts": 175946,
+    "without_alerts": 176198
+  },
+  "hits": {
+    "with_hits": 7651,
+    "without_hits": 7459,
+    "net": 192,
+    "denominator": 8170,
+    "gap_pp": 2.3501
+  },
+  "weekly": {
+    "test_mixed": {
+      "weeks": [
+        {
+          "week_start": "2022-09-25",
+          "week_end": "2022-10-02",
+          "denominator": 1512,
+          "with_hits": 1449,
+          "without_hits": 1404,
+          "net": 45,
+          "with_coverage_pct": 95.8333,
+          "without_coverage_pct": 92.8571,
+          "gap_pp": 2.9762
+        },
+        {
+          "week_start": "2022-10-02",
+          "week_end": "2022-10-09",
+          "denominator": 1327,
+          "with_hits": 1299,
+          "without_hits": 1261,
+          "net": 38,
+          "with_coverage_pct": 97.89,
+          "without_coverage_pct": 95.0264,
+          "gap_pp": 2.8636
+        },
+        {
+          "week_start": "2022-10-09",
+          "week_end": "2022-10-16",
+          "denominator": 2233,
+          "with_hits": 2086,
+          "without_hits": 1984,
+          "net": 102,
+          "with_coverage_pct": 93.4169,
+          "without_coverage_pct": 88.8491,
+          "gap_pp": 4.5678
+        },
+        {
+          "week_start": "2022-10-16",
+          "week_end": "2022-10-23",
+          "denominator": 1841,
+          "with_hits": 1673,
+          "without_hits": 1654,
+          "net": 19,
+          "with_coverage_pct": 90.8745,
+          "without_coverage_pct": 89.8425,
+          "gap_pp": 1.032
+        },
+        {
+          "week_start": "2022-10-23",
+          "week_end": "2022-10-30",
+          "denominator": 1092,
+          "with_hits": 989,
+          "without_hits": 998,
+          "net": -9,
+          "with_coverage_pct": 90.5678,
+          "without_coverage_pct": 91.3919,
+          "gap_pp": -0.8242
+        },
+        {
+          "week_start": "2022-10-30",
+          "week_end": "2022-11-01",
+          "denominator": 165,
+          "with_hits": 155,
+          "without_hits": 158,
+          "net": -3,
+          "with_coverage_pct": 93.9394,
+          "without_coverage_pct": 95.7576,
+          "gap_pp": -1.8182
+        }
+      ],
+      "worst_week": {
+        "week_start": "2022-10-30",
+        "week_end": "2022-11-01",
+        "denominator": 165,
+        "with_hits": 155,
+        "without_hits": 158,
+        "net": -3,
+        "with_coverage_pct": 93.9394,
+        "without_coverage_pct": 95.7576,
+        "gap_pp": -1.8182
+      },
+      "best_week": {
+        "week_start": "2022-10-09",
+        "week_end": "2022-10-16",
+        "denominator": 2233,
+        "with_hits": 2086,
+        "without_hits": 1984,
+        "net": 102,
+        "with_coverage_pct": 93.4169,
+        "without_coverage_pct": 88.8491,
+        "gap_pp": 4.5678
+      },
+      "positive_weeks": 4,
+      "total_weeks": 6,
+      "note": "weekly cells follow the first eligible day of the order, so they do not add up to the whole-period count"
+    }
+  },
+  "outage_at_first_look": {
+    "first_look_blanked": {
+      "denominator": 877,
+      "with_hits": 837,
+      "without_hits": 807,
+      "net": 30,
+      "with_coverage_pct": 95.439,
+      "without_coverage_pct": 92.0182,
+      "gap_pp": 3.4208
+    },
+    "rest": {
+      "denominator": 7293,
+      "with_hits": 6814,
+      "without_hits": 6652,
+      "net": 162,
+      "with_coverage_pct": 93.4321,
+      "without_coverage_pct": 91.2108,
+      "gap_pp": 2.2213
+    }
+  },
+  "boundary_orders": {
+    "removed": {
+      "carry_in_orders": 16,
+      "unknown_outcome_orders": 0,
+      "overlap": 0,
+      "removed_total": 16
+    },
+    "original": {
+      "denominator": 8170,
+      "with_hits": 7651,
+      "without_hits": 7459,
+      "net": 192,
+      "gap_pp": 2.3501
+    },
+    "replay_after_removal": {
+      "denominator": 8154,
+      "with_hits": 7635,
+      "without_hits": 7443,
+      "net": 192,
+      "gap_pp": 2.3547,
+      "alerts_with": 175930,
+      "alerts_without": 176182,
+      "note": "both sides replay from scratch on the reduced pool; the quota is not re-optimised, so a few rounds change hands"
+    }
+  },
+  "cases": {
+    "rescued_by_the_column": {
+      "order_id": 10496,
+      "region_id": 35,
+      "first_eligible_snapshot": "2022-10-15 10:30:00",
+      "deadline": "2022-10-15 13:00:00",
+      "minutes_to_deadline_at_first_look": 150.0,
+      "load_at_first_look": 43,
+      "candidates_in_round": 413,
+      "rank_by_with_score": 161,
+      "rank_by_without_score": 362,
+      "rank_by_with_at_alert": 16,
+      "candidates_in_with_alert_round": 319,
+      "rank_by_without_at_alert": null,
+      "candidates_in_without_alert_round": null,
+      "with_alerted": true,
+      "without_alerted": false,
+      "with_alert_round": "2022-10-15 11:30:00",
+      "without_alert_round": null,
+      "with_lead_minutes": 90.0,
+      "without_lead_minutes": null,
+      "late": true
+    },
+    "crowded_out_by_the_column": {
+      "order_id": 20536,
+      "region_id": 43,
+      "first_eligible_snapshot": "2022-10-23 08:30:00",
+      "deadline": "2022-10-23 11:00:00",
+      "minutes_to_deadline_at_first_look": 150.0,
+      "load_at_first_look": 13,
+      "candidates_in_round": 333,
+      "rank_by_with_score": 277,
+      "rank_by_without_score": 250,
+      "rank_by_with_at_alert": null,
+      "candidates_in_with_alert_round": null,
+      "rank_by_without_at_alert": 18,
+      "candidates_in_without_alert_round": 341,
+      "with_alerted": false,
+      "without_alerted": true,
+      "with_alert_round": null,
+      "without_alert_round": "2022-10-23 09:30:00",
+      "with_lead_minutes": null,
+      "without_lead_minutes": 90.0,
+      "late": true
+    }
+  }
+}

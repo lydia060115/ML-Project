@@ -1,0 +1,1906 @@
+[
+ {
+  "tag": "Case round 1",
+  "source": "shipped with C's demo",
+  "meta": {
+   "region": 53,
+   "snapshot": 1662021000,
+   "time_label": "2022-09-01 08:30",
+   "strategy": "LightGBM classifier (overdue probability, desc; alerted orders removed)"
+  },
+  "pool": {
+   "size": 89,
+   "known_late": 47
+  },
+  "day_known_late": 73,
+  "out_of_pool_late": 26,
+  "lists": {
+   "5": [
+    {
+     "rank": 1,
+     "order_id": 5343847,
+     "remain_min": 150,
+     "score": 0.2213,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 3046360,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 3981626,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 4621351,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 4828328,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    }
+   ],
+   "10": [
+    {
+     "rank": 1,
+     "order_id": 5343847,
+     "remain_min": 150,
+     "score": 0.2213,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 5077513,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 5891389,
+     "remain_min": 150,
+     "score": 0.2212,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 4722637,
+     "remain_min": 1590,
+     "score": 0.2103,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 5579537,
+     "remain_min": 150,
+     "score": 0.2085,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 6,
+     "order_id": 3725881,
+     "remain_min": 150,
+     "score": 0.2084,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 7,
+     "order_id": 5456290,
+     "remain_min": 150,
+     "score": 0.2084,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 8,
+     "order_id": 4238622,
+     "remain_min": 1710,
+     "score": 0.2071,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 9,
+     "order_id": 1519457,
+     "remain_min": 1830,
+     "score": 0.187,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 10,
+     "order_id": 4927301,
+     "remain_min": 1830,
+     "score": 0.1779,
+     "late": false,
+     "lead_min": null
+    }
+   ],
+   "20": [
+    {
+     "rank": 1,
+     "order_id": 2960048,
+     "remain_min": 150,
+     "score": 0.1699,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 2,
+     "order_id": 6128480,
+     "remain_min": 150,
+     "score": 0.1699,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 3,
+     "order_id": 4263974,
+     "remain_min": 150,
+     "score": 0.1658,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 4,
+     "order_id": 4658515,
+     "remain_min": 150,
+     "score": 0.1658,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 5,
+     "order_id": 463630,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 6,
+     "order_id": 2529032,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 7,
+     "order_id": 2555347,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 8,
+     "order_id": 4524714,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 9,
+     "order_id": 2343716,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 10,
+     "order_id": 2776849,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 11,
+     "order_id": 2850178,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 12,
+     "order_id": 3075163,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 13,
+     "order_id": 3104013,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 14,
+     "order_id": 3179003,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 15,
+     "order_id": 5105727,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 16,
+     "order_id": 169503,
+     "remain_min": 150,
+     "score": 0.1634,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 17,
+     "order_id": 1729470,
+     "remain_min": 150,
+     "score": 0.1634,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 18,
+     "order_id": 3874995,
+     "remain_min": 150,
+     "score": 0.1634,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 19,
+     "order_id": 4179451,
+     "remain_min": 150,
+     "score": 0.1634,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 20,
+     "order_id": 4259807,
+     "remain_min": 150,
+     "score": 0.1634,
+     "late": false,
+     "lead_min": null
+    }
+   ]
+  },
+  "candidate_rows": [
+   {
+    "rank": 1,
+    "order_id": 2960048,
+    "remain_min": 150,
+    "score": 0.1699,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 2,
+    "order_id": 6128480,
+    "remain_min": 150,
+    "score": 0.1699,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 3,
+    "order_id": 4263974,
+    "remain_min": 150,
+    "score": 0.1658,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 4,
+    "order_id": 4658515,
+    "remain_min": 150,
+    "score": 0.1658,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 5,
+    "order_id": 463630,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 6,
+    "order_id": 2529032,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 7,
+    "order_id": 2555347,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 8,
+    "order_id": 4524714,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 9,
+    "order_id": 2343716,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 10,
+    "order_id": 2776849,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 11,
+    "order_id": 2850178,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 12,
+    "order_id": 3075163,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 13,
+    "order_id": 3104013,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 14,
+    "order_id": 3179003,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 15,
+    "order_id": 5105727,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 16,
+    "order_id": 169503,
+    "remain_min": 150,
+    "score": 0.1634,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 17,
+    "order_id": 1729470,
+    "remain_min": 150,
+    "score": 0.1634,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 18,
+    "order_id": 3874995,
+    "remain_min": 150,
+    "score": 0.1634,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 19,
+    "order_id": 4179451,
+    "remain_min": 150,
+    "score": 0.1634,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 20,
+    "order_id": 4259807,
+    "remain_min": 150,
+    "score": 0.1634,
+    "late": false,
+    "lead_min": null
+   }
+  ],
+  "hits": {
+   "5": 0,
+   "10": 3,
+   "20": 17
+  },
+  "median_lead": {
+   "5": null,
+   "10": 150.0,
+   "20": 150.0
+  }
+ },
+ {
+  "tag": "Case round 2",
+  "source": "shipped with C's demo",
+  "meta": {
+   "region": 54,
+   "snapshot": 1662715800,
+   "time_label": "2022-09-09 09:30",
+   "strategy": "LightGBM classifier (overdue probability, desc; alerted orders removed)"
+  },
+  "pool": {
+   "size": 390,
+   "known_late": 63
+  },
+  "day_known_late": 90,
+  "out_of_pool_late": 27,
+  "lists": {
+   "5": [
+    {
+     "rank": 1,
+     "order_id": 5240433,
+     "remain_min": 90,
+     "score": 0.1285,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 130090,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 1952686,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 3813383,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 4210467,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": true,
+     "lead_min": 90
+    }
+   ],
+   "10": [
+    {
+     "rank": 1,
+     "order_id": 5240433,
+     "remain_min": 90,
+     "score": 0.1285,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 3813383,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 5762355,
+     "remain_min": 90,
+     "score": 0.1258,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 25754,
+     "remain_min": 90,
+     "score": 0.1211,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 4980434,
+     "remain_min": 90,
+     "score": 0.1211,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 6,
+     "order_id": 3830612,
+     "remain_min": 90,
+     "score": 0.1138,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 7,
+     "order_id": 3856146,
+     "remain_min": 90,
+     "score": 0.1138,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 8,
+     "order_id": 6131153,
+     "remain_min": 90,
+     "score": 0.1138,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 9,
+     "order_id": 1977979,
+     "remain_min": 210,
+     "score": 0.0685,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 10,
+     "order_id": 907574,
+     "remain_min": 210,
+     "score": 0.0677,
+     "late": false,
+     "lead_min": null
+    }
+   ],
+   "20": [
+    {
+     "rank": 1,
+     "order_id": 907574,
+     "remain_min": 210,
+     "score": 0.0677,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 1699538,
+     "remain_min": 210,
+     "score": 0.0677,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 2189051,
+     "remain_min": 210,
+     "score": 0.0677,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 4,
+     "order_id": 2389612,
+     "remain_min": 210,
+     "score": 0.0677,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 5,
+     "order_id": 5480817,
+     "remain_min": 90,
+     "score": 0.0548,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 6,
+     "order_id": 4784507,
+     "remain_min": 90,
+     "score": 0.0544,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 7,
+     "order_id": 1056034,
+     "remain_min": 210,
+     "score": 0.0519,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 8,
+     "order_id": 405776,
+     "remain_min": 210,
+     "score": 0.0513,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 9,
+     "order_id": 1106300,
+     "remain_min": 210,
+     "score": 0.0513,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 10,
+     "order_id": 1239464,
+     "remain_min": 210,
+     "score": 0.0513,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 11,
+     "order_id": 4731966,
+     "remain_min": 210,
+     "score": 0.0513,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 12,
+     "order_id": 2320627,
+     "remain_min": 210,
+     "score": 0.051,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 13,
+     "order_id": 2555888,
+     "remain_min": 210,
+     "score": 0.051,
+     "late": true,
+     "lead_min": 210
+    },
+    {
+     "rank": 14,
+     "order_id": 326097,
+     "remain_min": 330,
+     "score": 0.0487,
+     "late": true,
+     "lead_min": 330
+    },
+    {
+     "rank": 15,
+     "order_id": 1353153,
+     "remain_min": 330,
+     "score": 0.0487,
+     "late": true,
+     "lead_min": 330
+    },
+    {
+     "rank": 16,
+     "order_id": 2953212,
+     "remain_min": 1530,
+     "score": 0.0478,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 17,
+     "order_id": 4208716,
+     "remain_min": 1530,
+     "score": 0.0478,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 18,
+     "order_id": 2391331,
+     "remain_min": 450,
+     "score": 0.0477,
+     "late": true,
+     "lead_min": 450
+    },
+    {
+     "rank": 19,
+     "order_id": 1241353,
+     "remain_min": 210,
+     "score": 0.0472,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 20,
+     "order_id": 2807329,
+     "remain_min": 570,
+     "score": 0.0453,
+     "late": false,
+     "lead_min": null
+    }
+   ]
+  },
+  "candidate_rows": [
+   {
+    "rank": 1,
+    "order_id": 907574,
+    "remain_min": 210,
+    "score": 0.0677,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 2,
+    "order_id": 1699538,
+    "remain_min": 210,
+    "score": 0.0677,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 3,
+    "order_id": 2189051,
+    "remain_min": 210,
+    "score": 0.0677,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 4,
+    "order_id": 2389612,
+    "remain_min": 210,
+    "score": 0.0677,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 5,
+    "order_id": 5480817,
+    "remain_min": 90,
+    "score": 0.0548,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 6,
+    "order_id": 4784507,
+    "remain_min": 90,
+    "score": 0.0544,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 7,
+    "order_id": 1056034,
+    "remain_min": 210,
+    "score": 0.0519,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 8,
+    "order_id": 405776,
+    "remain_min": 210,
+    "score": 0.0513,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 9,
+    "order_id": 1106300,
+    "remain_min": 210,
+    "score": 0.0513,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 10,
+    "order_id": 1239464,
+    "remain_min": 210,
+    "score": 0.0513,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 11,
+    "order_id": 4731966,
+    "remain_min": 210,
+    "score": 0.0513,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 12,
+    "order_id": 2320627,
+    "remain_min": 210,
+    "score": 0.051,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 13,
+    "order_id": 2555888,
+    "remain_min": 210,
+    "score": 0.051,
+    "late": true,
+    "lead_min": 210
+   },
+   {
+    "rank": 14,
+    "order_id": 326097,
+    "remain_min": 330,
+    "score": 0.0487,
+    "late": true,
+    "lead_min": 330
+   },
+   {
+    "rank": 15,
+    "order_id": 1353153,
+    "remain_min": 330,
+    "score": 0.0487,
+    "late": true,
+    "lead_min": 330
+   },
+   {
+    "rank": 16,
+    "order_id": 2953212,
+    "remain_min": 1530,
+    "score": 0.0478,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 17,
+    "order_id": 4208716,
+    "remain_min": 1530,
+    "score": 0.0478,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 18,
+    "order_id": 2391331,
+    "remain_min": 450,
+    "score": 0.0477,
+    "late": true,
+    "lead_min": 450
+   },
+   {
+    "rank": 19,
+    "order_id": 1241353,
+    "remain_min": 210,
+    "score": 0.0472,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 20,
+    "order_id": 2807329,
+    "remain_min": 570,
+    "score": 0.0453,
+    "late": false,
+    "lead_min": null
+   }
+  ],
+  "hits": {
+   "5": 1,
+   "10": 1,
+   "20": 13
+  },
+  "median_lead": {
+   "5": 90.0,
+   "10": 210.0,
+   "20": 210.0
+  }
+ },
+ {
+  "tag": "Case round 3",
+  "source": "shipped with C's demo",
+  "meta": {
+   "region": 53,
+   "snapshot": 1661589000,
+   "time_label": "2022-08-27 08:30",
+   "strategy": "LightGBM classifier (overdue probability, desc; alerted orders removed)"
+  },
+  "pool": {
+   "size": 103,
+   "known_late": 45
+  },
+  "day_known_late": 95,
+  "out_of_pool_late": 50,
+  "lists": {
+   "5": [
+    {
+     "rank": 1,
+     "order_id": 3852713,
+     "remain_min": 150,
+     "score": 0.3793,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 3962599,
+     "remain_min": 150,
+     "score": 0.3793,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 4064025,
+     "remain_min": 150,
+     "score": 0.3793,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 5702359,
+     "remain_min": 150,
+     "score": 0.3793,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 3690631,
+     "remain_min": 150,
+     "score": 0.3792,
+     "late": false,
+     "lead_min": null
+    }
+   ],
+   "10": [
+    {
+     "rank": 1,
+     "order_id": 4686449,
+     "remain_min": 270,
+     "score": 0.2624,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 4966600,
+     "remain_min": 1590,
+     "score": 0.2584,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 3,
+     "order_id": 455936,
+     "remain_min": 1590,
+     "score": 0.2583,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 2786350,
+     "remain_min": 1590,
+     "score": 0.2583,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 600107,
+     "remain_min": 1590,
+     "score": 0.2546,
+     "late": true,
+     "lead_min": 1590
+    },
+    {
+     "rank": 6,
+     "order_id": 1791616,
+     "remain_min": 1590,
+     "score": 0.2358,
+     "late": true,
+     "lead_min": 1590
+    },
+    {
+     "rank": 7,
+     "order_id": 30793,
+     "remain_min": 1710,
+     "score": 0.2277,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 8,
+     "order_id": 2459014,
+     "remain_min": 1710,
+     "score": 0.2277,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 9,
+     "order_id": 5822198,
+     "remain_min": 1950,
+     "score": 0.2206,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 10,
+     "order_id": 1874763,
+     "remain_min": 3030,
+     "score": 0.2192,
+     "late": true,
+     "lead_min": 3030
+    }
+   ],
+   "20": [
+    {
+     "rank": 1,
+     "order_id": 600107,
+     "remain_min": 1590,
+     "score": 0.2546,
+     "late": true,
+     "lead_min": 1590
+    },
+    {
+     "rank": 2,
+     "order_id": 1874763,
+     "remain_min": 3030,
+     "score": 0.2192,
+     "late": true,
+     "lead_min": 3030
+    },
+    {
+     "rank": 3,
+     "order_id": 4280724,
+     "remain_min": 1619,
+     "score": 0.2092,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 3933315,
+     "remain_min": 3150,
+     "score": 0.185,
+     "late": true,
+     "lead_min": 3150
+    },
+    {
+     "rank": 5,
+     "order_id": 5360064,
+     "remain_min": 3270,
+     "score": 0.1808,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 6,
+     "order_id": 4376116,
+     "remain_min": 2070,
+     "score": 0.1659,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 7,
+     "order_id": 4267443,
+     "remain_min": 150,
+     "score": 0.1658,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 8,
+     "order_id": 5573725,
+     "remain_min": 150,
+     "score": 0.1658,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 9,
+     "order_id": 440878,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 10,
+     "order_id": 1626885,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 11,
+     "order_id": 1714539,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 12,
+     "order_id": 2135518,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 13,
+     "order_id": 2631448,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 14,
+     "order_id": 3210661,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 15,
+     "order_id": 5339011,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 16,
+     "order_id": 5765565,
+     "remain_min": 150,
+     "score": 0.1657,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 17,
+     "order_id": 2229264,
+     "remain_min": 150,
+     "score": 0.1655,
+     "late": true,
+     "lead_min": 150
+    },
+    {
+     "rank": 18,
+     "order_id": 5425216,
+     "remain_min": 150,
+     "score": 0.1652,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 19,
+     "order_id": 4832069,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 20,
+     "order_id": 5273452,
+     "remain_min": 150,
+     "score": 0.1635,
+     "late": false,
+     "lead_min": null
+    }
+   ]
+  },
+  "candidate_rows": [
+   {
+    "rank": 1,
+    "order_id": 600107,
+    "remain_min": 1590,
+    "score": 0.2546,
+    "late": true,
+    "lead_min": 1590
+   },
+   {
+    "rank": 2,
+    "order_id": 1874763,
+    "remain_min": 3030,
+    "score": 0.2192,
+    "late": true,
+    "lead_min": 3030
+   },
+   {
+    "rank": 3,
+    "order_id": 4280724,
+    "remain_min": 1619,
+    "score": 0.2092,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 4,
+    "order_id": 3933315,
+    "remain_min": 3150,
+    "score": 0.185,
+    "late": true,
+    "lead_min": 3150
+   },
+   {
+    "rank": 5,
+    "order_id": 5360064,
+    "remain_min": 3270,
+    "score": 0.1808,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 6,
+    "order_id": 4376116,
+    "remain_min": 2070,
+    "score": 0.1659,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 7,
+    "order_id": 4267443,
+    "remain_min": 150,
+    "score": 0.1658,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 8,
+    "order_id": 5573725,
+    "remain_min": 150,
+    "score": 0.1658,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 9,
+    "order_id": 440878,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 10,
+    "order_id": 1626885,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 11,
+    "order_id": 1714539,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 12,
+    "order_id": 2135518,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 13,
+    "order_id": 2631448,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 14,
+    "order_id": 3210661,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 15,
+    "order_id": 5339011,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 16,
+    "order_id": 5765565,
+    "remain_min": 150,
+    "score": 0.1657,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 17,
+    "order_id": 2229264,
+    "remain_min": 150,
+    "score": 0.1655,
+    "late": true,
+    "lead_min": 150
+   },
+   {
+    "rank": 18,
+    "order_id": 5425216,
+    "remain_min": 150,
+    "score": 0.1652,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 19,
+    "order_id": 4832069,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 20,
+    "order_id": 5273452,
+    "remain_min": 150,
+    "score": 0.1635,
+    "late": false,
+    "lead_min": null
+   }
+  ],
+  "hits": {
+   "5": 0,
+   "10": 3,
+   "20": 14
+  },
+  "median_lead": {
+   "5": null,
+   "10": 1590.0,
+   "20": 150.0
+  }
+ },
+ {
+  "tag": "D case",
+  "source": "selected by D",
+  "meta": {
+   "region": 54,
+   "snapshot": 1662809400,
+   "time_label": "2022-09-10 11:30",
+   "strategy": "LightGBM classifier (overdue probability, desc; alerted orders removed)"
+  },
+  "pool": {
+   "size": 440,
+   "known_late": 108
+  },
+  "day_known_late": 181,
+  "out_of_pool_late": 73,
+  "lists": {
+   "5": [
+    {
+     "rank": 1,
+     "order_id": 5027713,
+     "remain_min": 90,
+     "score": 0.1325,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 972893,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 3,
+     "order_id": 982696,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 4,
+     "order_id": 2395517,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 5,
+     "order_id": 2649829,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    }
+   ],
+   "10": [
+    {
+     "rank": 1,
+     "order_id": 5027713,
+     "remain_min": 90,
+     "score": 0.1325,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 3779910,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 3,
+     "order_id": 4637091,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 4,
+     "order_id": 4765567,
+     "remain_min": 90,
+     "score": 0.13,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 5,
+     "order_id": 3160215,
+     "remain_min": 90,
+     "score": 0.1293,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 6,
+     "order_id": 4202250,
+     "remain_min": 90,
+     "score": 0.1293,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 7,
+     "order_id": 4369058,
+     "remain_min": 90,
+     "score": 0.1293,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 8,
+     "order_id": 4627055,
+     "remain_min": 90,
+     "score": 0.1293,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 9,
+     "order_id": 2087173,
+     "remain_min": 90,
+     "score": 0.1289,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 10,
+     "order_id": 95565,
+     "remain_min": 90,
+     "score": 0.1286,
+     "late": true,
+     "lead_min": 90
+    }
+   ],
+   "20": [
+    {
+     "rank": 1,
+     "order_id": 5027713,
+     "remain_min": 90,
+     "score": 0.1325,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 2,
+     "order_id": 5513377,
+     "remain_min": 90,
+     "score": 0.1286,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 3,
+     "order_id": 4206238,
+     "remain_min": 90,
+     "score": 0.1259,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 4,
+     "order_id": 5175325,
+     "remain_min": 90,
+     "score": 0.1259,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 5,
+     "order_id": 4412978,
+     "remain_min": 90,
+     "score": 0.1252,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 6,
+     "order_id": 38432,
+     "remain_min": 90,
+     "score": 0.1246,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 7,
+     "order_id": 2203051,
+     "remain_min": 90,
+     "score": 0.1246,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 8,
+     "order_id": 2211690,
+     "remain_min": 90,
+     "score": 0.1246,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 9,
+     "order_id": 2694189,
+     "remain_min": 90,
+     "score": 0.1246,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 10,
+     "order_id": 3077730,
+     "remain_min": 90,
+     "score": 0.1124,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 11,
+     "order_id": 1479615,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 12,
+     "order_id": 1725720,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 13,
+     "order_id": 2161172,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 14,
+     "order_id": 4352443,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 15,
+     "order_id": 4392600,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 16,
+     "order_id": 4505420,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": false,
+     "lead_min": null
+    },
+    {
+     "rank": 17,
+     "order_id": 4620745,
+     "remain_min": 90,
+     "score": 0.112,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 18,
+     "order_id": 3695814,
+     "remain_min": 90,
+     "score": 0.1114,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 19,
+     "order_id": 2383,
+     "remain_min": 90,
+     "score": 0.1108,
+     "late": true,
+     "lead_min": 90
+    },
+    {
+     "rank": 20,
+     "order_id": 2363554,
+     "remain_min": 90,
+     "score": 0.1108,
+     "late": true,
+     "lead_min": 90
+    }
+   ]
+  },
+  "candidate_rows": [
+   {
+    "rank": 1,
+    "order_id": 5027713,
+    "remain_min": 90,
+    "score": 0.1325,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 2,
+    "order_id": 5513377,
+    "remain_min": 90,
+    "score": 0.1286,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 3,
+    "order_id": 4206238,
+    "remain_min": 90,
+    "score": 0.1259,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 4,
+    "order_id": 5175325,
+    "remain_min": 90,
+    "score": 0.1259,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 5,
+    "order_id": 4412978,
+    "remain_min": 90,
+    "score": 0.1252,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 6,
+    "order_id": 38432,
+    "remain_min": 90,
+    "score": 0.1246,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 7,
+    "order_id": 2203051,
+    "remain_min": 90,
+    "score": 0.1246,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 8,
+    "order_id": 2211690,
+    "remain_min": 90,
+    "score": 0.1246,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 9,
+    "order_id": 2694189,
+    "remain_min": 90,
+    "score": 0.1246,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 10,
+    "order_id": 3077730,
+    "remain_min": 90,
+    "score": 0.1124,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 11,
+    "order_id": 1479615,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 12,
+    "order_id": 1725720,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 13,
+    "order_id": 2161172,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 14,
+    "order_id": 4352443,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 15,
+    "order_id": 4392600,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 16,
+    "order_id": 4505420,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": false,
+    "lead_min": null
+   },
+   {
+    "rank": 17,
+    "order_id": 4620745,
+    "remain_min": 90,
+    "score": 0.112,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 18,
+    "order_id": 3695814,
+    "remain_min": 90,
+    "score": 0.1114,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 19,
+    "order_id": 2383,
+    "remain_min": 90,
+    "score": 0.1108,
+    "late": true,
+    "lead_min": 90
+   },
+   {
+    "rank": 20,
+    "order_id": 2363554,
+    "remain_min": 90,
+    "score": 0.1108,
+    "late": true,
+    "lead_min": 90
+   }
+  ],
+  "hits": {
+   "5": 4,
+   "10": 8,
+   "20": 15
+  },
+  "median_lead": {
+   "5": 90.0,
+   "10": 90.0,
+   "20": 90.0
+  }
+ }
+]
