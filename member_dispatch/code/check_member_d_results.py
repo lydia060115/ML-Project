@@ -115,9 +115,12 @@ def run_route(inst, table, route, response, block):
         if block is not None and steps == block['after_stops'] + 1:
             clock += block['minutes']
     distance += inst['distance'][here][0]
+    back = clock + table[here][0]
+    overrun = max(0.0, back - nodes[0]['due'])
     return {'served_on_time': served, 'late_stops': late, 'lateness_minutes': lateness,
             'worst_lateness_minutes': worst, 'unserved': dropped, 'distance': distance,
-            'couriers': 1}
+            'couriers': 1, 'depot_overrun': overrun,
+            'depot_overrun_vehicles': 1 if overrun > 1e-9 else 0}
 
 
 def run_resplit(inst, table, route, block):
@@ -126,11 +129,16 @@ def run_resplit(inst, table, route, block):
     distance = 0.0
     served = dropped = 0
     segments, stops, load = 0, 0, 0.0
+    overrun, overrun_vehicles = 0.0, 0
     steps = 0
     for nxt in route[1:-1]:
         start = max(clock + table[here][nxt], nodes[nxt]['ready'])
         if (start > nodes[nxt]['due'] + 1e-9 or load + nodes[nxt]['demand'] > inst['capacity'] + 1e-9) and stops:
             distance += inst['distance'][here][0]
+            back = clock + table[here][0]
+            if back > nodes[0]['due'] + 1e-9:
+                overrun += back - nodes[0]['due']
+                overrun_vehicles += 1
             segments += 1
             clock, here, stops, load = nodes[0]['ready'], 0, 0, 0.0
             start = max(clock + table[here][nxt], nodes[nxt]['ready'])
@@ -147,10 +155,15 @@ def run_resplit(inst, table, route, block):
         if block is not None and steps == block['after_stops'] + 1:
             clock += block['minutes']
     distance += inst['distance'][here][0]
+    back = clock + table[here][0]
+    if back > nodes[0]['due'] + 1e-9:
+        overrun += back - nodes[0]['due']
+        overrun_vehicles += 1
     segments += 1 if stops else 0
     return {'served_on_time': served, 'late_stops': 0, 'lateness_minutes': 0.0,
             'worst_lateness_minutes': 0.0, 'unserved': dropped, 'distance': distance,
-            'couriers': segments}
+            'couriers': segments, 'depot_overrun': overrun,
+            'depot_overrun_vehicles': overrun_vehicles}
 
 
 def scenario(inst, routes, response, family, level, seed):
@@ -158,14 +171,17 @@ def scenario(inst, routes, response, family, level, seed):
     table = travel_table(inst, family, level, rng)
     block = block_of(routes, level, rng) if family == 'courier_block' else None
     total = {'served_on_time': 0, 'late_stops': 0, 'lateness_minutes': 0.0,
-             'worst_lateness_minutes': 0.0, 'unserved': 0, 'distance': 0.0, 'couriers': 0}
+             'worst_lateness_minutes': 0.0, 'unserved': 0, 'distance': 0.0, 'couriers': 0,
+             'depot_overrun_minutes': 0.0, 'depot_overrun_vehicles': 0}
     for index, route in enumerate(routes):
         gate = block if (block is not None and block['route'] == index) else None
         row = run_resplit(inst, table, route, gate) if response == 'resplit' \
             else run_route(inst, table, route, response, gate)
-        for key in ('served_on_time', 'late_stops', 'unserved', 'distance', 'couriers'):
+        for key in ('served_on_time', 'late_stops', 'unserved', 'distance', 'couriers',
+                    'depot_overrun_vehicles'):
             total[key] += row[key]
         total['lateness_minutes'] += row['lateness_minutes']
+        total['depot_overrun_minutes'] += row['depot_overrun']
         total['worst_lateness_minutes'] = max(total['worst_lateness_minutes'], row['worst_lateness_minutes'])
     return total
 
@@ -202,6 +218,8 @@ def main():
         block = report['instances'][name]
         assert block['control']['late_stops'] == 0 and block['control']['served_on_time'] == 100, \
             f'{name}: stored control is not clean'
+        assert block['control']['depot_overrun_vehicles'] == 0, \
+            f'{name}: stored control breaks the depot deadline'
 
         for family, levels in FAMILIES.items():
             for level in levels:
@@ -211,17 +229,20 @@ def main():
                     for response in ('as_is', 'shed', 'resplit'):
                         mine = scenario(inst, routes, response, family, level, seed)
                         theirs = record['responses'][response]
-                        for key in ('served_on_time', 'late_stops', 'unserved', 'couriers'):
+                        for key in ('served_on_time', 'late_stops', 'unserved', 'couriers',
+                                    'depot_overrun_vehicles'):
                             assert mine[key] == theirs[key], f'{name} {family} {level} {seed} {response} {key}: ' \
                                                             f'{mine[key]} vs {theirs[key]}'
-                        for key in ('lateness_minutes', 'distance'):
+                        for key in ('lateness_minutes', 'distance', 'depot_overrun_minutes'):
                             delta = abs(mine[key] - theirs[key])
                             worst_gap = max(worst_gap, delta)
                             assert delta < 1e-6, f'{name} {family} {level} {seed} {response} {key}: {delta}'
                         row = csv_index[(name, family, float(level), seed, response)]
                         assert int(row['late_stops']) == theirs['late_stops']
                         assert int(row['unserved']) == theirs['unserved']
+                        assert int(row['depot_overrun_vehicles']) == theirs['depot_overrun_vehicles']
                         assert abs(float(row['distance']) - theirs['distance']) < 1e-2
+                        assert abs(float(row['depot_overrun_minutes']) - theirs['depot_overrun_minutes']) < 1e-2
                         # invariants on the stored values
                         assert theirs['served_on_time'] + theirs['unserved'] + theirs['late_stops'] == 100
                         if response == 'shed':

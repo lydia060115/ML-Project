@@ -61,10 +61,14 @@ def main():
                                          "late_stops": out["late_stops"],
                                          "lateness_minutes": round(out["lateness_minutes"], 3),
                                          "unserved": out["unserved"],
+                                         "depot_overrun_vehicles": out["depot_overrun_vehicles"],
+                                         "depot_overrun_minutes": round(out["depot_overrun_minutes"], 3),
                                          "distance": round(out["distance"], 3)})
                     cell[key] = {
                         response: {"mean_late_stops": round(sum(r["late_stops"] for r in acc[response]) / args.seeds, 2),
                                    "mean_couriers": round(sum(r["couriers"] for r in acc[response]) / args.seeds, 2),
+                                   "mean_depot_vehicles": round(sum(r["depot_overrun_vehicles"] for r in acc[response]) / args.seeds, 2),
+                                   "mean_depot_minutes": round(sum(r["depot_overrun_minutes"] for r in acc[response]) / args.seeds, 2),
                                    "mean_distance": round(sum(r["distance"] for r in acc[response]) / args.seeds, 2)}
                         for response in RESPONSES}
                 block["cells"].append(cell)
