@@ -73,7 +73,9 @@ def main():
                         for response in RESPONSES}
                 block["cells"].append(cell)
         report["instances"][name] = block
-        first = block["cells"][3]  # travel_multiplier 1.25
+        first = next(cell for cell in block["cells"]
+                     if cell.get("family") == "travel_multiplier"
+                     and abs(float(cell.get("level", 0)) - 1.25) < 1e-9)
         print(f"{name}: x1.25 late A {first['cheapest_insertion']['as_is']['mean_late_stops']:5.1f} "
               f"B {first['member_b']['as_is']['mean_late_stops']:5.1f} | couriers A "
               f"{first['cheapest_insertion']['resplit']['mean_couriers']:5.1f} B "
