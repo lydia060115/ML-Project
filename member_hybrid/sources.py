@@ -10,9 +10,9 @@ import tempfile
 HERE = Path(__file__).resolve().parent
 CACHE = HERE / "cache"
 WS = Path(os.environ.get("HYBRID_WORKSPACE", HERE.parents[1]))
-REPO = Path(os.environ.get("HYBRID_SOURCE_REPO", WS / ".member-b-github")).resolve()
+REPO = Path(os.environ.get("HYBRID_SOURCE_REPO", HERE.parent)).resolve()
 BINPUT = WS / "B_robustness" / "inputs"
-RAW = WS / "final project" / "0000 (1).parquet"
+RAW = Path(os.environ.get("HYBRID_RAW", WS / "final project" / "0000 (1).parquet"))
 EARLY = Path(os.environ.get("HYBRID_B_EARLY", Path(tempfile.gettempdir()) / "b_top10_01a20d64_fit"))
 REV = dict(a="73988716833ef63857978f8673b08a6a472d61fd", b="b825d8fa185d1a02f9b2ccfbe24f3fb1933be6ac", c="4e84430bd289299ada6aa99ad9bad308ab68a109", d="065f4557ba0a03b292f318df79f3441dbbd49dbd")
 CBASE = "member_c/topk_optimization/"
@@ -56,7 +56,6 @@ def setup():
     sys.path[:0] = [str(a.parent),str(bfile("models.py").parent),str(bfile("top10/eta_candidate.py").parent),str(cfile("fit_optimization.py").parent)]
 def archive():
     supplied = os.getenv("HYBRID_TEST_A")
-    paths = [Path(supplied)] if supplied else list((Path.home()/"Documents"/"xwechat_files").glob("*/msg/file/*/DS4023_test_A.zip"))
-    if not paths:
+    if not supplied:
         raise FileNotFoundError("Set HYBRID_TEST_A to DS4023_test_A.zip")
-    return check(paths[0],"c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc")
+    return check(Path(supplied),"c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc")

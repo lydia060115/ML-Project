@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "python_parsed": 18,
+  "new_text_credential_pattern_hits": 0,
+  "checked_local_doc_links": 193,
+  "missing_links": [],
+  "scope": "candidate changed/new files; historical supplement source bytes preserved"
+}

@@ -27,15 +27,21 @@
 在仓库根目录使用自己的 Python 环境运行。
 
 ```powershell
-python -m pip install -r member_a/requirements.txt
-python member_a/code/pickup_benchmark.py build 'D:/path/0000.parquet' 'D:/path/new_validation_bundle'
-python member_a/code/pickup_benchmark.py build-test 'D:/path/0000.parquet' 'D:/path/new_test_bundle'
-python member_a/code/pickup_benchmark.py score 'D:/path/new_test_bundle' 'D:/path/model_scores.parquet' 'D:/path/test_metrics.json' --split test
+python -m pip install -r member_a/code/member_a/requirements.txt
+python member_a/code/member_a/code/pickup_benchmark.py build 'D:/path/0000.parquet' 'D:/path/new_validation_bundle'
+python member_a/code/member_a/code/pickup_benchmark.py build-test 'D:/path/0000.parquet' 'D:/path/new_test_bundle'
+python member_a/code/member_a/code/pickup_benchmark.py score 'D:/path/new_test_bundle' 'D:/path/model_scores.parquet' 'D:/path/test_metrics.json' --split test
 ```
 
 模型提交四列 `region_id, snapshot, order_id, score`，分数越高越优先，每个候选键恰好出现一次。生成独立测试扰动时，使用生成器的 `--splits test` 参数。
 
 截至当前，原始与模型输入数据、运行环境及大体积分数文件通过组内原数据包交接。本目录包含可读代码、验证成绩与输入指纹。
+
+以上命令相对于整合仓库根目录；本文其他 `code/`、`results/` 等相对路径均相对于本文件所在目录。数据获取和原始 ZIP 字节约束见根目录 `DATA_ACCESS.md`。
+
+## RankETPA 适配资料
+
+根目录两个历史 ZIP 是独立研究归档。受限共同候选（每配送员每轮最多 24 单）上的结果不能与全量 W2 混为同一实验，也不是原论文分数的复现。完整受控实验的所有权重和运行输入未全部包含在两个 ZIP 中。可分享副本和外部输入要求见 `docs/RANKETPA_PORTABILITY.md`；保留原件，不以修改后的归档替换原实验指纹。
 
 ## 解释范围
 

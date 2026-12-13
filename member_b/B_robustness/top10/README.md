@@ -35,7 +35,7 @@ B4 和原版 B0、已有混合训练模型 B2 使用相同的七项原始输入�
 
 ## 使用模型
 
-在项目根目录运行。下例给已有的受扰验证快照评分，输出是按原顺序排列的 `region_id, snapshot, order_id, score` 四列。较高分数优先提醒。对其他输入使用相同字段，并选择新的输出文件名。[B4 模型配置](results/model_config.json) · [环境依赖](../requirements.txt)
+在 `member_b/` 目录运行（不是整合仓库根目录）。下例给已有的受扰验证快照评分，输出是按原顺序排列的 `region_id, snapshot, order_id, score` 四列。较高分数优先提醒。对其他输入使用相同字段，并选择新的输出文件名。[B4 模型配置](results/model_config.json) · [环境依赖](../requirements.txt)
 
 ```powershell
 python -X utf8 -B B_robustness/predict.py B_robustness/inputs/corrupted/validation_snapshots.parquet B_robustness/top10/B4_validation_scores.parquet --config B_robustness/top10/results/model_config.json

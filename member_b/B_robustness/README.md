@@ -67,3 +67,7 @@ python -X utf8 B_robustness/verify_delivery.py --recompute-scores 2>&1 | Tee-Obj
 ```powershell
 python -X utf8 B_robustness/predict.py "D:/path/test_snapshots.parquet" "D:/path/B_test_scores.parquet"
 ```
+
+## 整合仓库的命令目录
+
+本文以 `B_robustness/` 开始的命令相对于 `member_b/`。整合仓库根目录示例见根 README。`predict.py` 不指定配置时加载 B2；B4 必须显式传 `--config member_b/B_robustness/top10/results/model_config.json`。固定 W2 Mixed 验证包、K=10 的 B4 命中为 6,907；这不是多种子平均。

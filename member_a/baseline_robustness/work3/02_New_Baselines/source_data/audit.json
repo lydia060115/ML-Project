@@ -1,0 +1,195 @@
+{
+  "commits": {
+    "a": "73988716833ef63857978f8673b08a6a472d61fd",
+    "b": "b825d8fa185d1a02f9b2ccfbe24f3fb1933be6ac",
+    "c": "4e84430bd289299ada6aa99ad9bad308ab68a109",
+    "d": "065f4557ba0a03b292f318df79f3441dbbd49dbd"
+  },
+  "train_rows": 5453640,
+  "median": {
+    "remaining": 240.0,
+    "waiting": 159.0,
+    "clock_sin": 0.13052619222005157,
+    "clock_cos": -0.7071067811865477
+  },
+  "params": {
+    "memory": null,
+    "steps": [
+      [
+        "columntransformer",
+        "ColumnTransformer(transformers=[('numeric', StandardScaler(),\n                                 ['remaining', 'waiting', 'clock_sin',\n                                  'clock_cos']),\n                                ('region',\n                                 OneHotEncoder(handle_unknown='ignore'),\n                                 ['region_id'])])"
+      ],
+      [
+        "logisticregression",
+        "LogisticRegression(max_iter=300)"
+      ]
+    ],
+    "transform_input": null,
+    "verbose": false,
+    "columntransformer": "ColumnTransformer(transformers=[('numeric', StandardScaler(),\n                                 ['remaining', 'waiting', 'clock_sin',\n                                  'clock_cos']),\n                                ('region',\n                                 OneHotEncoder(handle_unknown='ignore'),\n                                 ['region_id'])])",
+    "logisticregression": "LogisticRegression(max_iter=300)",
+    "columntransformer__n_jobs": null,
+    "columntransformer__remainder": "drop",
+    "columntransformer__sparse_threshold": 0.3,
+    "columntransformer__transformer_weights": null,
+    "columntransformer__transformers": [
+      [
+        "numeric",
+        "StandardScaler()",
+        [
+          "remaining",
+          "waiting",
+          "clock_sin",
+          "clock_cos"
+        ]
+      ],
+      [
+        "region",
+        "OneHotEncoder(handle_unknown='ignore')",
+        [
+          "region_id"
+        ]
+      ]
+    ],
+    "columntransformer__verbose": false,
+    "columntransformer__verbose_feature_names_out": true,
+    "columntransformer__numeric": "StandardScaler()",
+    "columntransformer__region": "OneHotEncoder(handle_unknown='ignore')",
+    "columntransformer__numeric__copy": true,
+    "columntransformer__numeric__with_mean": true,
+    "columntransformer__numeric__with_std": true,
+    "columntransformer__region__categories": "auto",
+    "columntransformer__region__drop": null,
+    "columntransformer__region__dtype": "<class 'numpy.float64'>",
+    "columntransformer__region__feature_name_combiner": "concat",
+    "columntransformer__region__handle_unknown": "ignore",
+    "columntransformer__region__max_categories": null,
+    "columntransformer__region__min_frequency": null,
+    "columntransformer__region__sparse_output": true,
+    "logisticregression__C": 1.0,
+    "logisticregression__class_weight": null,
+    "logisticregression__dual": false,
+    "logisticregression__fit_intercept": true,
+    "logisticregression__intercept_scaling": 1,
+    "logisticregression__l1_ratio": 0.0,
+    "logisticregression__max_iter": 300,
+    "logisticregression__n_jobs": null,
+    "logisticregression__penalty": "deprecated",
+    "logisticregression__random_state": null,
+    "logisticregression__solver": "lbfgs",
+    "logisticregression__tol": 0.0001,
+    "logisticregression__verbose": 0,
+    "logisticregression__warm_start": false
+  },
+  "sklearn": "1.9.1",
+  "iterations": [
+    27
+  ],
+  "views": {
+    "testclean": {
+      "snapshot_sha": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "outcome_sha": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+      "rows": 2600831,
+      "orders": 332319,
+      "late": 8170,
+      "missing": 0,
+      "dates": "min   2022-09-25 00:00:00\nmax   2022-10-31 21:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "250f0229ec289d3019fe60023e38efbc935b0d9c30e0cfe009e352f4a4e4212b",
+      "LR10": "a3960ad4ca8406b142aa366ddf04146b4d537a9ee17f09d78d309488e2730a93",
+      "EDF5": "7e3880817cd453c1b3d787d76e696ad14804c127429cc94c7693b74def617967",
+      "LR5": "2172b6c39030e0d363988ff5d2d34db2a9ddeba49b065fa5513b09dabfc85c0b",
+      "EDF20": "5a144cc5e4d3b0e383f5a51b4ab36af8cf876688dcbecc0aa3e5fdefaee6e4e9",
+      "LR20": "dc20742a49b48cbaf1b5dc4ba4e220184bdff1307609c511a1717606e6f45374"
+    },
+    "testmixed": {
+      "snapshot_sha": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+      "outcome_sha": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+      "rows": 2600831,
+      "orders": 332319,
+      "late": 8170,
+      "missing": 274086,
+      "dates": "min   2022-09-25 00:00:00\nmax   2022-10-31 21:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "250f0229ec289d3019fe60023e38efbc935b0d9c30e0cfe009e352f4a4e4212b",
+      "LR10": "7ae56bc80066ffeec57bbe2c6341fcc38fd94111b3b8a7bf648144481c77eaf4",
+      "EDF5": "7e3880817cd453c1b3d787d76e696ad14804c127429cc94c7693b74def617967",
+      "LR5": "92ec82df57600323e895a52e73cd31fb16a296007b752e2a27d807bfee0d0047",
+      "EDF20": "5a144cc5e4d3b0e383f5a51b4ab36af8cf876688dcbecc0aa3e5fdefaee6e4e9",
+      "LR20": "dd18de0355ff2653f3313b719edf9675529a511247d61c7dcc6d8eab93a22c86"
+    },
+    "testnoise_only": {
+      "snapshot_sha": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9",
+      "outcome_sha": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+      "rows": 2600831,
+      "orders": 332319,
+      "late": 8170,
+      "missing": 0,
+      "dates": "min   2022-09-25 00:00:00\nmax   2022-10-31 21:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "250f0229ec289d3019fe60023e38efbc935b0d9c30e0cfe009e352f4a4e4212b",
+      "LR10": "88af91eeb5e45010966dc82471bd1feffca7365d96852fbec9616bbaa8eb9c1a",
+      "EDF5": "7e3880817cd453c1b3d787d76e696ad14804c127429cc94c7693b74def617967",
+      "LR5": "8a59b27159913738d167334afd5f5bcd305a9941f3a5900d227afe749c35c67c",
+      "EDF20": "5a144cc5e4d3b0e383f5a51b4ab36af8cf876688dcbecc0aa3e5fdefaee6e4e9",
+      "LR20": "4e7451f4838431316b210480c9ce0e6086a37d23d30a10d601985399cc310e5b"
+    },
+    "testmissing_only": {
+      "snapshot_sha": "ae5333a1dc6f31308068a6da6dab20cb553b793bc47f64072e3698df5754f016",
+      "outcome_sha": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+      "rows": 2600831,
+      "orders": 332319,
+      "late": 8170,
+      "missing": 261024,
+      "dates": "min   2022-09-25 00:00:00\nmax   2022-10-31 21:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "250f0229ec289d3019fe60023e38efbc935b0d9c30e0cfe009e352f4a4e4212b",
+      "LR10": "60a05d8d85c315870b7efcc9ba3d87e98ac43ba4d5e27b7932b4459ec60b9652",
+      "EDF5": "7e3880817cd453c1b3d787d76e696ad14804c127429cc94c7693b74def617967",
+      "LR5": "eb3127f1833c1ce2edf04134b4bfd8693eeda97dc6b0c19d2db5b08cea5c2433",
+      "EDF20": "5a144cc5e4d3b0e383f5a51b4ab36af8cf876688dcbecc0aa3e5fdefaee6e4e9",
+      "LR20": "a96b190e5a3b2656bd2405eb389eec108cb12171e7dd7994c11a8054fa3041cc"
+    },
+    "testoutage_only": {
+      "snapshot_sha": "2f64f59593ce1baf3cb98e3f015c078d35445fdf2d755e247e8765c0d7ec5564",
+      "outcome_sha": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+      "rows": 2600831,
+      "orders": 332319,
+      "late": 8170,
+      "missing": 14457,
+      "dates": "min   2022-09-25 00:00:00\nmax   2022-10-31 21:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "250f0229ec289d3019fe60023e38efbc935b0d9c30e0cfe009e352f4a4e4212b",
+      "LR10": "a3ea2821893f0db0d6281dc1332a7b0407530904901c72755b24990ffca46c55",
+      "EDF5": "7e3880817cd453c1b3d787d76e696ad14804c127429cc94c7693b74def617967",
+      "LR5": "5e82192bb8ca1440215bff89f54112759cf84ef92f19bc3a5d024ff72395c4a9",
+      "EDF20": "5a144cc5e4d3b0e383f5a51b4ab36af8cf876688dcbecc0aa3e5fdefaee6e4e9",
+      "LR20": "1d79d12e6532e6f6d58d1f5edf4879e5e2fd6060e840bbc2fb76bb4266b51173"
+    },
+    "validationclean": {
+      "snapshot_sha": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+      "outcome_sha": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+      "rows": 2568244,
+      "orders": 323731,
+      "late": 7218,
+      "missing": 0,
+      "dates": "min   2022-08-20 00:00:00\nmax   2022-09-24 23:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "3c299f6b509e4dcb49c653e9369361c15e729a96af7da6e42347b0b7160e04ad",
+      "LR10": "aadd27be77a5f29fae9d2ddb586bdcf4ba88f5644a8eec0341f4f322f087c982",
+      "EDF5": "7a9ed63fee40dcb6749ba9d2e93f3cda497433cbb4ac56dbdfbfe7446c430d85",
+      "LR5": "6c22359496c8604ff791e3968ed980a2815a3b43621b41806f870c2eee36396e",
+      "EDF20": "464b4c08d8a53e7d8ac9d3fd907c22051c1a6df9057f4a5980eeb38c361cb73b",
+      "LR20": "4087865b1ec0cbf21e7e55acd234ecb25efac233690b88794847e7a09dd55372"
+    },
+    "validationmixed": {
+      "snapshot_sha": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4",
+      "outcome_sha": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+      "rows": 2568244,
+      "orders": 323731,
+      "late": 7218,
+      "missing": 269117,
+      "dates": "min   2022-08-20 00:00:00\nmax   2022-09-24 23:30:00\nName: snapshot, dtype: datetime64[s]",
+      "EDF10": "3c299f6b509e4dcb49c653e9369361c15e729a96af7da6e42347b0b7160e04ad",
+      "LR10": "1ce30fd7601b5544dd73cdd501fdf13afd9703962785249ca11861b51a3cb9fa",
+      "EDF5": "7a9ed63fee40dcb6749ba9d2e93f3cda497433cbb4ac56dbdfbfe7446c430d85",
+      "LR5": "e4f06ea10df6ede1d5ee01ff395bd7eee690334a205cc322fea0128d10dd6319",
+      "EDF20": "464b4c08d8a53e7d8ac9d3fd907c22051c1a6df9057f4a5980eeb38c361cb73b",
+      "LR20": "94a866432d2a5f69245386bfbef13a43a01a71c33172e164be35353b827cba4f"
+    }
+  }
+}

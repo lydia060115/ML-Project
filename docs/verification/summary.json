@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-12",
+  "base_commit": "61af5685da18a52b400f1792fe8d29cecddd588e",
+  "model_refitted": false,
+  "metrics": {
+    "b4_W2_mixed": {
+      "identified_late": 6907,
+      "alerts": 182971,
+      "alerts_with_unknown_outcome": 560,
+      "known_late_coverage": 0.956913272374619,
+      "known_alert_precision": 0.03786504103370959,
+      "median_lead_minutes": 150.0
+    },
+    "b4_historical_mixed": {
+      "identified_late": 7758,
+      "alerts": 185053,
+      "alerts_with_unknown_outcome": 0,
+      "known_late_coverage": 0.9495716034271726,
+      "known_alert_precision": 0.04192312472642973,
+      "median_lead_minutes": 120.0
+    },
+    "hybrid_historical_mixed": {
+      "identified_late": 7768,
+      "alerts": 185019,
+      "alerts_with_unknown_outcome": 0,
+      "known_late_coverage": 0.9507955936352509,
+      "known_alert_precision": 0.04198487722882515,
+      "median_lead_minutes": 120.0
+    }
+  },
+  "hybrid_fresh_fusion_rows_equal_archive": true,
+  "LR_v2": {
+    "rows": 2600831,
+    "max_probability_error": 0.0,
+    "ordered_alert_rows_matched": 185841,
+    "identified_late": 7547,
+    "known_late": 8170,
+    "coverage_pct": 92.37454100367196,
+    "known_precision_pct": 4.060998380335879,
+    "model_retrained": false,
+    "data_published": false
+  }
+}

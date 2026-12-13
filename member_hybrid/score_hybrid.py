@@ -29,10 +29,17 @@ def score(pool_path,b_path,c_path,out,b_column="score",c_column="score"):
     c=align(pool,c_path,c_column)
     if np.any((c<0)|(c>1)): raise ValueError("C must contain probabilities")
     scores=RoundRanks(pool,{"B4":b,"order_weighted":c}).blend(round(10*cfg["alpha"]))
+    out.parent.mkdir(parents=True,exist_ok=True)
     with TemporaryDirectory(dir=out.parent) as tmp:
         staged=Path(tmp)/"scores.parquet"
         pool.assign(score=scores).to_parquet(staged,index=False)
-        os.link(staged,out)
+        # Match B's portable, no-overwrite export. Some Windows installations
+        # cannot create hard links; rename is atomic on this same volume and
+        # raises if the destination already exists.
+        if os.name == "nt":
+            staged.rename(out)
+        else:
+            os.link(staged,out)
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)

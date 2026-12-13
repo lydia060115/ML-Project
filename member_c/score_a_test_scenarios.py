@@ -33,7 +33,9 @@ def main():
         raise ValueError("C model and A Test protocols differ")
     if manifest["test_period"] != {"start_inclusive": "2022-09-25", "end_exclusive": "2022-11-01"}:
         raise ValueError("Unexpected Test period")
-    booster = lgb.Booster(model_file=str(args.model))
+    # Python opens Unicode paths and normalizes newlines before the native parser.
+    # The archived model bytes and the recorded SHA-256 remain unchanged.
+    booster = lgb.Booster(model_str=args.model.read_text(encoding="utf-8"))
     features = booster.feature_name()
     if features != record["features"] or booster.num_trees() != record["model_params"]["n_estimators"]:
         raise ValueError("C model features or tree count differ from its frozen record")
