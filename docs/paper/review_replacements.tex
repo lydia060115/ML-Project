@@ -1,0 +1,22 @@
+% Suggested manuscript revisions. This is a fragment, not a standalone paper.
+% Section 6.1: replace the linear-model interpretation with:
+The median-imputed logistic baseline reaches 92.375\% Coverage, compared
+with 92.301\% for EDF. The ETA and classification policies use additional
+appointment and workload inputs, so these are complete-policy comparisons;
+the observed gaps do not isolate the effect of model architecture or linearity.
+
+% Section 6.1: replace the "most achievable gain" / precision-necessity claims:
+Among the evaluated policies, B4 has the highest point-estimate Coverage,
+whereas order-weighted classification generates fewer alerts. Known-alert
+Precision is near four percent for these policies at $K=10$. This observation
+does not establish a universal limit for other policies or alert budgets.
+
+% Availability / limitations addition (supersedes the earlier missing-LR note):
+The LR-v2 supplement provides the frozen median-imputed logistic checkpoint,
+historical and validation score tables, and individual Historical Mixed alerts.
+Independent frozen inference reproduced all 2,600,831 Mixed probabilities exactly,
+and chronological replay matched all 185,841 alert rows and 7,547 late hits.
+Saved individual alerts also reproduced the paired New/Lost sets and intervals.
+These identifier-bearing artifacts require separate authorized access; their
+local availability does not establish a public download route. No model was
+retrained in this verification, and the other six views were not re-inferred.

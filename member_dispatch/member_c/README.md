@@ -10,6 +10,10 @@
 
 主要独立实验 A 中，Basic C 挽救 150 单，C-H2 挽救 159 单。A 的 C-H2 净收益区间为 [5, 13] 单，增加 415.62 路程单位。A/B 的方案对照、适用边界及技术验收见 [最终报告](phase5/PHASE5_FINAL_EVALUATION_REPORT.md) · [Member C 总结](MEMBER_C_FINAL_SUMMARY.md)。
 
+## 整合仓库正式入口（2026-12-12）
+
+整合后的 D 已更新；下文旧命令是历史记录，不应直接使用默认上游。请先运行 `python -X utf8 -B tools/recheck_dispatch.py --out ../c-smoke-new --stage smoke`（仓库根目录），它自动导出 `7e0fd75` 的 62 项冻结输入，验证全部原锁，并跑 75 项单测和 4 个策略指纹。完整复现命令、Phase 3 修正阅读版与结果范围见 [整合说明](../../docs/DISPATCH_REPRODUCTION.md)。原实现、锁和结果均未改动。
+
 ## 环境与输入
 
 使用 Python 3.13.13 验证。建议使用 Python 3.13 的独立虚拟环境。项目依赖从仓库 `member_dispatch` 读取，入口均可显式传 `--upstream`。在仓库根运行下面的命令，虚拟环境启用后使用 `python`。代码、归档和接口按 UTF-8 读取，压缩 JSONL 用 Python `gzip.open(..., "rt", encoding="utf-8")` 逐行读取。

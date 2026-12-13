@@ -1,0 +1,66 @@
+{
+  "dataset": "lade-p-sh-feature-corruption-v1",
+  "status": "simulated feature errors; rates are experimental assumptions",
+  "config": {
+    "bundle": "outputs\\pickup_test_delivery\\clean",
+    "raw": "<LOCAL_PATH>/0000.parquet",
+    "out": "outputs\\pickup_test_delivery\\noise_only",
+    "splits": [
+      "test"
+    ],
+    "seed": 20261124,
+    "noise_rate": 0.2,
+    "missing_rate": 0.0,
+    "outage_rate": 0.0,
+    "outage_minutes": 60,
+    "waiting_noise_minutes": 5.0,
+    "workload_noise_fraction": 0.2
+  },
+  "noise_definition": {
+    "waiting": "Per-order Gaussian offset, std 5.0 minutes, clipped at zero.",
+    "courier_open_orders": "Shared courier/round rounded Gaussian count error, std max(1, 0.2 * count), clipped at one."
+  },
+  "outage_definition": "Uniformly select eligible courier-days; one contiguous active block per selected day; set both affected features to NaN for all of that courier's candidates in the block.",
+  "inputs_used_for_corruption": "order ID, courier ID, snapshot time, waiting and workload; no outcome labels",
+  "splits": {
+    "test": {
+      "rows": 2600831,
+      "unique_orders": 332319,
+      "affected_rows": 833322,
+      "affected_fraction": 0.3204060548340127,
+      "eligible_courier_days_for_outage": 22930,
+      "outage_windows": 0,
+      "outage_rows": 0,
+      "features": {
+        "waiting": {
+          "visible_noisy_rows": 521075,
+          "random_missing_rows_before_overlap": 0,
+          "final_missing_rows": 0,
+          "final_missing_fraction": 0.0
+        },
+        "courier_open_orders": {
+          "visible_noisy_rows": 390158,
+          "random_missing_rows_before_overlap": 0,
+          "final_missing_rows": 0,
+          "final_missing_fraction": 0.0
+        }
+      },
+      "protected_columns_verified_equal": [
+        "region_id",
+        "snapshot",
+        "order_id",
+        "remaining",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes"
+      ],
+      "source_sha256": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "output_sha256": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9"
+    }
+  },
+  "test_outcomes_sha256": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  }
+}

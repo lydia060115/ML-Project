@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "inputs": {
+    "raw": {
+      "bytes": 98191560,
+      "sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2"
+    },
+    "validation_zip": {
+      "bytes": 84443643,
+      "sha256": "e106b3961d28e12360ed3550e28b50b2ffa1bdb0bcd3ea54a9bdbdf2f94e534b",
+      "archive_entries": 8
+    },
+    "test_zip": {
+      "bytes": 131546337,
+      "sha256": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "archive_entries": 40
+    },
+    "noise_zip": {
+      "bytes": 72622051,
+      "sha256": "5318ae6482ec044ca43a5403e21c1bfb89ce781c836814b7b5fbbb632087b715",
+      "archive_entries": 13
+    }
+  }
+}

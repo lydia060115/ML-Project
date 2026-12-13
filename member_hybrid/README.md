@@ -30,9 +30,22 @@ python -B figures.py
 python -B verify.py
 ```
 
-- `HYBRID_SOURCE_REPO` points at a Git clone with the pinned A/B/C/D commits. Default is the sibling checkout `.member-b-github` under the workspace root.
+- `HYBRID_SOURCE_REPO` points at a Git clone with the pinned A/B/C/D commits. The integrated checkout is the default; it must contain the pinned commits.
 - `HYBRID_WORKSPACE` contains `final project/0000 (1).parquet` and `B_robustness/inputs/{clean,corrupted}`. See `prepare.py` and `input_audit.json` for exact files and hashes.
 - `models/window_1` packages the four verified B checkpoints and the reproduced weighted-C checkpoint. A fresh run reuses all five. The B cache override `HYBRID_B_EARLY` supplies missing B components if needed. This host originally recovered them from `%TEMP%/b_top10_01a20d64_fit`. C’s fixed fit runs only when both its packaged and prepared checkpoints are absent.
-- `HYBRID_TEST_A` points to the original `DS4023_test_A.zip`. The loader recognizes the existing shared attachment on this host. It must match the hash in the audit.
+- `HYBRID_TEST_A` points to the original `DS4023_test_A.zip`. Set this explicitly; private chat attachment folders are no longer searched. It must match the hash in the audit.
 - On this host the existing wheel directory can be exposed with `$env:PYTHONPATH="$env:TEMP/b_eta_wheel_01a20d64/pythonlibs"`. No package installation is needed.
 - For interruption after preparation, resume the interrupted command. Historical and validation steps reuse completed per-view checkpoints. Retain all cache files for inspection. To reproduce from scratch on a different dataset or with a changed protocol use a fresh run directory and re-audit it.
+
+## Portable explicit inputs
+
+From the integrated repository root, set these before the full workflow:
+
+```powershell
+$env:HYBRID_SOURCE_REPO = (Get-Location).Path
+$env:HYBRID_WORKSPACE = 'D:/path/dedicated-hybrid-inputs'
+$env:HYBRID_TEST_A = 'D:/path/DS4023_test_A.zip'
+$env:HYBRID_RAW = 'D:/path/Shanghai.parquet'
+```
+
+The workspace still requires `B_robustness/inputs/clean` and `B_robustness/inputs/corrupted`; preparation can fit missing components, so do not run it against archived result folders. For inference-only verification use the root README's `score_hybrid.py` example with the public v1.3 score ZIP. That path requires no private workspace layout or training. See [data access](../DATA_ACCESS.md).

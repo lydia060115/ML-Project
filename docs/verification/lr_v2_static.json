@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "new_or_modified_python_parsed": 2,
+  "local_links_checked": 105,
+  "missing_links": [],
+  "common_credential_pattern_matches": 0,
+  "raw_identifier_bearing_inputs_added_to_git": false
+}
