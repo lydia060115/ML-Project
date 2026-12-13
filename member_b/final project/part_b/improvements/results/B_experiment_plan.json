@@ -1,0 +1,61 @@
+{
+  "grid": [
+    {
+      "model": "B120",
+      "n_estimators": 120,
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "min_child_samples": 20
+    },
+    {
+      "model": "B240",
+      "n_estimators": 240,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20
+    }
+  ],
+  "selection": "Maximum validation K10 known_late_coverage; ties: fewer alerts, longer median lead, then smaller model",
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "raw_prediction_score": "predicted_eta_remaining_minutes - remaining",
+  "segment_bins_left_closed": {
+    "waiting": [
+      "-inf",
+      "60",
+      "180",
+      "540",
+      "inf"
+    ],
+    "remaining": [
+      "-inf",
+      "60",
+      "180",
+      "720",
+      "inf"
+    ],
+    "courier_open_orders": [
+      "-inf",
+      "5",
+      "11",
+      "18",
+      "inf"
+    ],
+    "actual_eta_min": [
+      "-inf",
+      "60",
+      "180",
+      "720",
+      "1440",
+      "inf"
+    ]
+  },
+  "formal_test_scored": false
+}

@@ -1,0 +1,72 @@
+[
+  {
+    "time": "09-10 12:00",
+    "region": 54,
+    "snapshot": 1662811200,
+    "pool": 417,
+    "pool_late": 115,
+    "hits": {
+      "5": 4,
+      "10": 6,
+      "20": 11
+    },
+    "median_lead": 60,
+    "pick": true
+  },
+  {
+    "time": "08-23 10:00",
+    "region": 53,
+    "snapshot": 1661248800,
+    "pool": 138,
+    "pool_late": 82,
+    "hits": {
+      "5": 4,
+      "10": 6,
+      "20": 6
+    },
+    "median_lead": 60,
+    "pick": true
+  },
+  {
+    "time": "09-07 10:00",
+    "region": 47,
+    "snapshot": 1662544800,
+    "pool": 198,
+    "pool_late": 52,
+    "hits": {
+      "5": 3,
+      "10": 5,
+      "20": 4
+    },
+    "median_lead": 180,
+    "pick": true
+  },
+  {
+    "time": "09-06 10:00",
+    "region": 23,
+    "snapshot": 1662458400,
+    "pool": 149,
+    "pool_late": 34,
+    "hits": {
+      "5": 3,
+      "10": 4,
+      "20": 4
+    },
+    "median_lead": 120,
+    "pick": true
+  },
+  {
+    "time": "08-27 10:30",
+    "region": 17,
+    "snapshot": 1661596200,
+    "pool": 72,
+    "pool_late": 31,
+    "hits": {
+      "5": 3,
+      "10": 2,
+      "20": 2
+    },
+    "median_lead": 150,
+    "pick": true
+  }
+]

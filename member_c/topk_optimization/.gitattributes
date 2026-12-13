@@ -1,0 +1,2 @@
+# Preserve published artifact and source bytes across Git checkouts.
+* -text -filter

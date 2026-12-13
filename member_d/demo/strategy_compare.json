@@ -1,0 +1,475 @@
+{
+ "note": "Same validation period, same replay rule (one alert per order; an alerted order leaves the pool). Hits = shortlisted orders that really ran overdue; missed = known-overdue orders in the pool that the quota could not reach; lead = median minutes before the deadline for the hits, measured when they were alerted.",
+ "total_known_late": 7218,
+ "strategies": {
+  "EDF": "Earliest deadline first (A)",
+  "LOGIT": "Logistic regression (A)",
+  "ETA": "ETA regression (B)",
+  "C": "LightGBM classifier (C)",
+  "D_NO_WL": "Same classifier · no workload (D)"
+ },
+ "full": {
+  "EDF": {
+   "5": {
+    "hits": 5477,
+    "alerts": 117080,
+    "coverage": 0.7587974508174009,
+    "med_lead": 90.0
+   },
+   "10": {
+    "hits": 6660,
+    "alerts": 184320,
+    "coverage": 0.9226932668329177,
+    "med_lead": 120.0
+   },
+   "20": {
+    "hits": 7148,
+    "alerts": 254815,
+    "coverage": 0.9903020227209753,
+    "med_lead": 180.0
+   }
+  },
+  "LOGIT": {
+   "5": {
+    "hits": 5594,
+    "alerts": 116798,
+    "coverage": 0.7750069271266279,
+    "med_lead": 90.0
+   },
+   "10": {
+    "hits": 6733,
+    "alerts": 183777,
+    "coverage": 0.9328068717096148,
+    "med_lead": 120.0
+   },
+   "20": {
+    "hits": 7151,
+    "alerts": 254298,
+    "coverage": 0.9907176503186478,
+    "med_lead": 180.0
+   }
+  },
+  "ETA": {
+   "5": {
+    "hits": 5776,
+    "alerts": 116733,
+    "coverage": 0.8002216680520919,
+    "med_lead": 120.0
+   },
+   "10": {
+    "hits": 6896,
+    "alerts": 183699,
+    "coverage": 0.9553893045164865,
+    "med_lead": 150.0
+   },
+   "20": {
+    "hits": 7199,
+    "alerts": 253793,
+    "coverage": 0.9973676918814076,
+    "med_lead": 180.0
+   }
+  },
+  "C": {
+   "5": {
+    "hits": 5626,
+    "alerts": 108844,
+    "coverage": 0.7794402881684677,
+    "med_lead": 120.0
+   },
+   "10": {
+    "hits": 6821,
+    "alerts": 173334,
+    "coverage": 0.9449986145746744,
+    "med_lead": 150.0
+   },
+   "20": {
+    "hits": 7183,
+    "alerts": 243923,
+    "coverage": 0.9951510113604877,
+    "med_lead": 180.0
+   }
+  },
+  "D_NO_WL": {
+   "5": {
+    "hits": 5345,
+    "alerts": 108695,
+    "coverage": 0.7405098365198116,
+    "med_lead": 90.0
+   },
+   "10": {
+    "hits": 6637,
+    "alerts": 174501,
+    "coverage": 0.9195067885840953,
+    "med_lead": 120.0
+   },
+   "20": {
+    "hits": 7144,
+    "alerts": 246846,
+    "coverage": 0.9897478525907454,
+    "med_lead": 150.0
+   }
+  }
+ },
+ "rounds": [
+  {
+   "region": 53,
+   "snapshot": 1662021000,
+   "time_label": "2022-09-01 08:30",
+   "pool": 89,
+   "pool_late": 47,
+   "k": {
+    "5": {
+     "EDF": {
+      "hits": 4,
+      "missed": 43,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 4,
+      "missed": 43,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 0,
+      "missed": 47,
+      "med_lead": null
+     },
+     "C": {
+      "hits": 0,
+      "missed": 47,
+      "med_lead": null
+     },
+     "D_NO_WL": {
+      "hits": 4,
+      "missed": 43,
+      "med_lead": 150.0
+     }
+    },
+    "10": {
+     "EDF": {
+      "hits": 7,
+      "missed": 40,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 6,
+      "missed": 41,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 4,
+      "missed": 43,
+      "med_lead": 150.0
+     },
+     "C": {
+      "hits": 3,
+      "missed": 44,
+      "med_lead": 150.0
+     },
+     "D_NO_WL": {
+      "hits": 4,
+      "missed": 43,
+      "med_lead": 150.0
+     }
+    },
+    "20": {
+     "EDF": {
+      "hits": 14,
+      "missed": 33,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 9,
+      "missed": 38,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 12,
+      "missed": 35,
+      "med_lead": 150.0
+     },
+     "C": {
+      "hits": 17,
+      "missed": 30,
+      "med_lead": 150.0
+     },
+     "D_NO_WL": {
+      "hits": 11,
+      "missed": 36,
+      "med_lead": 150.0
+     }
+    }
+   }
+  },
+  {
+   "region": 54,
+   "snapshot": 1662715800,
+   "time_label": "2022-09-09 09:30",
+   "pool": 390,
+   "pool_late": 63,
+   "k": {
+    "5": {
+     "EDF": {
+      "hits": 2,
+      "missed": 61,
+      "med_lead": 90.0
+     },
+     "LOGIT": {
+      "hits": 3,
+      "missed": 60,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 3,
+      "missed": 60,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 1,
+      "missed": 62,
+      "med_lead": 90.0
+     },
+     "D_NO_WL": {
+      "hits": 2,
+      "missed": 61,
+      "med_lead": 90.0
+     }
+    },
+    "10": {
+     "EDF": {
+      "hits": 0,
+      "missed": 63,
+      "med_lead": null
+     },
+     "LOGIT": {
+      "hits": 2,
+      "missed": 61,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 6,
+      "missed": 57,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 1,
+      "missed": 62,
+      "med_lead": 210.0
+     },
+     "D_NO_WL": {
+      "hits": 3,
+      "missed": 60,
+      "med_lead": 90.0
+     }
+    },
+    "20": {
+     "EDF": {
+      "hits": 5,
+      "missed": 58,
+      "med_lead": 90.0
+     },
+     "LOGIT": {
+      "hits": 6,
+      "missed": 57,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 1,
+      "missed": 62,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 13,
+      "missed": 50,
+      "med_lead": 210.0
+     },
+     "D_NO_WL": {
+      "hits": 8,
+      "missed": 55,
+      "med_lead": 90.0
+     }
+    }
+   }
+  },
+  {
+   "region": 53,
+   "snapshot": 1661589000,
+   "time_label": "2022-08-27 08:30",
+   "pool": 103,
+   "pool_late": 45,
+   "k": {
+    "5": {
+     "EDF": {
+      "hits": 3,
+      "missed": 42,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 4,
+      "missed": 41,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 4,
+      "missed": 41,
+      "med_lead": 150.0
+     },
+     "C": {
+      "hits": 0,
+      "missed": 45,
+      "med_lead": null
+     },
+     "D_NO_WL": {
+      "hits": 2,
+      "missed": 43,
+      "med_lead": 870.0
+     }
+    },
+    "10": {
+     "EDF": {
+      "hits": 6,
+      "missed": 39,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 6,
+      "missed": 39,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 4,
+      "missed": 41,
+      "med_lead": 150.0
+     },
+     "C": {
+      "hits": 3,
+      "missed": 42,
+      "med_lead": 1590.0
+     },
+     "D_NO_WL": {
+      "hits": 7,
+      "missed": 38,
+      "med_lead": 150.0
+     }
+    },
+    "20": {
+     "EDF": {
+      "hits": 10,
+      "missed": 35,
+      "med_lead": 150.0
+     },
+     "LOGIT": {
+      "hits": 13,
+      "missed": 32,
+      "med_lead": 150.0
+     },
+     "ETA": {
+      "hits": 9,
+      "missed": 36,
+      "med_lead": 150.0
+     },
+     "C": {
+      "hits": 14,
+      "missed": 31,
+      "med_lead": 150.0
+     },
+     "D_NO_WL": {
+      "hits": 13,
+      "missed": 32,
+      "med_lead": 150.0
+     }
+    }
+   }
+  },
+  {
+   "region": 54,
+   "snapshot": 1662809400,
+   "time_label": "2022-09-10 11:30",
+   "pool": 440,
+   "pool_late": 108,
+   "k": {
+    "5": {
+     "EDF": {
+      "hits": 2,
+      "missed": 106,
+      "med_lead": 90.0
+     },
+     "LOGIT": {
+      "hits": 2,
+      "missed": 106,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 4,
+      "missed": 104,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 4,
+      "missed": 104,
+      "med_lead": 90.0
+     },
+     "D_NO_WL": {
+      "hits": 1,
+      "missed": 107,
+      "med_lead": 90.0
+     }
+    },
+    "10": {
+     "EDF": {
+      "hits": 1,
+      "missed": 107,
+      "med_lead": 90.0
+     },
+     "LOGIT": {
+      "hits": 2,
+      "missed": 106,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 8,
+      "missed": 100,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 8,
+      "missed": 100,
+      "med_lead": 90.0
+     },
+     "D_NO_WL": {
+      "hits": 2,
+      "missed": 106,
+      "med_lead": 90.0
+     }
+    },
+    "20": {
+     "EDF": {
+      "hits": 7,
+      "missed": 101,
+      "med_lead": 90.0
+     },
+     "LOGIT": {
+      "hits": 3,
+      "missed": 105,
+      "med_lead": 90.0
+     },
+     "ETA": {
+      "hits": 15,
+      "missed": 93,
+      "med_lead": 90.0
+     },
+     "C": {
+      "hits": 15,
+      "missed": 93,
+      "med_lead": 90.0
+     },
+     "D_NO_WL": {
+      "hits": 4,
+      "missed": 104,
+      "med_lead": 90.0
+     }
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,228 @@
+{
+  "original": {
+    "score_comparison": {
+      "archived_key_order_equal": true,
+      "complete_unique_finite_keys": true,
+      "score_rows_changed": 2568244,
+      "float64_bit_patterns_changed": 2568244,
+      "max_absolute_error": 0.4795412540849195,
+      "round_rank_positions_changed": 1972282,
+      "parquet_bytes_equal": false
+    },
+    "budgets": {
+      "10": {
+        "new_alert_events": 28259,
+        "lost_alert_events": 28160,
+        "newly_hit_orders": 72,
+        "lost_hit_orders": 68,
+        "refit_minus_archive": {
+          "alerts": 99,
+          "identified_late": 4,
+          "known_late_coverage": 0.0005541701302299584,
+          "known_alert_precision": 7.725668358521398e-07,
+          "median_lead_minutes": 0.0,
+          "early_hit_count": 33,
+          "early_coverage_60min": 0.004571903574397296
+        },
+        "archive": {
+          "alerts": 173581,
+          "identified_late": 6757,
+          "known_late_coverage": 0.9361318924909947,
+          "known_alert_precision": 0.03905306292299779,
+          "median_lead_minutes": 150.0,
+          "early_hit_count": 5903,
+          "early_coverage_60min": 0.8178165696868939
+        },
+        "refit": {
+          "alerts": 173680,
+          "identified_late": 6761,
+          "known_late_coverage": 0.9366860626212247,
+          "known_alert_precision": 0.03905383548983364,
+          "median_lead_minutes": 150.0,
+          "early_hit_count": 5936,
+          "early_coverage_60min": 0.8223884732612912
+        }
+      },
+      "5": {
+        "new_alert_events": 25134,
+        "lost_alert_events": 24986,
+        "newly_hit_orders": 211,
+        "lost_hit_orders": 177,
+        "refit_minus_archive": {
+          "alerts": 148,
+          "identified_late": 34,
+          "known_late_coverage": 0.004710446106954813,
+          "known_alert_precision": 0.00024159124953505168,
+          "median_lead_minutes": 17.0,
+          "early_hit_count": 56,
+          "early_coverage_60min": 0.00775838182321964
+        },
+        "archive": {
+          "alerts": 109974,
+          "identified_late": 5567,
+          "known_late_coverage": 0.7712662787475755,
+          "known_alert_precision": 0.050878748274948135,
+          "median_lead_minutes": 101.0,
+          "early_hit_count": 4376,
+          "early_coverage_60min": 0.6062621224715988
+        },
+        "refit": {
+          "alerts": 110122,
+          "identified_late": 5601,
+          "known_late_coverage": 0.7759767248545303,
+          "known_alert_precision": 0.05112033952448319,
+          "median_lead_minutes": 118.0,
+          "early_hit_count": 4432,
+          "early_coverage_60min": 0.6140205042948185
+        }
+      },
+      "20": {
+        "new_alert_events": 24424,
+        "lost_alert_events": 24323,
+        "newly_hit_orders": 7,
+        "lost_hit_orders": 5,
+        "refit_minus_archive": {
+          "alerts": 101,
+          "identified_late": 2,
+          "known_late_coverage": 0.0002770850651149237,
+          "known_alert_precision": -4.11121494760594e-06,
+          "median_lead_minutes": 0.0,
+          "early_hit_count": 7,
+          "early_coverage_60min": 0.0009697977279025105
+        },
+        "archive": {
+          "alerts": 242258,
+          "identified_late": 7165,
+          "known_late_coverage": 0.9926572457744528,
+          "known_alert_precision": 0.02964443230808695,
+          "median_lead_minutes": 180.0,
+          "early_hit_count": 6823,
+          "early_coverage_60min": 0.9452756996397894
+        },
+        "refit": {
+          "alerts": 242359,
+          "identified_late": 7167,
+          "known_late_coverage": 0.9929343308395677,
+          "known_alert_precision": 0.029640321093139344,
+          "median_lead_minutes": 180.0,
+          "early_hit_count": 6830,
+          "early_coverage_60min": 0.9462454973676919
+        }
+      }
+    },
+    "scope": "Same window 2 moderate Mixed seed 20261124 input. Old fit used archive source row order. The refit uses identical eligible rows, labels, features and configuration with the common stable region/snapshot/order row order. Positional sampling and training reduction can change in LightGBM; the separate effects were not experimentally isolated."
+  },
+  "enhanced": {
+    "score_comparison": {
+      "archived_key_order_equal": true,
+      "complete_unique_finite_keys": true,
+      "score_rows_changed": 2568244,
+      "float64_bit_patterns_changed": 2568244,
+      "max_absolute_error": 0.5015905930164084,
+      "round_rank_positions_changed": 1946268,
+      "parquet_bytes_equal": false
+    },
+    "budgets": {
+      "10": {
+        "new_alert_events": 28825,
+        "lost_alert_events": 28631,
+        "newly_hit_orders": 38,
+        "lost_hit_orders": 37,
+        "refit_minus_archive": {
+          "alerts": 194,
+          "identified_late": 1,
+          "known_late_coverage": 0.00013854253255751736,
+          "known_alert_precision": -3.833762464422463e-05,
+          "median_lead_minutes": 0.0,
+          "early_hit_count": 12,
+          "early_coverage_60min": 0.0016625103906899863
+        },
+        "archive": {
+          "alerts": 173562,
+          "identified_late": 6813,
+          "known_late_coverage": 0.9438902743142145,
+          "known_alert_precision": 0.03938104761794661,
+          "median_lead_minutes": 150.0,
+          "early_hit_count": 6042,
+          "early_coverage_60min": 0.8370739817123857
+        },
+        "refit": {
+          "alerts": 173756,
+          "identified_late": 6814,
+          "known_late_coverage": 0.944028816846772,
+          "known_alert_precision": 0.03934270999330239,
+          "median_lead_minutes": 150.0,
+          "early_hit_count": 6054,
+          "early_coverage_60min": 0.8387364921030757
+        }
+      },
+      "5": {
+        "new_alert_events": 23743,
+        "lost_alert_events": 23580,
+        "newly_hit_orders": 158,
+        "lost_hit_orders": 158,
+        "refit_minus_archive": {
+          "alerts": 163,
+          "identified_late": 0,
+          "known_late_coverage": 0.0,
+          "known_alert_precision": -7.738443972954423e-05,
+          "median_lead_minutes": -6.5,
+          "early_hit_count": -24,
+          "early_coverage_60min": -0.0033250207813798616
+        },
+        "archive": {
+          "alerts": 109221,
+          "identified_late": 5614,
+          "known_late_coverage": 0.7777777777777778,
+          "known_alert_precision": 0.051664795420662234,
+          "median_lead_minutes": 96.5,
+          "early_hit_count": 4480,
+          "early_coverage_60min": 0.6206705458575783
+        },
+        "refit": {
+          "alerts": 109384,
+          "identified_late": 5614,
+          "known_late_coverage": 0.7777777777777778,
+          "known_alert_precision": 0.05158741098093269,
+          "median_lead_minutes": 90.0,
+          "early_hit_count": 4456,
+          "early_coverage_60min": 0.6173455250761984
+        }
+      },
+      "20": {
+        "new_alert_events": 25755,
+        "lost_alert_events": 25800,
+        "newly_hit_orders": 12,
+        "lost_hit_orders": 8,
+        "refit_minus_archive": {
+          "alerts": -45,
+          "identified_late": 4,
+          "known_late_coverage": 0.0005541701302299584,
+          "known_alert_precision": 2.1908800638171383e-05,
+          "median_lead_minutes": 0.0,
+          "early_hit_count": 12,
+          "early_coverage_60min": 0.0016625103906898753
+        },
+        "archive": {
+          "alerts": 243767,
+          "identified_late": 7174,
+          "known_late_coverage": 0.9939041285674702,
+          "known_alert_precision": 0.029497506239540804,
+          "median_lead_minutes": 180.0,
+          "early_hit_count": 6914,
+          "early_coverage_60min": 0.9578830701025215
+        },
+        "refit": {
+          "alerts": 243722,
+          "identified_late": 7178,
+          "known_late_coverage": 0.9944582986977002,
+          "known_alert_precision": 0.029519415040178975,
+          "median_lead_minutes": 180.0,
+          "early_hit_count": 6926,
+          "early_coverage_60min": 0.9595455804932114
+        }
+      }
+    },
+    "scope": "Same window 2 moderate Mixed seed 20261124 input. Old fit used archive source row order. The refit uses identical eligible rows, labels, features and configuration with the common stable region/snapshot/order row order. Positional sampling and training reduction can change in LightGBM; the separate effects were not experimentally isolated."
+  }
+}

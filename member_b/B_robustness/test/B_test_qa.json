@@ -1,0 +1,65 @@
+{
+  "evaluation_split": "test",
+  "status": "passed",
+  "test_period": {
+    "start_inclusive": "2022-09-25",
+    "end_exclusive": "2022-11-01"
+  },
+  "frozen_model_sha256": {
+    "B0": "4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796",
+    "B2": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd"
+  },
+  "test_outcomes_sha256": "ab97750fa0d5a767c30eb7aa7d2b2d190ed69b48f6fa4cd5db36b6bf40fcdf0b",
+  "verified_ranking_rows": {
+    "overall": 30,
+    "weekly": 180,
+    "outage": 12
+  },
+  "scenario_checks": {
+    "clean": {
+      "candidate_rows": 2600831,
+      "independent_predictions_per_model": 680,
+      "snapshot_sha256": "2143a553d04271bfd301c07c7fd8b5745a9f0222da58a50f7e60f5c0a54fe33a",
+      "score_sha256": {
+        "B0": "08ef4f7261f8185c526ffb118bec4e3d94e1c29dd25915e3fd0f95ed4214c099",
+        "B2": "e849cbf939d7d75298acb8ca71f95a7c441563d6376610b42e5361ffeb054455"
+      }
+    },
+    "noise_only": {
+      "candidate_rows": 2600831,
+      "independent_predictions_per_model": 680,
+      "snapshot_sha256": "f99e265bbd3602fa4f293e816f96f70f9e82b991da074630615fa348d9ea60d9",
+      "score_sha256": {
+        "B0": "c82d59b4796c3902a89359660f5a842117ef6d5297313b9f75b7828b28081a4a",
+        "B2": "8b0546732bd8efd3d685bf265fa48c4c02fded638ff1e4ee9c3231a5fa321696"
+      }
+    },
+    "missing_only": {
+      "candidate_rows": 2600831,
+      "independent_predictions_per_model": 680,
+      "snapshot_sha256": "ae5333a1dc6f31308068a6da6dab20cb553b793bc47f64072e3698df5754f016",
+      "score_sha256": {
+        "B0": "1b095be570ff363c3736f38c601987aab8cfc76b1523f4b0e78c9145dd5519d0",
+        "B2": "6c2051938a5a95e2ec7f86417f0ddd9dbbcd036a7ef4397e9e5dcea2b0b0447a"
+      }
+    },
+    "outage_only": {
+      "candidate_rows": 2600831,
+      "independent_predictions_per_model": 680,
+      "snapshot_sha256": "2f64f59593ce1baf3cb98e3f015c078d35445fdf2d755e247e8765c0d7ec5564",
+      "score_sha256": {
+        "B0": "185c7a2de91ffe2bafa845c86e4416177e8adf1a9466430733ae00e6d0257fb0",
+        "B2": "c9e03c26655b76821a894a4d5195370bad8e45469d3993b75eb67aefc07603dd"
+      }
+    },
+    "mixed": {
+      "candidate_rows": 2600831,
+      "independent_predictions_per_model": 680,
+      "snapshot_sha256": "1e96c018c4d6a610f451d2ec299a229586bcfbef943105e87f3bd374361ab6d5",
+      "score_sha256": {
+        "B0": "131ce5bb332003044118a7670e398d4ef8ffe9f03e5decffc3acb76e0c53d136",
+        "B2": "a82d59ab8f7ed41b26fdbb8efbf5dd1f551ac2a555ee204df5b35b39bec73456"
+      }
+    }
+  }
+}

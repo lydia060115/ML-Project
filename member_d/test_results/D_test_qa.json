@@ -1,0 +1,13 @@
+{
+  "interface": true,
+  "rows": true,
+  "key_order": true,
+  "provenance": true,
+  "metrics_files": 10,
+  "summary_rows": 30,
+  "weekly_records": 180,
+  "failures": [],
+  "score_files": 10,
+  "score_bytes": 171746522,
+  "passed": true
+}

@@ -1,0 +1,38 @@
+{
+  "test_period": [
+    "2022-09-25",
+    "2022-10-31"
+  ],
+  "candidate_rows": 2600831,
+  "model_scores_computed": false,
+  "checks": {
+    "noise_only": {
+      "rows": 2600831,
+      "labels_and_protected_inputs_identical": true,
+      "missing_waiting_rows": 0,
+      "missing_workload_rows": 0,
+      "outage_windows": 0
+    },
+    "missing_only": {
+      "rows": 2600831,
+      "labels_and_protected_inputs_identical": true,
+      "missing_waiting_rows": 261024,
+      "missing_workload_rows": 260634,
+      "outage_windows": 0
+    },
+    "outage_only": {
+      "rows": 2600831,
+      "labels_and_protected_inputs_identical": true,
+      "missing_waiting_rows": 14457,
+      "missing_workload_rows": 14457,
+      "outage_windows": 2293
+    },
+    "mixed": {
+      "rows": 2600831,
+      "labels_and_protected_inputs_identical": true,
+      "missing_waiting_rows": 274086,
+      "missing_workload_rows": 274948,
+      "outage_windows": 2293
+    }
+  }
+}

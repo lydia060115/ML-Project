@@ -1,0 +1,40 @@
+{
+  "candidate_rejection_flags": {
+    "TARGET_ORDER_LATE": 84690,
+    "OTHER_ORDER_TIME_WINDOW_CONFLICT": 89338,
+    "CAPACITY_INFEASIBLE": 10347,
+    "DEPOT_DEADLINE_CONFLICT": 64747
+  },
+  "candidate_counts": {
+    "evaluated_positions": 109671,
+    "rejected_positions": 109352,
+    "feasible_positions": 319
+  },
+  "order_decision_outcomes": {
+    "NO_FEASIBLE_INSERTION": 2334,
+    "NO_PREDICTED_RISK": 6725,
+    "SUCCESSFUL_TRANSFER": 118,
+    "ORDER_LOCKED": 46,
+    "NO_AVAILABLE_COURIER": 18
+  },
+  "distinct_predicted_risk_order_outcomes": {
+    "no_feasible_insertion": 350,
+    "transferred": 118
+  },
+  "offline_order_categories": {
+    "actual_rescued": 118,
+    "directly_rescued": 105,
+    "rescued_without_transfer": 13,
+    "newly_late": 0,
+    "late_after_transfer": 0,
+    "baseline_failed_not_timely_predicted": 0,
+    "baseline_failed_never_predicted": 0,
+    "baseline_failed_predicted_only_when_locked": 0,
+    "baseline_on_time_predicted_risk": 98,
+    "predicted_locked": 48,
+    "no_feasible_recipient_risk": 350,
+    "baseline_on_time_transferred": 13,
+    "transfer_without_direct_rescue": 13
+  },
+  "baseline_on_time_transfer_distance": 241.77416395860632
+}

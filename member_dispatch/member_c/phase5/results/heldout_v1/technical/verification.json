@@ -1,0 +1,53 @@
+{
+  "status": "PASS",
+  "unit_tests": {
+    "1": 18,
+    "2": 23,
+    "3": 18,
+    "4": 16
+  },
+  "unit_total": 75,
+  "no_transfer_regression": {
+    "status": "PASS",
+    "counts": {
+      "normal": 56,
+      "delayed": 168
+    },
+    "total": 224,
+    "phase1_archived_and_recreated_fingerprints_exact": true,
+    "phase2_replay_equals_phase1_replay": true,
+    "strategy_invoked_for_held_out": false,
+    "criterion": "identical fixed route trajectory and score fingerprint, ignoring measured runtime"
+  },
+  "development_regression": {
+    "status": "PASS",
+    "basic_phase2_and_phase4_cases": 126,
+    "c_h2_exact_phase4_cases": 126,
+    "fixed_budget_exact_legacy_cases": 126,
+    "held_out_strategy_runs": 0,
+    "strategy_totals": {
+      "Basic C": {
+        "actual_rescued": 118,
+        "tardiness": 14493.391891345007,
+        "extra_distance": 2653.964883788081,
+        "on_time": 12322
+      },
+      "C-H2": {
+        "actual_rescued": 127,
+        "tardiness": 13827.893480427092,
+        "extra_distance": 3089.849585656977,
+        "on_time": 12331
+      }
+    },
+    "c_h2_common_with_basic": 118,
+    "c_h2_additional_vs_basic": 9,
+    "c_h2_lost_vs_basic": 0,
+    "timing_used_in_fingerprints": false
+  },
+  "previous_pruning_proofs_rechecked": {
+    "snapshots": 18,
+    "candidate_positions_rechecked": 5447,
+    "feasible_positions": 0,
+    "original_phase3_vs_legacy_vs_exact": true
+  }
+}

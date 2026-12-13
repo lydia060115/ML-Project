@@ -1,0 +1,228 @@
+{
+  "gaps": {
+    "Original_d_clean": {
+      "training": "Original",
+      "view": "d_clean",
+      "with_hits": 3903,
+      "without_hits": 3872,
+      "net_hits": 31,
+      "with_coverage_pct": 97.4289,
+      "without_coverage_pct": 96.655,
+      "coverage_gap_pp": 0.7739,
+      "alerts_diff": -1104,
+      "precision_diff_pp": 0.0359
+    },
+    "Original_d_wait_corrupted": {
+      "training": "Original",
+      "view": "d_wait_corrupted",
+      "with_hits": 3901,
+      "without_hits": 3853,
+      "net_hits": 48,
+      "with_coverage_pct": 97.3789,
+      "without_coverage_pct": 96.1807,
+      "coverage_gap_pp": 1.1982,
+      "alerts_diff": -1473,
+      "precision_diff_pp": 0.0518
+    },
+    "Original_d_orders_corrupted": {
+      "training": "Original",
+      "view": "d_orders_corrupted",
+      "with_hits": 3876,
+      "without_hits": 3872,
+      "net_hits": 4,
+      "with_coverage_pct": 96.7549,
+      "without_coverage_pct": 96.655,
+      "coverage_gap_pp": 0.0999,
+      "alerts_diff": -1810,
+      "precision_diff_pp": 0.0298
+    },
+    "Original_d_both_corrupted": {
+      "training": "Original",
+      "view": "d_both_corrupted",
+      "with_hits": 3878,
+      "without_hits": 3853,
+      "net_hits": 25,
+      "with_coverage_pct": 96.8048,
+      "without_coverage_pct": 96.1807,
+      "coverage_gap_pp": 0.6241,
+      "alerts_diff": -2202,
+      "precision_diff_pp": 0.0485
+    },
+    "Improved_d_clean": {
+      "training": "Improved",
+      "view": "d_clean",
+      "with_hits": 3899,
+      "without_hits": 3858,
+      "net_hits": 41,
+      "with_coverage_pct": 97.329,
+      "without_coverage_pct": 96.3055,
+      "coverage_gap_pp": 1.0235,
+      "alerts_diff": -1263,
+      "precision_diff_pp": 0.0445
+    },
+    "Improved_d_wait_corrupted": {
+      "training": "Improved",
+      "view": "d_wait_corrupted",
+      "with_hits": 3891,
+      "without_hits": 3854,
+      "net_hits": 37,
+      "with_coverage_pct": 97.1293,
+      "without_coverage_pct": 96.2057,
+      "coverage_gap_pp": 0.9236,
+      "alerts_diff": -1364,
+      "precision_diff_pp": 0.0435
+    },
+    "Improved_d_orders_corrupted": {
+      "training": "Improved",
+      "view": "d_orders_corrupted",
+      "with_hits": 3890,
+      "without_hits": 3858,
+      "net_hits": 32,
+      "with_coverage_pct": 97.1043,
+      "without_coverage_pct": 96.3055,
+      "coverage_gap_pp": 0.7988,
+      "alerts_diff": -736,
+      "precision_diff_pp": 0.0309
+    },
+    "Improved_d_both_corrupted": {
+      "training": "Improved",
+      "view": "d_both_corrupted",
+      "with_hits": 3890,
+      "without_hits": 3854,
+      "net_hits": 36,
+      "with_coverage_pct": 97.1043,
+      "without_coverage_pct": 96.2057,
+      "coverage_gap_pp": 0.8986,
+      "alerts_diff": -835,
+      "precision_diff_pp": 0.0349
+    }
+  },
+  "attribution": {
+    "Original_with": {
+      "d_clean": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_wait_corrupted": {
+        "hits_delta": -2,
+        "coverage_delta_pp": -0.05,
+        "alerts_delta": 253
+      },
+      "d_orders_corrupted": {
+        "hits_delta": -27,
+        "coverage_delta_pp": -0.674,
+        "alerts_delta": -706
+      },
+      "d_both_corrupted": {
+        "hits_delta": -25,
+        "coverage_delta_pp": -0.6241,
+        "alerts_delta": -476
+      }
+    },
+    "Original_without": {
+      "d_clean": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_wait_corrupted": {
+        "hits_delta": -19,
+        "coverage_delta_pp": -0.4743,
+        "alerts_delta": 622
+      },
+      "d_orders_corrupted": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_both_corrupted": {
+        "hits_delta": -19,
+        "coverage_delta_pp": -0.4743,
+        "alerts_delta": 622
+      }
+    },
+    "Improved_with": {
+      "d_clean": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_wait_corrupted": {
+        "hits_delta": -8,
+        "coverage_delta_pp": -0.1997,
+        "alerts_delta": 51
+      },
+      "d_orders_corrupted": {
+        "hits_delta": -9,
+        "coverage_delta_pp": -0.2247,
+        "alerts_delta": 527
+      },
+      "d_both_corrupted": {
+        "hits_delta": -9,
+        "coverage_delta_pp": -0.2247,
+        "alerts_delta": 580
+      }
+    },
+    "Improved_without": {
+      "d_clean": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_wait_corrupted": {
+        "hits_delta": -4,
+        "coverage_delta_pp": -0.0998,
+        "alerts_delta": 152
+      },
+      "d_orders_corrupted": {
+        "hits_delta": 0,
+        "coverage_delta_pp": 0.0,
+        "alerts_delta": 0
+      },
+      "d_both_corrupted": {
+        "hits_delta": -4,
+        "coverage_delta_pp": -0.0998,
+        "alerts_delta": 152
+      }
+    }
+  },
+  "change_from_original_to_improved": {
+    "d_clean": {
+      "view": "d_clean",
+      "original_gap_pp": 0.7739,
+      "improved_gap_pp": 1.0235,
+      "change_pp": 0.2496,
+      "original_net_hits": 31,
+      "improved_net_hits": 41,
+      "change_hits": 10
+    },
+    "d_wait_corrupted": {
+      "view": "d_wait_corrupted",
+      "original_gap_pp": 1.1982,
+      "improved_gap_pp": 0.9236,
+      "change_pp": -0.2746,
+      "original_net_hits": 48,
+      "improved_net_hits": 37,
+      "change_hits": -11
+    },
+    "d_orders_corrupted": {
+      "view": "d_orders_corrupted",
+      "original_gap_pp": 0.0999,
+      "improved_gap_pp": 0.7988,
+      "change_pp": 0.6989,
+      "original_net_hits": 4,
+      "improved_net_hits": 32,
+      "change_hits": 28
+    },
+    "d_both_corrupted": {
+      "view": "d_both_corrupted",
+      "original_gap_pp": 0.6241,
+      "improved_gap_pp": 0.8986,
+      "change_pp": 0.2745,
+      "original_net_hits": 25,
+      "improved_net_hits": 36,
+      "change_hits": 11
+    }
+  }
+}

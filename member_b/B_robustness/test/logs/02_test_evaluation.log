@@ -1,0 +1,13 @@
+2026-11-24 17:55:16,003 INFO Verified all ten score hashes before reading any Test outcomes
+2026-11-24 17:55:16,487 INFO Loaded A's Test pool: 2,600,831 candidates, 332,319 orders, 8,170 known late
+2026-11-24 17:55:21,898 INFO B0 clean A replay complete: K=10 coverage 95.2509%, 7,782 hits, 185,651 alerts, MAE 70.220 min
+2026-11-24 17:55:24,862 INFO B2 clean A replay complete: K=10 coverage 95.1530%, 7,774 hits, 185,654 alerts, MAE 70.219 min
+2026-11-24 17:55:27,991 INFO B0 noise_only A replay complete: K=10 coverage 95.2264%, 7,780 hits, 185,665 alerts, MAE 70.217 min
+2026-11-24 17:55:31,089 INFO B2 noise_only A replay complete: K=10 coverage 95.0796%, 7,768 hits, 185,699 alerts, MAE 70.222 min
+2026-11-24 17:55:34,288 INFO B0 missing_only A replay complete: K=10 coverage 95.2509%, 7,782 hits, 185,627 alerts, MAE 71.032 min
+2026-11-24 17:55:37,229 INFO B2 missing_only A replay complete: K=10 coverage 95.3733%, 7,792 hits, 185,728 alerts, MAE 70.286 min
+2026-11-24 17:55:40,257 INFO B0 outage_only A replay complete: K=10 coverage 95.1775%, 7,776 hits, 185,661 alerts, MAE 70.260 min
+2026-11-24 17:55:43,416 INFO B2 outage_only A replay complete: K=10 coverage 95.1530%, 7,774 hits, 185,668 alerts, MAE 70.221 min
+2026-11-24 17:55:46,564 INFO B0 mixed A replay complete: K=10 coverage 94.8960%, 7,753 hits, 185,629 alerts, MAE 71.081 min
+2026-11-24 17:55:49,804 INFO B2 mixed A replay complete: K=10 coverage 94.6634%, 7,734 hits, 185,673 alerts, MAE 70.277 min
+2026-11-24 17:55:49,827 INFO Completed all ten frozen submissions and exported ranking, weekly and outage tables

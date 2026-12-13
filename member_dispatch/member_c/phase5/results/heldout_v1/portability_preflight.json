@@ -1,0 +1,29 @@
+{
+  "status": "PASS",
+  "checkout_base_sha": "7e0fd75ce2d0d0855ca95ad346871f1f8d1aa6ac",
+  "runtime": {
+    "python": "3.13.13",
+    "matplotlib": "3.11.2",
+    "jsonschema": "4.26.0"
+  },
+  "unit_test_counts": [
+    18,
+    23,
+    18,
+    16
+  ],
+  "held_out_policy_fingerprints_checked": 552,
+  "whole_paired_bootstrap_byte_match": true,
+  "independent_saved_trajectory_rebuild_checked": true,
+  "web_json_payloads_byte_matched": 6,
+  "deterministic_artifact_sha256": {
+    "fingerprints.json": "a57f5cb60c2849302ef29dfa535e84dae4f269466b39117e7a26ae5ddf43a8ad",
+    "bootstrap.json": "45fa8460028518f7dcff2891589c6bb477bc6f2d5420dd29001e79cb698f9299",
+    "shared_risk_cohorts.jsonl": "75f7ff9d0d65b1865ed7e95f14b4382d9c971f1cc9b1f4dc90bb39765e36fac2",
+    "normal_and_baseline_traces.jsonl.gz": "14e53506a658bd05d4e5becec3a62071fcb5bd45de7c7242264b96f976957873",
+    "strategy_traces.jsonl.gz": "de0574a96db6362e2e1078946adb9f9e7e285361c23806d02a95aed80b47c523",
+    "decisions_and_searches.jsonl.gz": "9406dc87376d7bc013285f4421902aa7cc62789c7a2db2f6c9c24aa1d1922c16",
+    "order_outcomes.jsonl": "b2ffe704b94c961b2c9464bfe52fc347601c49e3b32d784f711b535d203e1b51",
+    "public_pruning_proofs.jsonl": "26759d565982e04ec327a1e4b7897ca789dbbe923a65f49a03b7062e8da57f0b"
+  }
+}

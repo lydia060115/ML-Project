@@ -1,0 +1,291 @@
+{
+  "protocol": "solomon-c-phase1-v1",
+  "method": "instance-stratified SHA-256 rank, round(group_size/4); prior smoke instances forced to development",
+  "forced_development": [
+    "C101",
+    "R101",
+    "RC101"
+  ],
+  "instances": [
+    {
+      "instance": "C101",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C102",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C103",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C104",
+      "instance_family": "C1",
+      "split": "held_out"
+    },
+    {
+      "instance": "C105",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C106",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C107",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C108",
+      "instance_family": "C1",
+      "split": "held_out"
+    },
+    {
+      "instance": "C109",
+      "instance_family": "C1",
+      "split": "development"
+    },
+    {
+      "instance": "C201",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "C202",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "C203",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "C204",
+      "instance_family": "C2",
+      "split": "held_out"
+    },
+    {
+      "instance": "C205",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "C206",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "C207",
+      "instance_family": "C2",
+      "split": "held_out"
+    },
+    {
+      "instance": "C208",
+      "instance_family": "C2",
+      "split": "development"
+    },
+    {
+      "instance": "R101",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R102",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R103",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R104",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R105",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R106",
+      "instance_family": "R1",
+      "split": "held_out"
+    },
+    {
+      "instance": "R107",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R108",
+      "instance_family": "R1",
+      "split": "held_out"
+    },
+    {
+      "instance": "R109",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R110",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R111",
+      "instance_family": "R1",
+      "split": "development"
+    },
+    {
+      "instance": "R112",
+      "instance_family": "R1",
+      "split": "held_out"
+    },
+    {
+      "instance": "R201",
+      "instance_family": "R2",
+      "split": "held_out"
+    },
+    {
+      "instance": "R202",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R203",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R204",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R205",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R206",
+      "instance_family": "R2",
+      "split": "held_out"
+    },
+    {
+      "instance": "R207",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R208",
+      "instance_family": "R2",
+      "split": "held_out"
+    },
+    {
+      "instance": "R209",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R210",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "R211",
+      "instance_family": "R2",
+      "split": "development"
+    },
+    {
+      "instance": "RC101",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC102",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC103",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC104",
+      "instance_family": "RC1",
+      "split": "held_out"
+    },
+    {
+      "instance": "RC105",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC106",
+      "instance_family": "RC1",
+      "split": "held_out"
+    },
+    {
+      "instance": "RC107",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC108",
+      "instance_family": "RC1",
+      "split": "development"
+    },
+    {
+      "instance": "RC201",
+      "instance_family": "RC2",
+      "split": "development"
+    },
+    {
+      "instance": "RC202",
+      "instance_family": "RC2",
+      "split": "held_out"
+    },
+    {
+      "instance": "RC203",
+      "instance_family": "RC2",
+      "split": "development"
+    },
+    {
+      "instance": "RC204",
+      "instance_family": "RC2",
+      "split": "held_out"
+    },
+    {
+      "instance": "RC205",
+      "instance_family": "RC2",
+      "split": "development"
+    },
+    {
+      "instance": "RC206",
+      "instance_family": "RC2",
+      "split": "development"
+    },
+    {
+      "instance": "RC207",
+      "instance_family": "RC2",
+      "split": "development"
+    },
+    {
+      "instance": "RC208",
+      "instance_family": "RC2",
+      "split": "development"
+    }
+  ]
+}

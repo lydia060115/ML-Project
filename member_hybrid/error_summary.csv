@@ -1,0 +1,8 @@
+group,orders,hybrid_hits,B4_ever_rank_8_12,order_weighted_ever_rank_8_12,Hybrid 1_ever_rank_8_12,ever_outage,ever_high_workload,ever_high_competition,ever_missing_workload
+All late,8170,7768,2785,2730,2809,209,5130,3004,4624
+B4 only vs C,207,194,113,74,109,3,167,162,95
+C only vs B4,100,16,44,49,50,2,51,74,60
+Both bases miss,312,14,43,35,47,0,230,274,167
+New vs B4,30,30,25,11,29,0,19,23,16
+Lost vs B4,20,0,19,4,15,0,15,15,13
+New vs both bases,14,14,12,3,13,0,11,13,8

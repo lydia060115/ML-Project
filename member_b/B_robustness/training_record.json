@@ -1,0 +1,114 @@
+{
+  "smoke": false,
+  "formal_test_scored": false,
+  "versions": {
+    "python": "3.13.14",
+    "lightgbm": "4.6.0",
+    "pandas": "3.0.5",
+    "numpy": "2.5.5",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "validation_rows": 2568244,
+  "eta_population": {
+    "all_candidate_snapshots": 2568244,
+    "all_candidate_orders": 323731,
+    "exact_eta_snapshots": 2544658,
+    "exact_eta_orders": 323164,
+    "excluded_snapshots": 23586,
+    "excluded_orders": 567,
+    "excluded_but_known_late_orders": 7,
+    "cutoff_exclusive": "2022-09-25 00:00:00",
+    "time_units": "minutes, source local wall clock, anchor year 2022"
+  },
+  "fit": {
+    "B1": {
+      "fit_seconds": 11.195753899868578,
+      "training_rows": 5453640,
+      "corrupted_view_rows": 5453640,
+      "corrupted_view_target_fraction": 1.0,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "a4754ddfde554a16ddf4f62e4fb7c11090acb08f4c4c26d0463fe1c57422c78a"
+    },
+    "B2_c25": {
+      "fit_seconds": 11.139426100067794,
+      "training_rows": 5453640,
+      "corrupted_view_rows": 1363410,
+      "corrupted_view_target_fraction": 0.25,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "85eb29ec0ca949977a509dbf1c3fa198ad4779fdb9099110d8e7c50ae94607f6"
+    },
+    "B2_c50": {
+      "fit_seconds": 11.725635800044984,
+      "training_rows": 5453640,
+      "corrupted_view_rows": 2726820,
+      "corrupted_view_target_fraction": 0.5,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "f8a6063662d97eb919dd45cd9b592961a0bf82dafb0861313937590eb2f39d15"
+    },
+    "B2_c75": {
+      "fit_seconds": 11.453583300113678,
+      "training_rows": 5453640,
+      "corrupted_view_rows": 4090230,
+      "corrupted_view_target_fraction": 0.75,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders"
+      ],
+      "model_sha256": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd"
+    },
+    "B3": {
+      "fit_seconds": 15.931689799996093,
+      "training_rows": 5453640,
+      "corrupted_view_rows": 4090230,
+      "corrupted_view_target_fraction": 0.75,
+      "feature_order": [
+        "remaining",
+        "waiting",
+        "clock_sin",
+        "clock_cos",
+        "window_minutes",
+        "region_id",
+        "courier_open_orders",
+        "waiting_is_missing",
+        "workload_is_missing",
+        "both_features_missing"
+      ],
+      "model_sha256": "3bd4c63f71f65d99c271592d104ec471bb4a674cc70eb327f6a5616450801527"
+    }
+  },
+  "training_rows": 5453640,
+  "selected_model": "B2",
+  "selected_variant": "B2_c75",
+  "B2_variant": "B2_c75",
+  "status": "passed"
+}

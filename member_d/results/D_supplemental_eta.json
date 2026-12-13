@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "protocol": "lade-p-sh-pickup-alert-v1",
+    "purpose": "Supplementary experiment: move the workload ablation onto B's ETA regressor to test whether the feature's value is stable across model families",
+    "params": {
+      "n_estimators": 120,
+      "learning_rate": 0.08,
+      "num_leaves": 31,
+      "n_jobs": 4,
+      "random_state": 42,
+      "verbosity": -1
+    },
+    "target": "pickup_eta_target",
+    "train_rows": 5453640,
+    "validation_rows": 2568244,
+    "known_late_orders": 7218,
+    "environment": "lightgbm 4.7.0"
+  },
+  "eta_with_workload": {
+    "5": {
+      "alerts": 116733,
+      "identified_late": 5776,
+      "known_late_coverage": 0.8002,
+      "known_alert_precision": 0.0495,
+      "median_lead_minutes": 120.0
+    },
+    "10": {
+      "alerts": 183699,
+      "identified_late": 6896,
+      "known_late_coverage": 0.9554,
+      "known_alert_precision": 0.0375,
+      "median_lead_minutes": 150.0
+    },
+    "20": {
+      "alerts": 253793,
+      "identified_late": 7199,
+      "known_late_coverage": 0.9974,
+      "known_alert_precision": 0.0284,
+      "median_lead_minutes": 180.0
+    }
+  },
+  "eta_without_workload": {
+    "5": {
+      "alerts": 116610,
+      "identified_late": 5412,
+      "known_late_coverage": 0.7498,
+      "known_alert_precision": 0.0464,
+      "median_lead_minutes": 90.0
+    },
+    "10": {
+      "alerts": 183816,
+      "identified_late": 6641,
+      "known_late_coverage": 0.9201,
+      "known_alert_precision": 0.0361,
+      "median_lead_minutes": 120.0
+    },
+    "20": {
+      "alerts": 254425,
+      "identified_late": 7150,
+      "known_late_coverage": 0.9906,
+      "known_alert_precision": 0.0281,
+      "median_lead_minutes": 180.0
+    }
+  },
+  "b_official_replay": {
+    "5": {
+      "alerts": 116733,
+      "identified_late": 5776,
+      "known_late_coverage": 0.8002,
+      "known_alert_precision": 0.0495,
+      "median_lead_minutes": 120.0
+    },
+    "10": {
+      "alerts": 183699,
+      "identified_late": 6896,
+      "known_late_coverage": 0.9554,
+      "known_alert_precision": 0.0375,
+      "median_lead_minutes": 150.0
+    },
+    "20": {
+      "alerts": 253793,
+      "identified_late": 7199,
+      "known_late_coverage": 0.9974,
+      "known_alert_precision": 0.0284,
+      "median_lead_minutes": 180.0
+    }
+  },
+  "delta": {
+    "5": {
+      "coverage_pp": 5.04,
+      "hits": 364,
+      "alerts": 123
+    },
+    "10": {
+      "coverage_pp": 3.53,
+      "hits": 255,
+      "alerts": -117
+    },
+    "20": {
+      "coverage_pp": 0.68,
+      "hits": 49,
+      "alerts": -632
+    }
+  }
+}

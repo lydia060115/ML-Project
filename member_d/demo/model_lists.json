@@ -1,0 +1,5795 @@
+{
+ "note": "Shortlists replayed for the four models across four case rounds and three quotas. Rule: at most k follow-ups per region per half-hour, one alert per order. Hit = a shortlisted order that really ran overdue; lead = minutes before the deadline when the hit was alerted.",
+ "score_hint": {
+  "A": "Overdue probability from the logistic regression",
+  "B": "Predicted pickup minute minus minutes to deadline (positive = expected to miss)",
+  "C": "Overdue probability from the classifier",
+  "D": "Overdue probability from the same classifier with courier_open_orders removed"
+ },
+ "rounds": [
+  {
+   "region": 53,
+   "snapshot": "2022-09-01 08:30",
+   "keys": [
+    53,
+    1662021000
+   ],
+   "pool": 89,
+   "pool_late": 47,
+   "day_known_late": 73,
+   "out_of_pool_late": 26,
+   "models": {
+    "A": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 4909620,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 5579537,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 2569682,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 2850178,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 4940965,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 5105727,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 3179003,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 663642,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 3399912,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4153692,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 4875350,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 1695748,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 5456290,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 2317009,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4828328,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 6128480,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 5633454,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 2293290,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4595123,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 1729470,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 2808047,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 3981626,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 1608441,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 4621351,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4966055,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 1682072,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 5891389,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 3874995,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 4755974,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 15,
+       "order_id": 169503,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 3725881,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 17,
+       "order_id": 2529032,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 4524714,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 19,
+       "order_id": 4533361,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 20,
+       "order_id": 463630,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ]
+    },
+    "B": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 2293290,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 2808047,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 3046360,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 3981626,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4621351,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 4966055,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 5077513,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 5343847,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 5891389,
+       "score": -9.4317,
+       "score_text": "-9.4 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 169503,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 463630,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 562563,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 1248040,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 1613995,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 1695748,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 1248040,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 2529032,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 2555347,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 2569682,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 2960048,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 3054861,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 3399912,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 3579544,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 3874995,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 4153692,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 4179451,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 12,
+       "order_id": 4259807,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 4453480,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 4524714,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 15,
+       "order_id": 4533361,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 16,
+       "order_id": 4595123,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 4755974,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 18,
+       "order_id": 4909620,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 19,
+       "order_id": 4911837,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 20,
+       "order_id": 5079118,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ]
+    },
+    "C": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5343847,
+       "score": 0.2213,
+       "score_text": "22.13%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 3046360,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 3981626,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4621351,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4828328,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 5343847,
+       "score": 0.2213,
+       "score_text": "22.13%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 5077513,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 5891389,
+       "score": 0.2212,
+       "score_text": "22.12%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4722637,
+       "score": 0.2103,
+       "score_text": "21.03%",
+       "remain_min": 1590,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 5579537,
+       "score": 0.2085,
+       "score_text": "20.85%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 3725881,
+       "score": 0.2084,
+       "score_text": "20.84%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 5456290,
+       "score": 0.2084,
+       "score_text": "20.84%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 4238622,
+       "score": 0.2071,
+       "score_text": "20.71%",
+       "remain_min": 1710,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 1519457,
+       "score": 0.187,
+       "score_text": "18.70%",
+       "remain_min": 1830,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4927301,
+       "score": 0.1779,
+       "score_text": "17.79%",
+       "remain_min": 1830,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 2960048,
+       "score": 0.1699,
+       "score_text": "16.99%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 6128480,
+       "score": 0.1699,
+       "score_text": "16.99%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 4263974,
+       "score": 0.1658,
+       "score_text": "16.58%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 4658515,
+       "score": 0.1658,
+       "score_text": "16.58%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 463630,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 2529032,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 2555347,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 4524714,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 2343716,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 2776849,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 11,
+       "order_id": 2850178,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 12,
+       "order_id": 3075163,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 13,
+       "order_id": 3104013,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 3179003,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 15,
+       "order_id": 5105727,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 16,
+       "order_id": 169503,
+       "score": 0.1634,
+       "score_text": "16.34%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 1729470,
+       "score": 0.1634,
+       "score_text": "16.34%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 18,
+       "order_id": 3874995,
+       "score": 0.1634,
+       "score_text": "16.34%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 19,
+       "order_id": 4179451,
+       "score": 0.1634,
+       "score_text": "16.34%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 20,
+       "order_id": 4259807,
+       "score": 0.1634,
+       "score_text": "16.34%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "D": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 162971,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 542404,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 663642,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 1210584,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 1695748,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 542404,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 1210584,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 1695748,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 2293290,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 2317009,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 2555347,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 2960048,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 3046360,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 3399912,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4153692,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 1210584,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 2317009,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 4828328,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 5079118,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 5456290,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 5633454,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 5709018,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 6128480,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 169503,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 1608441,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 1682072,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 1729470,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 13,
+       "order_id": 2529032,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 2808047,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 3725881,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 16,
+       "order_id": 3874995,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 17,
+       "order_id": 3981626,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 4524714,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 19,
+       "order_id": 4621351,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 4755974,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ]
+    }
+   }
+  },
+  {
+   "region": 54,
+   "snapshot": "2022-09-09 09:30",
+   "keys": [
+    54,
+    1662715800
+   ],
+   "pool": 390,
+   "pool_late": 63,
+   "day_known_late": 90,
+   "out_of_pool_late": 27,
+   "models": {
+    "A": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5835703,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 4959156,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 3907042,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4268280,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 1443306,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 3190760,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 1166888,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 2719589,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 4088310,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4391812,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 2174572,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 2766043,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 4738371,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 200067,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 552826,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 4251594,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 245930,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 1943382,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 5560444,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 5810628,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 25754,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 211117,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 1942250,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 3641292,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4980434,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 274478,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 12,
+       "order_id": 1288972,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 2628817,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 1308556,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 15,
+       "order_id": 2001847,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 2319261,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 17,
+       "order_id": 3418825,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 5367945,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 19,
+       "order_id": 166447,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 20,
+       "order_id": 459869,
+       "score": 0.0328,
+       "score_text": "3.28%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ]
+    },
+    "B": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 4017856,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 4091346,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 4162863,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4391812,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 4407515,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 2719589,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 2820045,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 3164205,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 3900374,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4088310,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 4268280,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 4699149,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 4723903,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 4784507,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 5480817,
+       "score": -28.0396,
+       "score_text": "-28.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 2508643,
+       "score": -36.9819,
+       "score_text": "-37.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 3830612,
+       "score": -36.9819,
+       "score_text": "-37.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 3856146,
+       "score": -36.9819,
+       "score_text": "-37.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 5240433,
+       "score": -36.9819,
+       "score_text": "-37.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 6131153,
+       "score": -36.9819,
+       "score_text": "-37.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 130090,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 200067,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 1952686,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 2757241,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 3813383,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 4210467,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 12,
+       "order_id": 5762355,
+       "score": -41.5171,
+       "score_text": "-41.5 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 1175241,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 1942250,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 1943382,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 2197807,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 3646312,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 5186209,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 5349066,
+       "score": -42.9665,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 25754,
+       "score": -43.0253,
+       "score_text": "-43.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "C": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5240433,
+       "score": 0.1285,
+       "score_text": "12.85%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 130090,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 1952686,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 3813383,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4210467,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 5240433,
+       "score": 0.1285,
+       "score_text": "12.85%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 3813383,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 5762355,
+       "score": 0.1258,
+       "score_text": "12.58%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 25754,
+       "score": 0.1211,
+       "score_text": "12.11%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4980434,
+       "score": 0.1211,
+       "score_text": "12.11%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 3830612,
+       "score": 0.1138,
+       "score_text": "11.38%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 3856146,
+       "score": 0.1138,
+       "score_text": "11.38%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 6131153,
+       "score": 0.1138,
+       "score_text": "11.38%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 1977979,
+       "score": 0.0685,
+       "score_text": "6.85%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 10,
+       "order_id": 907574,
+       "score": 0.0677,
+       "score_text": "6.77%",
+       "remain_min": 210,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 907574,
+       "score": 0.0677,
+       "score_text": "6.77%",
+       "remain_min": 210,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 1699538,
+       "score": 0.0677,
+       "score_text": "6.77%",
+       "remain_min": 210,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 2189051,
+       "score": 0.0677,
+       "score_text": "6.77%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 4,
+       "order_id": 2389612,
+       "score": 0.0677,
+       "score_text": "6.77%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 5,
+       "order_id": 5480817,
+       "score": 0.0548,
+       "score_text": "5.48%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 4784507,
+       "score": 0.0544,
+       "score_text": "5.44%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 1056034,
+       "score": 0.0519,
+       "score_text": "5.19%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 8,
+       "order_id": 405776,
+       "score": 0.0513,
+       "score_text": "5.13%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 9,
+       "order_id": 1106300,
+       "score": 0.0513,
+       "score_text": "5.13%",
+       "remain_min": 210,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 1239464,
+       "score": 0.0513,
+       "score_text": "5.13%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 11,
+       "order_id": 4731966,
+       "score": 0.0513,
+       "score_text": "5.13%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 12,
+       "order_id": 2320627,
+       "score": 0.051,
+       "score_text": "5.10%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 13,
+       "order_id": 2555888,
+       "score": 0.051,
+       "score_text": "5.10%",
+       "remain_min": 210,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 210
+      },
+      {
+       "rank": 14,
+       "order_id": 326097,
+       "score": 0.0487,
+       "score_text": "4.87%",
+       "remain_min": 330,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 330
+      },
+      {
+       "rank": 15,
+       "order_id": 1353153,
+       "score": 0.0487,
+       "score_text": "4.87%",
+       "remain_min": 330,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 330
+      },
+      {
+       "rank": 16,
+       "order_id": 2953212,
+       "score": 0.0478,
+       "score_text": "4.78%",
+       "remain_min": 1530,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 4208716,
+       "score": 0.0478,
+       "score_text": "4.78%",
+       "remain_min": 1530,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 2391331,
+       "score": 0.0477,
+       "score_text": "4.77%",
+       "remain_min": 450,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 450
+      },
+      {
+       "rank": 19,
+       "order_id": 1241353,
+       "score": 0.0472,
+       "score_text": "4.72%",
+       "remain_min": 210,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 2807329,
+       "score": 0.0453,
+       "score_text": "4.53%",
+       "remain_min": 570,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "D": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 463260,
+       "score": 0.0462,
+       "score_text": "4.62%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 558329,
+       "score": 0.0462,
+       "score_text": "4.62%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 5240433,
+       "score": 0.0462,
+       "score_text": "4.62%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 957942,
+       "score": 0.0374,
+       "score_text": "3.74%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 1577901,
+       "score": 0.0374,
+       "score_text": "3.74%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 265966,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 1027516,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 1673733,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 2421431,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 3193749,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 3242938,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 4668218,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 4723903,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 4780633,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 5345520,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 5835703,
+       "score": 0.0372,
+       "score_text": "3.72%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 199095,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 882291,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 1166888,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 2174572,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 2192142,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 2699718,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 2719589,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 9,
+       "order_id": 2766043,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 3190760,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 4088310,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 4391812,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 13,
+       "order_id": 4738371,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 5480817,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 15,
+       "order_id": 6112434,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 25754,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 43585,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 18,
+       "order_id": 166447,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 19,
+       "order_id": 200067,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 211117,
+       "score": 0.0371,
+       "score_text": "3.71%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    }
+   }
+  },
+  {
+   "region": 53,
+   "snapshot": "2022-08-27 08:30",
+   "keys": [
+    53,
+    1661589000
+   ],
+   "pool": 103,
+   "pool_late": 45,
+   "day_known_late": 95,
+   "out_of_pool_late": 50,
+   "models": {
+    "A": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 216784,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 5573725,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 1210186,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 2382368,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 3962599,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 1545837,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 3852713,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 1777062,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4680666,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 5601917,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 5765565,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 440878,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 2609115,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 4748472,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 1714539,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 5603140,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 966294,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 1626885,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 5582353,
+       "score": 0.2204,
+       "score_text": "22.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 4413651,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 1596114,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 5339011,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 2135518,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 3395493,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 41224,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 11,
+       "order_id": 6031810,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 2229264,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 13,
+       "order_id": 5856249,
+       "score": 0.2203,
+       "score_text": "22.03%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 4686449,
+       "score": 0.215,
+       "score_text": "21.50%",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 5914821,
+       "score": 0.215,
+       "score_text": "21.50%",
+       "remain_min": 270,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 270
+      },
+      {
+       "rank": 16,
+       "order_id": 6130047,
+       "score": 0.2149,
+       "score_text": "21.49%",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 3861344,
+       "score": 0.2149,
+       "score_text": "21.49%",
+       "remain_min": 270,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 270
+      },
+      {
+       "rank": 18,
+       "order_id": 2518565,
+       "score": 0.2097,
+       "score_text": "20.97%",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 3746046,
+       "score": 0.2097,
+       "score_text": "20.97%",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 5359725,
+       "score": 0.2097,
+       "score_text": "20.97%",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "B": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 1596114,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 1647052,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 1921111,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 2109865,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 3622241,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 3962599,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 4064025,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 4115923,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 5582353,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 5601917,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 5603140,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 5702359,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 6031810,
+       "score": 9.4794,
+       "score_text": "+9.5 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 2229264,
+       "score": 0.0166,
+       "score_text": "+0.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 54340,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 3210661,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 2,
+       "order_id": 3395493,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 3,
+       "order_id": 3446863,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4291111,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 4413651,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 4748472,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 5273452,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 5339011,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 5573725,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 5765565,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 11,
+       "order_id": 5856249,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 12,
+       "order_id": 6016514,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 6149490,
+       "score": -11.0048,
+       "score_text": "-11.0 min",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 4686449,
+       "score": -38.8456,
+       "score_text": "-38.8 min",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 2518565,
+       "score": -39.4092,
+       "score_text": "-39.4 min",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 6130047,
+       "score": -53.5078,
+       "score_text": "-53.5 min",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 424110,
+       "score": -54.0715,
+       "score_text": "-54.1 min",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 1363900,
+       "score": -54.0715,
+       "score_text": "-54.1 min",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 5359725,
+       "score": -54.0715,
+       "score_text": "-54.1 min",
+       "remain_min": 390,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 3861344,
+       "score": -55.2223,
+       "score_text": "-55.2 min",
+       "remain_min": 270,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 270
+      }
+     ]
+    },
+    "C": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 3852713,
+       "score": 0.3793,
+       "score_text": "37.93%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 3962599,
+       "score": 0.3793,
+       "score_text": "37.93%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 4064025,
+       "score": 0.3793,
+       "score_text": "37.93%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 5702359,
+       "score": 0.3793,
+       "score_text": "37.93%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 3690631,
+       "score": 0.3792,
+       "score_text": "37.92%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 4686449,
+       "score": 0.2624,
+       "score_text": "26.24%",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 4966600,
+       "score": 0.2584,
+       "score_text": "25.84%",
+       "remain_min": 1590,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 455936,
+       "score": 0.2583,
+       "score_text": "25.83%",
+       "remain_min": 1590,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 2786350,
+       "score": 0.2583,
+       "score_text": "25.83%",
+       "remain_min": 1590,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 600107,
+       "score": 0.2546,
+       "score_text": "25.46%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 6,
+       "order_id": 1791616,
+       "score": 0.2358,
+       "score_text": "23.58%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 7,
+       "order_id": 30793,
+       "score": 0.2277,
+       "score_text": "22.77%",
+       "remain_min": 1710,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 2459014,
+       "score": 0.2277,
+       "score_text": "22.77%",
+       "remain_min": 1710,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 5822198,
+       "score": 0.2206,
+       "score_text": "22.06%",
+       "remain_min": 1950,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 1874763,
+       "score": 0.2192,
+       "score_text": "21.92%",
+       "remain_min": 3030,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 3030
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 600107,
+       "score": 0.2546,
+       "score_text": "25.46%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 2,
+       "order_id": 1874763,
+       "score": 0.2192,
+       "score_text": "21.92%",
+       "remain_min": 3030,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 3030
+      },
+      {
+       "rank": 3,
+       "order_id": 4280724,
+       "score": 0.2092,
+       "score_text": "20.92%",
+       "remain_min": 1619,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 3933315,
+       "score": 0.185,
+       "score_text": "18.50%",
+       "remain_min": 3150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 3150
+      },
+      {
+       "rank": 5,
+       "order_id": 5360064,
+       "score": 0.1808,
+       "score_text": "18.08%",
+       "remain_min": 3270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 4376116,
+       "score": 0.1659,
+       "score_text": "16.59%",
+       "remain_min": 2070,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 4267443,
+       "score": 0.1658,
+       "score_text": "16.58%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 5573725,
+       "score": 0.1658,
+       "score_text": "16.58%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 440878,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 1626885,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 11,
+       "order_id": 1714539,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 12,
+       "order_id": 2135518,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 13,
+       "order_id": 2631448,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 3210661,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 15,
+       "order_id": 5339011,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 16,
+       "order_id": 5765565,
+       "score": 0.1657,
+       "score_text": "16.57%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 17,
+       "order_id": 2229264,
+       "score": 0.1655,
+       "score_text": "16.55%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 18,
+       "order_id": 5425216,
+       "score": 0.1652,
+       "score_text": "16.52%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 4832069,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 5273452,
+       "score": 0.1635,
+       "score_text": "16.35%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "D": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 4280724,
+       "score": 0.225,
+       "score_text": "22.50%",
+       "remain_min": 1619,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 600107,
+       "score": 0.2161,
+       "score_text": "21.61%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 3,
+       "order_id": 5452708,
+       "score": 0.2004,
+       "score_text": "20.04%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 4,
+       "order_id": 6149490,
+       "score": 0.2004,
+       "score_text": "20.04%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 54340,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 4280724,
+       "score": 0.225,
+       "score_text": "22.50%",
+       "remain_min": 1619,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 600107,
+       "score": 0.2161,
+       "score_text": "21.61%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 3,
+       "order_id": 54340,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 440878,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 5,
+       "order_id": 1647052,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 6,
+       "order_id": 1714539,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 1777062,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 2609115,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 2631448,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 3210661,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 4280724,
+       "score": 0.225,
+       "score_text": "22.50%",
+       "remain_min": 1619,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 600107,
+       "score": 0.2161,
+       "score_text": "21.61%",
+       "remain_min": 1590,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 1590
+      },
+      {
+       "rank": 3,
+       "order_id": 1777062,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4680666,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 5601917,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 5765565,
+       "score": 0.2001,
+       "score_text": "20.01%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 7,
+       "order_id": 966294,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 8,
+       "order_id": 1596114,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 9,
+       "order_id": 1626885,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 10,
+       "order_id": 2135518,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 11,
+       "order_id": 3100138,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 12,
+       "order_id": 3395493,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 13,
+       "order_id": 3622241,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 14,
+       "order_id": 4413651,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 5339011,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 16,
+       "order_id": 5582353,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 17,
+       "order_id": 5603140,
+       "score": 0.1995,
+       "score_text": "19.95%",
+       "remain_min": 150,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 150
+      },
+      {
+       "rank": 18,
+       "order_id": 4686449,
+       "score": 0.1934,
+       "score_text": "19.34%",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 5914821,
+       "score": 0.1934,
+       "score_text": "19.34%",
+       "remain_min": 270,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 270
+      },
+      {
+       "rank": 20,
+       "order_id": 6130047,
+       "score": 0.1923,
+       "score_text": "19.23%",
+       "remain_min": 270,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    }
+   }
+  },
+  {
+   "region": 54,
+   "snapshot": "2022-09-10 11:30",
+   "keys": [
+    54,
+    1662809400
+   ],
+   "pool": 440,
+   "pool_late": 108,
+   "day_known_late": 181,
+   "out_of_pool_late": 73,
+   "models": {
+    "A": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5713603,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 1039799,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 6000783,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 1779629,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 3472324,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 3472324,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 2625391,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 958881,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 2154603,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 96540,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 3079654,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 1633465,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 4306193,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 5575530,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 3555050,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 6121657,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 1502989,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 3,
+       "order_id": 1839172,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 609856,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 1169859,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 1615965,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 5482734,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 938146,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 4855938,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 1062788,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 2796804,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 5789680,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 13,
+       "order_id": 1271876,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 4766014,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 4687217,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 3289106,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 17,
+       "order_id": 5048466,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 18,
+       "order_id": 2096192,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 3077730,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 20,
+       "order_id": 2995433,
+       "score": 0.0327,
+       "score_text": "3.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    },
+    "B": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 38432,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 731694,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 982696,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 1039799,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 1076367,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 38432,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 731694,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 1039799,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 1585420,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 1826195,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 2087173,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 2203051,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 2211690,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 2305019,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 2395517,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 38432,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 2,
+       "order_id": 731694,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 1039799,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 1585420,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 2203051,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 2211690,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 2694189,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 2789195,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 9,
+       "order_id": 3295991,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 4206238,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 11,
+       "order_id": 4369058,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 12,
+       "order_id": 4412978,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 13,
+       "order_id": 4627055,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 14,
+       "order_id": 4637091,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 4759051,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 16,
+       "order_id": 4765567,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 17,
+       "order_id": 5157361,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 18,
+       "order_id": 5175325,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 5418024,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 20,
+       "order_id": 5473422,
+       "score": -24.9995,
+       "score_text": "-25.0 min",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ]
+    },
+    "C": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1325,
+       "score_text": "13.25%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 972893,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 982696,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 2395517,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 2649829,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1325,
+       "score_text": "13.25%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 3779910,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 4637091,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 4765567,
+       "score": 0.13,
+       "score_text": "13.00%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 5,
+       "order_id": 3160215,
+       "score": 0.1293,
+       "score_text": "12.93%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 4202250,
+       "score": 0.1293,
+       "score_text": "12.93%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 4369058,
+       "score": 0.1293,
+       "score_text": "12.93%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 4627055,
+       "score": 0.1293,
+       "score_text": "12.93%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 9,
+       "order_id": 2087173,
+       "score": 0.1289,
+       "score_text": "12.89%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 95565,
+       "score": 0.1286,
+       "score_text": "12.86%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1325,
+       "score_text": "13.25%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 5513377,
+       "score": 0.1286,
+       "score_text": "12.86%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 4206238,
+       "score": 0.1259,
+       "score_text": "12.59%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 4,
+       "order_id": 5175325,
+       "score": 0.1259,
+       "score_text": "12.59%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 4412978,
+       "score": 0.1252,
+       "score_text": "12.52%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 6,
+       "order_id": 38432,
+       "score": 0.1246,
+       "score_text": "12.46%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 7,
+       "order_id": 2203051,
+       "score": 0.1246,
+       "score_text": "12.46%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 2211690,
+       "score": 0.1246,
+       "score_text": "12.46%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 2694189,
+       "score": 0.1246,
+       "score_text": "12.46%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 3077730,
+       "score": 0.1124,
+       "score_text": "11.24%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 11,
+       "order_id": 1479615,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 12,
+       "order_id": 1725720,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 13,
+       "order_id": 2161172,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 14,
+       "order_id": 4352443,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 4392600,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 16,
+       "order_id": 4505420,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 4620745,
+       "score": 0.112,
+       "score_text": "11.20%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 18,
+       "order_id": 3695814,
+       "score": 0.1114,
+       "score_text": "11.14%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 19,
+       "order_id": 2383,
+       "score": 0.1108,
+       "score_text": "11.08%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 20,
+       "order_id": 2363554,
+       "score": 0.1108,
+       "score_text": "11.08%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      }
+     ]
+    },
+    "D": {
+     "5": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1227,
+       "score_text": "12.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 2694189,
+       "score": 0.0508,
+       "score_text": "5.08%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 96540,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 609856,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 958881,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "10": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1227,
+       "score_text": "12.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 2694189,
+       "score": 0.0508,
+       "score_text": "5.08%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 609856,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 1169859,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 1502989,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 1615965,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 1633465,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 8,
+       "order_id": 1839172,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 2154603,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 10,
+       "order_id": 2625391,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ],
+     "20": [
+      {
+       "rank": 1,
+       "order_id": 5027713,
+       "score": 0.1227,
+       "score_text": "12.27%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 2,
+       "order_id": 2694189,
+       "score": 0.0508,
+       "score_text": "5.08%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 3,
+       "order_id": 1169859,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 4,
+       "order_id": 1615965,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 5,
+       "order_id": 5482734,
+       "score": 0.0496,
+       "score_text": "4.96%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 6,
+       "order_id": 938146,
+       "score": 0.0493,
+       "score_text": "4.93%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 7,
+       "order_id": 1062788,
+       "score": 0.0493,
+       "score_text": "4.93%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 8,
+       "order_id": 2796804,
+       "score": 0.0493,
+       "score_text": "4.93%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 9,
+       "order_id": 4855938,
+       "score": 0.0493,
+       "score_text": "4.93%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 10,
+       "order_id": 5789680,
+       "score": 0.0493,
+       "score_text": "4.93%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 11,
+       "order_id": 1271876,
+       "score": 0.0468,
+       "score_text": "4.68%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 12,
+       "order_id": 3289106,
+       "score": 0.0468,
+       "score_text": "4.68%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 13,
+       "order_id": 4766014,
+       "score": 0.0468,
+       "score_text": "4.68%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 14,
+       "order_id": 5048466,
+       "score": 0.0468,
+       "score_text": "4.68%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 15,
+       "order_id": 2096192,
+       "score": 0.0451,
+       "score_text": "4.51%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 16,
+       "order_id": 2995433,
+       "score": 0.0451,
+       "score_text": "4.51%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 17,
+       "order_id": 3077730,
+       "score": 0.0451,
+       "score_text": "4.51%",
+       "remain_min": 90,
+       "late": true,
+       "outcome": "late",
+       "lead_min": 90
+      },
+      {
+       "rank": 18,
+       "order_id": 210448,
+       "score": 0.0444,
+       "score_text": "4.44%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 19,
+       "order_id": 3254644,
+       "score": 0.0444,
+       "score_text": "4.44%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      },
+      {
+       "rank": 20,
+       "order_id": 5635217,
+       "score": 0.0444,
+       "score_text": "4.44%",
+       "remain_min": 90,
+       "late": false,
+       "outcome": "on_time",
+       "lead_min": null
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

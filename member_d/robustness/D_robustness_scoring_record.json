@@ -1,0 +1,44 @@
+{
+  "meta": {
+    "title": "hash record for the robustness block",
+    "note": "scores are archived in D_robustness_scores.zip; hashes below are taken from that archive",
+    "split": "validation (8 cells) and test (10 cells)"
+  },
+  "models": {
+    "D_Improved_with_model.txt": "0ae8ad5530fd7bb365eb324d61ee8e6c19a9d84138991daed89544cfc9e7930d",
+    "D_Improved_with_model.joblib": "3f855d7385a799999d25e5f5261f896fbcaa3bab8a9fe75030aaf42072b05067",
+    "D_Improved_without_model.txt": "2f6cec3fd221f420ae01d25539b55b7c006f877ec33b4b71dcf861f0824e2933",
+    "D_Improved_without_model.joblib": "300bd9b78daa4668507c414ea7e91bccb6be9efe88f5a9e31dbf84133391e00f"
+  },
+  "training_records": {
+    "D_Improved_with_training_record.json": "3404a6813db6e8901ab2e8f72049fab80a0078c1d5a3e3ecfdad3906dea70017",
+    "D_Improved_without_training_record.json": "424f28b32e8e52a14a9da093a9c9a08d846432510489cef215317f0de1eecb78"
+  },
+  "inputs": {
+    "clean_train": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+    "clean_validation": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+    "clean_outcomes": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+    "corrupted_train": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+    "corrupted_validation": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4"
+  },
+  "scores": {
+    "D_Improved_with_clean_scores.parquet": "1b013f70c12d88a211e6128e46408ec23f09da28b5d7781c2e67655a07e12dc2",
+    "D_Improved_with_corrupted_scores.parquet": "669e966e22423e38e518401b71e75933643fea180fa776690f669908a02fac31",
+    "D_Improved_with_test_clean_scores.parquet": "90b953213f3c0e9fce5fdd50b512c714c846edffbdb46c89a70fb5bceef5c65d",
+    "D_Improved_with_test_missing_only_scores.parquet": "6979993ac132f24c43f932aaf0d599b0e404042f600b536f29e76257fc6dcf4d",
+    "D_Improved_with_test_mixed_scores.parquet": "66a7826545ba8d491bf0cd14edb6537f2b4e57b2628e111cda4dbee947406cb6",
+    "D_Improved_with_test_noise_only_scores.parquet": "d64ca1b3354a803f2479726d674cdf3521f71546cf5d52522346897025596942",
+    "D_Improved_with_test_outage_only_scores.parquet": "12ed58a035a7a27a97ca1c1f8881d33cadef9ef54c7a03fbb50b607aee606800",
+    "D_Improved_without_clean_scores.parquet": "6710d67da2e4ed3a497e58f15d56401204e9b310adc5bd802477098d9f40755d",
+    "D_Improved_without_corrupted_scores.parquet": "98eca52908b7d08b887d66a132d4280ec0fb655f0483b3abf3be20541e9eb474",
+    "D_Improved_without_test_clean_scores.parquet": "607a322ed53449d504f30798ba601b953e2cd37ca0e3ad1adbad81efb69fbabc",
+    "D_Improved_without_test_missing_only_scores.parquet": "fc55adba26af3b74dd2f49b6583fe1527387a4f8730878f7d8ff50dc8f9778ba",
+    "D_Improved_without_test_mixed_scores.parquet": "3733cfd918f844d32f7a0367e9acb8149dca16e1647280fd2f93f2c0979deac8",
+    "D_Improved_without_test_noise_only_scores.parquet": "68550fbbac3ecd1d0960ca681578964ae679cf4a35df4155c9aeda68632e6a3a",
+    "D_Improved_without_test_outage_only_scores.parquet": "64665109a828db239bb1ffb1b8fab90f59bd3fcc9d2c04eb5ec0d6dbe2bb9c24",
+    "D_Original_with_clean_scores.parquet": "8f45658d59d2fca8de0b6cb364ab0bbaf2ba73c64b7019beb3aeb5561132934a",
+    "D_Original_with_corrupted_scores.parquet": "9de71fac5da1f2a57a137e1be9a5ad4a495b6440a725d955c28e9d19bfa33206",
+    "D_Original_without_clean_scores.parquet": "d8082d71591ea12feb971548df9af530322d7b42851798184b963300f611bf16",
+    "D_Original_without_corrupted_scores.parquet": "9d30f805d500e1f16be47071859eedf6bf2bb672eba98d288cc5676521415309"
+  }
+}

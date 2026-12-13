@@ -1,0 +1,93 @@
+{
+  "protocol": "lade-p-sh-pickup-alert-v1",
+  "stage": "phase_2_training",
+  "data_year": 2022,
+  "training_period": {
+    "start_inclusive": "2022-05-03",
+    "end_exclusive": "2022-08-20"
+  },
+  "validation_period": {
+    "start_inclusive": "2022-08-20",
+    "end_exclusive": "2022-09-25"
+  },
+  "formal_test_scored": false,
+  "train_rows": 5453640,
+  "validation_candidate_rows": 2568244,
+  "train_late_rows": 202690,
+  "train_late_fraction": 0.03716600288981304,
+  "features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id"
+  ],
+  "excluded_features": [
+    "courier_open_orders"
+  ],
+  "region_categories": [
+    0,
+    5,
+    6,
+    8,
+    12,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    28,
+    30,
+    31,
+    35,
+    36,
+    39,
+    42,
+    43,
+    47,
+    49,
+    53,
+    54,
+    56,
+    59,
+    61,
+    62,
+    67
+  ],
+  "model_class": "lightgbm.LGBMClassifier",
+  "model_params": {
+    "n_estimators": 240,
+    "learning_rate": 0.05,
+    "num_leaves": 31,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1,
+    "min_child_samples": 20
+  },
+  "class_weight": null,
+  "validation_probability_quantiles": {
+    "0": 0.000876338371831354,
+    "0.01": 0.00324949773331264,
+    "0.1": 0.005549723231988338,
+    "0.5": 0.01905678762405862,
+    "0.9": 0.06873359614136869,
+    "0.99": 0.2801977003764493,
+    "1": 0.9864766166902894
+  },
+  "boundary_orders": {
+    "policy": "Retain A/B's 566 orders accepted before 2022-08-20 and still pending at that boundary",
+    "training_overlap": 0,
+    "sensitivity_analysis": "Planned for evaluation; main replay keeps the original candidate pool"
+  },
+  "outcomes_used_for_training_or_prediction": false,
+  "environment": {
+    "python": "3.13.5",
+    "lightgbm": "4.7.0",
+    "pandas": "2.2.3",
+    "numpy": "2.5.5"
+  }
+}

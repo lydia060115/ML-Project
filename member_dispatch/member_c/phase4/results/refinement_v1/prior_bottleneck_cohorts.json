@@ -1,0 +1,65 @@
+{
+  "Delayed Baseline": {
+    "phase3_lost_basic_recovered_ids": 0,
+    "phase3_new_rescues_retained_ids": 0,
+    "phase2_ontime_moves_repeated_ids": 0,
+    "phase2_seven_rescued": 0,
+    "phase2_seven_distance": 0.0
+  },
+  "Basic C": {
+    "phase3_lost_basic_recovered_ids": 11,
+    "phase3_new_rescues_retained_ids": 0,
+    "phase2_ontime_moves_repeated_ids": 13,
+    "phase2_seven_rescued": 0,
+    "phase2_seven_distance": 92.31044908397757
+  },
+  "C-S3": {
+    "phase3_lost_basic_recovered_ids": 0,
+    "phase3_new_rescues_retained_ids": 17,
+    "phase2_ontime_moves_repeated_ids": 10,
+    "phase2_seven_rescued": 1,
+    "phase2_seven_distance": 106.32797368363663
+  },
+  "C-H1": {
+    "phase3_lost_basic_recovered_ids": 11,
+    "phase3_new_rescues_retained_ids": 9,
+    "phase2_ontime_moves_repeated_ids": 10,
+    "phase2_seven_rescued": 1,
+    "phase2_seven_distance": 106.32797368363663
+  },
+  "C-H1-exact": {
+    "phase3_lost_basic_recovered_ids": 11,
+    "phase3_new_rescues_retained_ids": 9,
+    "phase2_ontime_moves_repeated_ids": 10,
+    "phase2_seven_rescued": 1,
+    "phase2_seven_distance": 106.32797368363663
+  },
+  "C-H2-adaptive": {
+    "phase3_lost_basic_recovered_ids": 11,
+    "phase3_new_rescues_retained_ids": 6,
+    "phase2_ontime_moves_repeated_ids": 12,
+    "phase2_seven_rescued": 0,
+    "phase2_seven_distance": 92.31044908397757
+  },
+  "C-H2": {
+    "phase3_lost_basic_recovered_ids": 11,
+    "phase3_new_rescues_retained_ids": 9,
+    "phase2_ontime_moves_repeated_ids": 10,
+    "phase2_seven_rescued": 1,
+    "phase2_seven_distance": 106.32797368363663
+  },
+  "C-E": {
+    "phase3_lost_basic_recovered_ids": 2,
+    "phase3_new_rescues_retained_ids": 5,
+    "phase2_ontime_moves_repeated_ids": 6,
+    "phase2_seven_rescued": 0,
+    "phase2_seven_distance": 34.43448608677318
+  },
+  "C-H3": {
+    "phase3_lost_basic_recovered_ids": 2,
+    "phase3_new_rescues_retained_ids": 11,
+    "phase2_ontime_moves_repeated_ids": 5,
+    "phase2_seven_rescued": 0,
+    "phase2_seven_distance": 34.43448608677318
+  }
+}

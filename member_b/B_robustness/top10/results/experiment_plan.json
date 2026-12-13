@@ -1,0 +1,78 @@
+{
+  "training_folds": [
+    "2022-06-18",
+    "2022-07-02",
+    "2022-07-16",
+    "2022-08-06",
+    "2022-08-20"
+  ],
+  "historical_validation": [
+    "2022-07-16",
+    "2022-08-20"
+  ],
+  "original_validation": [
+    "2022-08-20",
+    "2022-09-25"
+  ],
+  "calibration": "Rank 8..12 among still-unalerted orders in competitive rounds in either clean or mixed OOF replay; weight 4. A known-late training row in this band selected on clean and still pending on mixed gets weight 8. Other rows have weight 1.",
+  "base_parameters": {
+    "trees": 120,
+    "learning_rate": 0.08,
+    "leaves": 31,
+    "seed": 42,
+    "corrupted_training_view_fraction": 0.75
+  },
+  "recipes": {
+    "edge_mean": [
+      "eta_l2",
+      false,
+      true
+    ],
+    "edge_median": [
+      "residual_l1",
+      false,
+      true
+    ],
+    "schedule_median": [
+      "residual_l1",
+      true,
+      false
+    ],
+    "edge_schedule_median": [
+      "residual_l1",
+      true,
+      true
+    ],
+    "edge_schedule_asinh": [
+      "residual_asinh",
+      true,
+      true
+    ],
+    "edge_schedule_q70": [
+      "residual_q70",
+      true,
+      true
+    ]
+  },
+  "equal_weight_eta_blend": [
+    "edge_mean",
+    "edge_schedule_median"
+  ],
+  "validation_seeds": {
+    "early": [
+      20261127,
+      20261128
+    ],
+    "original": [
+      20261124,
+      20261125,
+      20261126
+    ]
+  },
+  "scenarios_for_selection": [
+    "noise_only",
+    "mixed_corruption"
+  ],
+  "selection": "Use the existing clean K10 tolerance of 1 percentage point versus B0 in both validation periods. Maximize the smallest margin versus the better of B0 and B2 for four period-by-scenario mean K10 coverages. Then maximize the average margin, minimize mean alerts, and minimize mean ETA MAE. Keep all model and policy choices fixed for the replay of the previously reported Test.",
+  "test_uncertainty": "For each scenario, resample paired daily first-eligibility cohorts with circular contiguous 7-day blocks, 5000 replicates, fixed seed 42. Compute percentile intervals on differences in coverage. This describes within-period variation."
+}

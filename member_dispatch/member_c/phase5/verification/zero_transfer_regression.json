@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "counts": {
+    "normal": 56,
+    "delayed": 168
+  },
+  "total": 224,
+  "phase1_archived_and_recreated_fingerprints_exact": true,
+  "phase2_replay_equals_phase1_replay": true,
+  "strategy_invoked_for_held_out": false,
+  "criterion": "identical fixed route trajectory and score fingerprint, ignoring measured runtime"
+}

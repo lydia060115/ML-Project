@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "case_strategy_matches": 504,
+  "case_count": 126,
+  "variant_count": 4,
+  "comparison": "full candidate stream, chosen moves and final trajectories excluding runtime",
+  "fingerprints_sha256": "e423dd0944d2367549941542d795b78896121501f601e4d1d6ee572f9cffdc2e"
+}

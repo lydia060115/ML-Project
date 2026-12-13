@@ -1,0 +1,7 @@
+Generator parity verified across 2,568,244 rows: 1,162,748 affected and 13,552 in outage.
+Full clean seconds 3.13
+Full corrupted seconds 4.93
+Cached corrupted seconds 2.06
+Fast score and replay seconds 3.2
+Direct score and replay seconds 6.1
+Cache update, exact ETA metrics, and fast outage replay match all direct B0 metrics, including weekly results.

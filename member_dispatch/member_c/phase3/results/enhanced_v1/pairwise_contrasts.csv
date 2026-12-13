@@ -1,0 +1,883 @@
+scenario_id,instance,instance_family,duration,from,to,on_time_gain,on_time_outcome,tardiness_reduction,tardiness_outcome,depot_overtime_reduction,depot_outcome,extra_distance
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-72e451d18562b47078d5,C103,C1,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,Basic C,C-Risk,0,tied,-0.5181494374256488,worsened,0,tied,-15.28472811149004
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,Basic C,C-Risk,0,tied,-19.598931856865875,worsened,5.9059705751701586,improved,9.032549741400771
+sc-804219ed437a46f6be4b,R107,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,Basic C,C-Risk,-1,worsened,-42.69138875972874,worsened,0,tied,-6.435335591770581
+sc-438793cf5213b6e41525,R204,R2,120.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-d532ea6165fc411cf015,R210,R2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,Basic C,C-Risk,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,Basic C,C-Risk,0,tied,12.56014298995089,improved,0,tied,-14.406538074986884
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,9.326059335480522
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,Basic C,C-Risk,0,tied,-20.126596843986675,worsened,-3.171529343977056,worsened,-11.69950449880389
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,Basic C,C-Risk,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,-22.481405431730764
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,Basic C,C-Risk,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,-35.63002715626408
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,Basic C,C-Risk,-4,worsened,-159.75900452750955,worsened,0,tied,53.76290219477687
+sc-7708af667952e5974576,RC203,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,20.956865511186606
+sc-51636a080fcd481cf260,RC203,RC2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,20.956865511186606
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,Basic C,C-Risk,0,tied,0.6148351928654847,improved,0,tied,24.500206308968245
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,Basic C,C-Risk,0,tied,0.0,tied,0,tied,0.0
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-72e451d18562b47078d5,C103,C1,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-804219ed437a46f6be4b,R107,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-438793cf5213b6e41525,R204,R2,120.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d532ea6165fc411cf015,R210,R2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,-1.3263912557692947
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,C-Risk,C-S1,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,-9.326059335480522
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,C-Risk,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,C-Risk,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,35.63002715626408
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-7708af667952e5974576,RC203,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,-20.956865511186606
+sc-51636a080fcd481cf260,RC203,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,-20.956865511186606
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,C-Risk,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-72e451d18562b47078d5,C103,C1,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.8231444680159257
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,-5.393909615545454
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-804219ed437a46f6be4b,R107,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,-11.977169599206718
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-438793cf5213b6e41525,R204,R2,120.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,C-S1,C-S2,0,tied,15.204941451319655,improved,0,tied,43.80628117375409
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d532ea6165fc411cf015,R210,R2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,C-S1,C-S2,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,C-S1,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,C-S1,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-7708af667952e5974576,RC203,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-51636a080fcd481cf260,RC203,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,C-S1,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,C-S2,C-S3,1,improved,4.188755109784097,improved,0,tied,-3.071614489912463
+sc-72e451d18562b47078d5,C103,C1,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-804219ed437a46f6be4b,R107,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,C-S2,C-S3,1,improved,95.99415511148209,improved,0,tied,14.017524599659055
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,C-S2,C-S3,1,improved,19.370963955154224,improved,0,tied,1.1521951044892376
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,C-S2,C-S3,0,tied,-2.6930822811849,worsened,-3.484998734791759,worsened,67.76248391577883
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-438793cf5213b6e41525,R204,R2,120.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,C-S2,C-S3,1,improved,183.56903181869757,improved,0,tied,15.197401120083896
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,C-S2,C-S3,1,improved,42.15119324829334,improved,0,tied,-26.66290628473257
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,C-S2,C-S3,1,improved,61.65596206076532,improved,0,tied,37.309976661831115
+sc-d532ea6165fc411cf015,R210,R2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,C-S2,C-S3,1,improved,104.1355422984251,improved,0,tied,71.52560167917215
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,C-S2,C-S3,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,C-S2,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,C-S2,C-S3,1,improved,31.417479477268728,improved,0,tied,30.964477687314456
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,C-S2,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,C-S2,C-S3,1,improved,32.651885757790524,improved,0,tied,-15.045936353761363
+sc-7708af667952e5974576,RC203,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-51636a080fcd481cf260,RC203,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,C-S2,C-S3,1,improved,60.964837335852735,improved,0,tied,83.90718680386067
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,C-S2,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,C-S2,C-S3,1,improved,51.03430416065862,improved,0,tied,146.02056166873058
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-72e451d18562b47078d5,C103,C1,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,Basic C,C-S1,0,tied,-0.5181494374256488,worsened,0,tied,-15.28472811149004
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,Basic C,C-S1,0,tied,-19.598931856865875,worsened,5.9059705751701586,improved,9.032549741400771
+sc-804219ed437a46f6be4b,R107,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,Basic C,C-S1,-1,worsened,-42.69138875972874,worsened,0,tied,-6.435335591770581
+sc-438793cf5213b6e41525,R204,R2,120.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d532ea6165fc411cf015,R210,R2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,-1.3263912557692947
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,Basic C,C-S1,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,Basic C,C-S1,0,tied,12.56014298995089,improved,0,tied,-14.406538074986884
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,Basic C,C-S1,0,tied,-20.126596843986675,worsened,-3.171529343977056,worsened,-11.69950449880389
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,Basic C,C-S1,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,-22.481405431730764
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,Basic C,C-S1,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,Basic C,C-S1,-4,worsened,-159.75900452750955,worsened,0,tied,53.76290219477687
+sc-7708af667952e5974576,RC203,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-51636a080fcd481cf260,RC203,RC2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,Basic C,C-S1,0,tied,0.6148351928654847,improved,0,tied,24.500206308968245
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,Basic C,C-S1,0,tied,0.0,tied,0,tied,0.0
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-72e451d18562b47078d5,C103,C1,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.8231444680159257
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,-5.393909615545454
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,Basic C,C-S2,0,tied,-0.5181494374256488,worsened,0,tied,-15.28472811149004
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,Basic C,C-S2,0,tied,-19.598931856865875,worsened,5.9059705751701586,improved,9.032549741400771
+sc-804219ed437a46f6be4b,R107,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,-11.977169599206718
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,Basic C,C-S2,-1,worsened,-42.69138875972874,worsened,0,tied,-6.435335591770581
+sc-438793cf5213b6e41525,R204,R2,120.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,Basic C,C-S2,0,tied,15.204941451319655,improved,0,tied,43.80628117375409
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d532ea6165fc411cf015,R210,R2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,-1.3263912557692947
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,Basic C,C-S2,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,Basic C,C-S2,0,tied,12.56014298995089,improved,0,tied,-14.406538074986884
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,Basic C,C-S2,0,tied,-20.126596843986675,worsened,-3.171529343977056,worsened,-11.69950449880389
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,Basic C,C-S2,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,-22.481405431730764
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,Basic C,C-S2,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,Basic C,C-S2,-4,worsened,-159.75900452750955,worsened,0,tied,53.76290219477687
+sc-7708af667952e5974576,RC203,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-51636a080fcd481cf260,RC203,RC2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,Basic C,C-S2,0,tied,0.6148351928654847,improved,0,tied,24.500206308968245
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,Basic C,C-S2,0,tied,0.0,tied,0,tied,0.0
+sc-c4bf3d2922ede5edb377,C101,C1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-29cf3c2bd655f8ea4d09,C101,C1,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-c089cee88537d2d9965f,C101,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-ec3ec3d456d5318ac2cc,C102,C1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-f497581b90371754b1ae,C102,C1,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-da000703f332b0fd8c63,C102,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-626498c0f2aae4ac5c09,C103,C1,30.0,Basic C,C-S3,1,improved,4.188755109784097,improved,0,tied,-3.071614489912463
+sc-72e451d18562b47078d5,C103,C1,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-9f7d8c9b206454cbe8aa,C103,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-961b7d144d4cd0c696ae,C105,C1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4688c9a5e15b3f9b07c9,C105,C1,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-a7c95bc7e2876099d2ff,C105,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-b7b93db0226eec12e933,C106,C1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-01086c6847bff8f43dfd,C106,C1,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-8bb3133e16a8e3aedec9,C106,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-18398136f6b2a8569d96,C107,C1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-2dbc3a6c308261ad634e,C107,C1,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4b9841f75c897c74e246,C107,C1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9d03d26253d1054fda48,C109,C1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-ec5c23554cf6bfbfd4bf,C109,C1,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6ce36a817d62fbb65d46,C109,C1,120.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-a3b9bb0863181d1195fa,C201,C2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.8231444680159257
+sc-9c0dc22d1a3f8e8e25ad,C201,C2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-8e6f86cf606f173d1878,C201,C2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-01bc748ba5c58345e5bf,C202,C2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6c2247c6841225e5ba09,C202,C2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-804995265baabf156ba4,C202,C2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f2062378710f36b97886,C203,C2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-eb60cb91040acc7cfaa5,C203,C2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7bc20512bec810b825e6,C203,C2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-4bbfa61ddf5b13de067c,C205,C2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-b5bde3aab46e24b0f306,C205,C2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7a1a214bdceeedf2dd1f,C205,C2,120.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-160118742dbd6ac0ebb0,C206,C2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-02f1734337fd474f56b1,C206,C2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-655f5f5f2e72cbacf64d,C206,C2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f412d6fafe00571b53a0,C208,C2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-f2c12b8cb7d7a0ca2880,C208,C2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-6b09ae3c14360921d1fc,C208,C2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9866a1f454a32bf99464,R101,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-13c5dc134c7816b29716,R101,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f20305d247b30277aaca,R101,R1,120.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-2ae96be757bacd8214d2,R102,R1,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-ff0007be8e82869d4682,R102,R1,60.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-257e8e76d8db335f36de,R102,R1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-bdff25a2ed331b4f1b61,R103,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-f1ce178a03b278591703,R103,R1,60.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-95cab6fa0f6f2b2a2c52,R103,R1,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,-5.393909615545454
+sc-25f2aec09efa78d56fe0,R104,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-cd8e44665d707d6cba10,R104,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-d741bbf8435ff440e350,R104,R1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-9d6c8cbebd80b8958a5a,R105,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-ed66b76a3a87a0b522b0,R105,R1,60.0,Basic C,C-S3,0,tied,-0.5181494374256488,worsened,0,tied,-15.28472811149004
+sc-cae3fac29a3d58311e9e,R105,R1,120.0,Basic C,C-S3,0,tied,-19.598931856865875,worsened,5.9059705751701586,improved,9.032549741400771
+sc-804219ed437a46f6be4b,R107,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-17390a7c117e96507248,R107,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-146e386041db78d7edc9,R107,R1,120.0,Basic C,C-S3,1,improved,95.99415511148209,improved,0,tied,14.017524599659055
+sc-93941f2fa6ae7360f3a2,R109,R1,30.0,Basic C,C-S3,1,improved,19.370963955154224,improved,0,tied,1.1521951044892376
+sc-aad00fdb0d0f091bce87,R109,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-ff016f554937f5a2bbf2,R109,R1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-b99bcce19bbd55c5a3ec,R110,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-0427ad2b8a82845e3e03,R110,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-5b3c46b5d1b6332e9085,R110,R1,120.0,Basic C,C-S3,0,tied,-2.6930822811849,worsened,-3.484998734791759,worsened,67.76248391577883
+sc-e823dfc589b6fccb1c0b,R111,R1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-43af7777c91bd6cbc559,R111,R1,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-97208ca7f618927f654f,R111,R1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-ab659def586442d6e9ad,R202,R2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-148724e433f4be3f922e,R202,R2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-e867fdc7ba19082b0d17,R202,R2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-06cbe307caa1bbcb3158,R203,R2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-35b265e0541faeb6ec96,R203,R2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-7f7241f58e1d34358b02,R203,R2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,-11.977169599206718
+sc-3f1fc9397ca64d75e5ad,R204,R2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-1490318a27bb18ee6483,R204,R2,60.0,Basic C,C-S3,-1,worsened,-42.69138875972874,worsened,0,tied,-6.435335591770581
+sc-438793cf5213b6e41525,R204,R2,120.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-abf5f2a02ed2df2b723b,R205,R2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-59da6ee67f33db3b73b1,R205,R2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-65464f1c08d0d8f8ff1e,R205,R2,120.0,Basic C,C-S3,1,improved,183.56903181869757,improved,0,tied,15.197401120083896
+sc-1eeed8f086b39dbbb30a,R207,R2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-62272844ecb9d9aa3b7f,R207,R2,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-9f2b88fb205cb9880641,R207,R2,120.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-4ea8458ea5f03ae8db6a,R209,R2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d491722dc11999112b63,R209,R2,60.0,Basic C,C-S3,1,improved,57.356134699612994,improved,0,tied,17.143374889021516
+sc-cdf8549f5e62d07e6388,R209,R2,120.0,Basic C,C-S3,1,improved,61.65596206076532,improved,0,tied,37.309976661831115
+sc-d532ea6165fc411cf015,R210,R2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-1c5ff8ef5597bad86538,R210,R2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-55dc913447d48e2f2570,R210,R2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-5f6c92f8211b7b6f7bf3,R211,R2,30.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-67755864d90ad70a4d3f,R211,R2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,-1.3263912557692947
+sc-c375bdbf0877b4b1e316,R211,R2,120.0,Basic C,C-S3,1,improved,104.1355422984251,improved,0,tied,71.52560167917215
+sc-7b45c0a677ef8a0e93fd,RC101,RC1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d8f94c985fdc2dd3b1c7,RC101,RC1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-d7d577f2dd446245fe26,RC101,RC1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-83653775ef98a035d461,RC102,RC1,30.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-9219c09fe1ddda4633a7,RC102,RC1,60.0,Basic C,C-S3,0,tied,0,tied,0,tied,0.0
+sc-bd92051fd7c19fe2931d,RC102,RC1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-7cefaf5c96a2ff05665e,RC103,RC1,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-855f932c732bb5263898,RC103,RC1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-65c0f1376af4100d0e23,RC103,RC1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-c8e0c90edf3d39a9a239,RC105,RC1,30.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-1e237707ca03e2d3062b,RC105,RC1,60.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-3e0c4a7d44b32d1f803a,RC105,RC1,120.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-caf52c8e20e556b99eda,RC107,RC1,30.0,Basic C,C-S3,0,tied,12.56014298995089,improved,0,tied,-14.406538074986884
+sc-3b2cba05f4b16130b8df,RC107,RC1,60.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-c9199b9ebac26ae32485,RC107,RC1,120.0,Basic C,C-S3,0,tied,-20.126596843986675,worsened,-3.171529343977056,worsened,-11.69950449880389
+sc-b18ebd32bd7847e454c3,RC108,RC1,30.0,Basic C,C-S3,0,tied,0.0,tied,0.0,tied,0.0
+sc-4b43cf176eacdabba4e2,RC108,RC1,60.0,Basic C,C-S3,1,improved,31.417479477268728,improved,0,tied,8.483072255583693
+sc-91f6913b85fb1a9ccb3d,RC108,RC1,120.0,Basic C,C-S3,0,tied,0,tied,0.0,tied,0.0
+sc-f6e3b77c9256b6879be7,RC201,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-cf0b097f4fe3334397b3,RC201,RC2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-7a7bbdc76b4ee7f7f4b1,RC201,RC2,120.0,Basic C,C-S3,-3,worsened,-127.10711876971902,worsened,0,tied,38.71696584101551
+sc-7708af667952e5974576,RC203,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-51636a080fcd481cf260,RC203,RC2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-9ad0fffe3fc5202d9cc7,RC203,RC2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d7041708853a2996358f,RC205,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-d7c48f36478e9df5f878,RC205,RC2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-92b80724d504b6de46b8,RC205,RC2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-4fb3efd6316c6ad21a9d,RC206,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-cef6497850435483fb83,RC206,RC2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-5c0fd4354b9720a35365,RC206,RC2,120.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-63ef9ce3f59e80e5be2a,RC207,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-47679f2805ab299353aa,RC207,RC2,60.0,Basic C,C-S3,0,tied,0.6148351928654847,improved,0,tied,24.500206308968245
+sc-634a017b45b53ab09d0d,RC207,RC2,120.0,Basic C,C-S3,1,improved,60.964837335852735,improved,0,tied,83.90718680386067
+sc-05c130050cfcc0b33b43,RC208,RC2,30.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-6b2f0f113e327d849986,RC208,RC2,60.0,Basic C,C-S3,0,tied,0.0,tied,0,tied,0.0
+sc-1fcaf2ce4daccec77ee8,RC208,RC2,120.0,Basic C,C-S3,1,improved,51.03430416065862,improved,0,tied,146.02056166873058

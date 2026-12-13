@@ -1,0 +1,631 @@
+[
+  {
+    "instance": "C101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 99,
+      "late_stops": 1,
+      "lateness_minutes": 0.40211095956124154,
+      "worst_lateness_minutes": 0.40211095956124154,
+      "unserved": 0,
+      "distance": 828.9368669428338,
+      "couriers": 10,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:6",
+    "station_id": 93,
+    "occurred_at": 587.4021109595612,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 9
+    },
+    "depot_return_at": 935.9431306220581,
+    "depot_due": 1236.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "C101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 99,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 1,
+      "distance": 828.9368669428338,
+      "couriers": 10,
+      "unserved_node_ids": [
+        97
+      ]
+    }
+  },
+  {
+    "instance": "C101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 907.2597820195397,
+      "couriers": 11,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "C101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 95,
+      "late_stops": 5,
+      "lateness_minutes": 142.55598931976306,
+      "worst_lateness_minutes": 35.819329709660224,
+      "unserved": 0,
+      "distance": 828.9368669428338,
+      "couriers": 10,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:9",
+    "station_id": 71,
+    "occurred_at": 417.4341649025257,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 9
+    },
+    "depot_return_at": 997.2974804145953,
+    "depot_due": 1236.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "C101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 99,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 1,
+      "distance": 826.7678188376792,
+      "couriers": 10,
+      "unserved_node_ids": [
+        70
+      ]
+    }
+  },
+  {
+    "instance": "C101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 939.4691377513889,
+      "couriers": 11,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "C101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 96,
+      "late_stops": 4,
+      "lateness_minutes": 375.22337440599495,
+      "worst_lateness_minutes": 98.80584360149874,
+      "unserved": 0,
+      "distance": 828.9368669428338,
+      "couriers": 10,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:5",
+    "station_id": 19,
+    "occurred_at": 402.80584360149874,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 8,
+      "traveling": 1
+    },
+    "depot_return_at": 935.8847091308182,
+    "depot_due": 1236.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "C101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 98,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 2,
+      "distance": 825.5391922098764,
+      "couriers": 10,
+      "unserved_node_ids": [
+        15,
+        16
+      ]
+    }
+  },
+  {
+    "instance": "C101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 899.043628077007,
+      "couriers": 11,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 97,
+      "late_stops": 3,
+      "lateness_minutes": 75.8494399957072,
+      "worst_lateness_minutes": 26.867962264113203,
+      "unserved": 0,
+      "distance": 1807.8373685553133,
+      "couriers": 20,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:19",
+    "station_id": 64,
+    "occurred_at": 83.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 9,
+      "traveling": 7,
+      "waiting": 3
+    },
+    "depot_return_at": 221.37139571819833,
+    "depot_due": 230.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "R101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 98,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 2,
+      "distance": 1782.9074653979283,
+      "couriers": 20,
+      "unserved_node_ids": [
+        90,
+        66
+      ]
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1867.7372506828463,
+      "couriers": 21,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 98,
+      "late_stops": 2,
+      "lateness_minutes": 73.75156940798578,
+      "worst_lateness_minutes": 40.06225774829855,
+      "unserved": 0,
+      "distance": 1807.8373685553133,
+      "couriers": 20,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:10",
+    "station_id": 75,
+    "occurred_at": 79.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 10,
+      "traveling": 6,
+      "waiting": 3
+    },
+    "depot_return_at": 216.49282016166998,
+    "depot_due": 230.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "R101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 98,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 2,
+      "distance": 1778.129436372543,
+      "couriers": 20,
+      "unserved_node_ids": [
+        41,
+        54
+      ]
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1856.4217381652381,
+      "couriers": 21,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 99,
+      "late_stops": 1,
+      "lateness_minutes": 115.05538513813741,
+      "worst_lateness_minutes": 115.05538513813741,
+      "unserved": 0,
+      "distance": 1807.8373685553133,
+      "couriers": 20,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:15",
+    "station_id": 60,
+    "occurred_at": 172.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "returned": 6,
+      "serving": 5,
+      "traveling": 7,
+      "waiting": 1
+    },
+    "depot_return_at": 320.0553851381374,
+    "depot_due": 230.0,
+    "depot_overtime_vehicles": 1,
+    "total_depot_overtime": 90.05538513813741
+  },
+  {
+    "instance": "R101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 99,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 1,
+      "distance": 1807.8097397944957,
+      "couriers": 20,
+      "unserved_node_ids": [
+        89
+      ]
+    }
+  },
+  {
+    "instance": "R101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1825.8097397944957,
+      "couriers": 21,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 97,
+      "late_stops": 3,
+      "lateness_minutes": 71.4381427335608,
+      "worst_lateness_minutes": 27.109472622270772,
+      "unserved": 0,
+      "distance": 1890.9430225241767,
+      "couriers": 16,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:4",
+    "station_id": 62,
+    "occurred_at": 62.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 7,
+      "traveling": 4,
+      "waiting": 4
+    },
+    "depot_return_at": 227.93567402987264,
+    "depot_due": 240.0,
+    "depot_overtime_vehicles": 0,
+    "total_depot_overtime": 0
+  },
+  {
+    "instance": "RC101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 98,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 2,
+      "distance": 1838.9636094904472,
+      "couriers": 16,
+      "unserved_node_ids": [
+        71,
+        50
+      ]
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 30.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1928.6979365630823,
+      "couriers": 17,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 94,
+      "late_stops": 6,
+      "lateness_minutes": 234.75265276979826,
+      "worst_lateness_minutes": 52.75196302026879,
+      "unserved": 0,
+      "distance": 1890.9430225241767,
+      "couriers": 16,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:3",
+    "station_id": 83,
+    "occurred_at": 45.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 4,
+      "traveling": 7,
+      "waiting": 4
+    },
+    "depot_return_at": 263.809059306185,
+    "depot_due": 240.0,
+    "depot_overtime_vehicles": 1,
+    "total_depot_overtime": 23.80905930618502
+  },
+  {
+    "instance": "RC101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 96,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 4,
+      "distance": 1870.8916581885615,
+      "couriers": 16,
+      "unserved_node_ids": [
+        64,
+        51,
+        85,
+        20
+      ]
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 60.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1922.7316769656377,
+      "couriers": 17,
+      "unserved_node_ids": []
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "as_is",
+    "source": "C replay + D reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 94,
+      "late_stops": 6,
+      "lateness_minutes": 585.2959460442912,
+      "worst_lateness_minutes": 105.56550469463346,
+      "unserved": 0,
+      "distance": 1890.9430225241767,
+      "couriers": 16,
+      "unserved_node_ids": []
+    },
+    "affected_vehicle_id": "b:13",
+    "station_id": 31,
+    "occurred_at": 71.0,
+    "phases_at_onset": {
+      "blocked": 1,
+      "serving": 9,
+      "traveling": 5,
+      "waiting": 1
+    },
+    "depot_return_at": 337.1044653433497,
+    "depot_due": 240.0,
+    "depot_overtime_vehicles": 1,
+    "total_depot_overtime": 97.10446534334972
+  },
+  {
+    "instance": "RC101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "shed",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 94,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 6,
+      "distance": 1855.1277210235476,
+      "couriers": 16,
+      "unserved_node_ids": [
+        29,
+        30,
+        26,
+        34,
+        32,
+        93
+      ]
+    }
+  },
+  {
+    "instance": "RC101",
+    "duration": 120.0,
+    "seed": 1,
+    "response": "resplit",
+    "source": "D unchanged pressure reference",
+    "status": "PASS",
+    "actual": {
+      "served_on_time": 100,
+      "late_stops": 0,
+      "lateness_minutes": 0.0,
+      "worst_lateness_minutes": 0.0,
+      "unserved": 0,
+      "distance": 1991.4337189114501,
+      "couriers": 17,
+      "unserved_node_ids": []
+    }
+  }
+]

@@ -1,0 +1,109 @@
+{
+  "plan_sha256": "29c0f3eb1490bd02cc636bf54095da2454bf24635e4dd0f9e57f70b3c720178b",
+  "score_seal_sha256": "2ec7defbee7b2e9e2153d0509812daa5f8eeaae58628065663a7fc0c4aca69cf",
+  "historical_budget_rows": 60,
+  "historical_pair_groups": 15,
+  "source_checkpoints": {
+    "frozen": {
+      "experiment_plan.json": "29c0f3eb1490bd02cc636bf54095da2454bf24635e4dd0f9e57f70b3c720178b",
+      "freeze.json": "6342d7001f94a2b1633af2a5cd124afd9c294dd4aeeab7478ecf89417d9d914b",
+      "models/enhanced.txt": "3f407d5c3e298e3cba4c1db4904b2374a5250483668c13c78056aa918ef3ad4d",
+      "models/lambdarank.txt": "df80ec3ff8d4171f9fa69d12152e77046db817565a5fa328c1ab89a3f8767ecc",
+      "models/order_weighted.txt": "1e6e9e0ae054b379b9da01e7c8bb1c0d1dd540295f5f76dcc2ffcf5b760e3ab9",
+      "models/original.txt": "35674030360117357dbf6875e41e80184ffa63ffc0e0589a4654fc9f03a137b1",
+      "selection.json": "dfbdde4f48d2cec4acfc75c37b1cbf245d579505602397826fee2576c41e35d1"
+    },
+    "test": {
+      "historical_test.json": "659052f778cb66fd5cf6d74efe1ab5d83628e31e65c8d13300e272e7d169d8c6",
+      "historical_test_all.csv": "3eb5ccd2ddfff1171777df3c79bebcc860c6f135d19f6d51438eb94276eafdd0",
+      "historical_test_archived_reference.csv": "e40b026275496b23b3612282da4218365e8852d2efbdc69d17166a63881646ff",
+      "historical_test_K10.csv": "73ad3bed1a7877aade82132c77987fc0ce1421ab54c3461f9bfbdaebb4c08431",
+      "historical_test_pair_weeks.csv": "8779a8938808d1d305046951cf73ab170dac83b3b9f87d834237effe32562cb1",
+      "historical_test_pairs.csv": "dd7dd344554ea87ea526deb69fec96bbe38002550e80caa8911c6fb94caacde9",
+      "historical_test_weekly.csv": "46f02bbec7e52a3b020f241bf5e8d915184e2ccc9b1c60b0d160fda1069f34a5"
+    },
+    "bench": {
+      "benchmark_input.parquet": "7ebdc0f788990d0a62183206ded817cd7617f4749e0bac18ef1d407931a68252",
+      "inference_benchmark.csv": "5c473f069dc67802126023c0552bfe58c30656ea40386a22b778330030025e36",
+      "inference_benchmark.json": "28d632bb48f48b342c4ddcc75dfcd20f6e236c0a4de626620735fed85589fe73"
+    },
+    "gate": {
+      "outcomes.json": "38276510b3c0f299fae676de07536d64bef937b27b61b42ebd36a75bdb4bfb46"
+    },
+    "score_seal": {
+      "score_seal.json": "2ec7defbee7b2e9e2153d0509812daa5f8eeaae58628065663a7fc0c4aca69cf"
+    },
+    "historical_figures": {
+      "environment.json": "a815ba2ff91d08a359730fd87e62db3a6a297e3304e6a3ef83077634bb1b8360",
+      "historical_budget_sensitivity.png": "45f9d85ea6145283befc2eb35434a9f2027a21dc4b9797f977ff295f220da29a",
+      "historical_coverage.png": "88e3bf31671772714c2d3dc04e26136fc7348e685bfd79c531a5de3bce777b5d",
+      "historical_paired_intervals.png": "a239851eecb53e6911dd97b53f7ff4fc85279170659c291812fc8dbcf6be890f",
+      "historical_tradeoffs.png": "dac57cfe2905c24f55065ac8dd61d22b8808be8526394dc30dc00e8901913725",
+      "inference_and_model_size.png": "969b72fb8fb06c8592d6df8bf054adb96a4f75fc8b441a2aa2053336c0e83dc3",
+      "training_weight_distribution.png": "56288d4210cde31056b9ab28853a7b442d75ccdaac83182b9fdc1106d368ace0",
+      "validation_methods.png": "aea61d699d219a68bf909bfb3cfc17683e8128d2a34789d1b9f349c955f6fa7d",
+      "validation_slot_10.png": "bfa6c41aced9d6d964ea0c91d3e6d578f777af758c899d76a155fc5a4dc46b2b"
+    },
+    "validation": {
+      "historical_refits.json": "818f055713fd7c5074a32cb77803c02e1088ddba12cc26e952ab499094692138",
+      "model_comparisons.csv": "14a90f6299f2229b2df378a2d3cb52842bade76f63e1a65771f0aa4e1dbd9379",
+      "results.md": "394c1e4dff60b4143d99d07de895eecbdee05997a745d86420ce8a539bfba813",
+      "selection.json": "dfbdde4f48d2cec4acfc75c37b1cbf245d579505602397826fee2576c41e35d1",
+      "training_summary.json": "f38fbfbf7944d122c3225d9efbf63f4040a1c16faa0d7244f71d5a484889a89a",
+      "validation_aggregate.csv": "1693867973455130c768f59cde10dab8b5a4faa33f4c558fbc0af2eda604a7c4",
+      "validation_by_seed.csv": "7f0b5339c697f54cd19a185c82381e31a63f3605b745ef0026c7cca253c53be5",
+      "validation_by_seed.json": "fdc2a12a4932545631d374dc7b1fbc0c335c2e3e7a3cff41d5e99fa7dd6c0069",
+      "window_audits.json": "dfca7e8c471645cb198db19ae5ce42f3e13cfe9b7cb161be2e7f2a5699ce3418"
+    },
+    "validation_figures": {
+      "coverage_and_early_delta.png": "ebebb34b269736c78671c5bba2661a2d4c67f6a2d4ce9ce6d1784ee22e832513",
+      "coverage_by_severity.png": "3f91be8a1a684787f83d80e48786efdf4bb6abc95139cb6aeea3420e4a349b42",
+      "environment.json": "a815ba2ff91d08a359730fd87e62db3a6a297e3304e6a3ef83077634bb1b8360",
+      "paired_bootstrap_intervals.png": "e70f766e67c737b1c7ddab3221fa1bc085bc4d451348e36fa265f312aad1f3e4",
+      "weekly_coverage_delta.png": "8ea281b0f88618ee129e542919c3a1f4adab82071a8e5ab7ce370678160c4cb1"
+    },
+    "stress": {
+      "business_k10.csv": "bc57159b4574c340ecaaf0a719af5b95c15f0fc2918590c9a67e9654dce2998e",
+      "business_k5_10_20.csv": "a76b008e3012f29f8e7317b687ea3590dfc4ecd490edc305cee1d484179b21e0",
+      "clean_drop_by_seed.csv": "de28832a52dc5764fe5c6b05835630de1e3fbc48ad40cdd6ed8ae37f3e964bea",
+      "clean_drop_mean_range.csv": "49ab0ba4305e11cdbf3aeb6a91c1c152a5cbce03adfaff087c4d2813d5cb1f8d",
+      "complete_stress.csv": "4430f08219e5cccd87a64e61b92888a1c0c10550314f28058fa81d540cc43df4",
+      "lambdarank_vs_enhanced_by_seed.csv": "f238ba69877c0faef4ce3800de52305feb20e86af4e87a6fd14037ad0b138dbf",
+      "results.md": "39383e6d71728a3e3ac83ac48c2fb4f3bba7538e0f39eb6d67370d859732a6cb",
+      "seed_overview.csv": "9c8b6e15e51e1c698775a7b67eade60c9961694ed92285cb08e769a6bddf758e",
+      "stress_mean_range.csv": "a76b008e3012f29f8e7317b687ea3590dfc4ecd490edc305cee1d484179b21e0",
+      "summary.json": "a403a831c1d28447d42507482a71684500569951fb1d712e6d4b5696af14eac0",
+      "tradeoff_views.csv": "9dde8afbfbd5e69bb4013b68b4e3c4f137777ace499f6ba31cefb79a806eeaa6",
+      "weighted_vs_enhanced_by_seed.csv": "2e4ac84e6150a9eece6795bbbfcb46694fea65540ecefe6fa18241bec08ffc4a",
+      "weighted_vs_enhanced_mean_range.csv": "c1c8c6e1ffb3df0be0f570153a08c053b0c0b37d732b2ce13e87b1edfb1e4736",
+      "worst_scenario_by_model.csv": "539372bfde38e6763067d857fe19cbd498017dbfd9faa486d5d531ceadd7ac9e",
+      "worst_week_by_model.csv": "7984cdceea563ce7e62301e16c3fb91d5e85aca70f5b576d46b9af0100aa7347"
+    },
+    "paired_validation": {
+      "paired_by_view.csv": "3bdd266fca87d834bfa81b1525347e8c5a577dee891a1b440374fb2f350347f4",
+      "paired_summary.json": "538ff7752f977a460cdae53b43248347d52747a37cb7f4025241dcc1c8a9f95c",
+      "paired_weeks.csv": "1d1c2053859d07aeff5584f67732f924e84e8a83f88e337459e3ab40d2876963"
+    },
+    "boundary": {
+      "boundary_aggregate.csv": "6778e3bf9437a593c897a207b49c6f5c13ffcfc2da885ab3ccb2549355b4e163",
+      "boundary_by_seed.csv": "c97fc53ee849b5d0bdf808d7663d4b0120dfd172c31e15068d95fb2deb1acc02",
+      "boundary_pair_aggregate.csv": "3ba3143f0272f59e36226e8374ff092c30b781cb84b6d6c03c2c979c34af2d78",
+      "boundary_pair_by_seed.csv": "655caaf3721f079db85f87bf0f31eb86d9a30769963ef66e28ae4fb57cfeec70",
+      "boundary_summary.json": "21d1060f90963bdc4802dbf67eb38c03af669a7db14e6d049e7f3eed0f7dda6f"
+    },
+    "cases": {
+      "all_switched_alert_events.csv": "7f97c76463f1ed380a0bfb42478fff87bb4ef14b5a0793a58eed19936028b566",
+      "all_switched_orders.csv": "b9edb5a2e7e9ff7483400723ad6d18e414576a75bdfb91743a94a2982f2f19fc",
+      "cases.json": "a849dffa4c0834ceaeb4ff79eceeb92afab6d030927366323764827c369c8f78",
+      "late_order_features.csv": "27276407b37d83225cdb92c8e8b1d8cac959ee3c1e5b549008ce77f09b6a3ef0",
+      "mechanism_by_region.csv": "af68fc02b233c82223521bfebb6fde0c52945d94f73f4f804368dea5cf8e8ad3",
+      "mechanism_summary.csv": "313f1581a36c77c531452c8b705475cc3b51de5bdc697a1aa37b382535064774",
+      "slot_10_cases.csv": "bc00b691e975efd5187608bad911ac4224dc02133c0f696f5466414aa3357066",
+      "slot_10_neighbors.csv": "f78d06bc5b7408821832961104800bf27d575cd5e6970aab82806d04d8d74a34",
+      "training_exposure.csv": "c145f6fe313b6345a00328594d7b9e2ca053b229b5c56cb2c6763b4f94a23c1e"
+    }
+  },
+  "source_scripts_parsed": 30,
+  "figure_count": 12,
+  "readme_sha256": "c30c25cb72927cb44e196584c7eb3f2ed5b5637e2eb585126da0a70eea762e1e"
+}

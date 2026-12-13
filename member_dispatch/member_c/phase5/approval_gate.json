@@ -1,0 +1,28 @@
+{
+  "recorded_phase": "5A",
+  "status": "awaiting_explicit_user_confirmation",
+  "held_out_policy_runs": 0,
+  "approved_strategies": [],
+  "first_phase5b_requires": {
+    "approved_common_protocol": true,
+    "explicit_strategy_set": true,
+    "recipient_unlocked_suffix_reorder_for_c_h2": true
+  },
+  "pending": {
+    "a_dynamic_scoring": null,
+    "b_fleet_history_capacity": null,
+    "d_event_perception": null,
+    "group_recipient_unlocked_suffix_reorder": null,
+    "decision_latency_limit": null
+  },
+  "options": [
+    [
+      "Basic C"
+    ],
+    [
+      "Basic C",
+      "C-H2"
+    ]
+  ],
+  "latency_without_confirmed_limit": "report measured P50/P95/P99/Max without claiming production compliance"
+}

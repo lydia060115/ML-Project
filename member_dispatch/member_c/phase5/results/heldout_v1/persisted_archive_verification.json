@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "pure_archive_reconstructed_trajectories": 842,
+  "physical_strategy_order_slots_rechecked": 82800,
+  "paired_design_metric_rows_rechecked": 1008,
+  "paired_fields_checked": "All route-derived and rescue-set indicators, including signed distance and overtime",
+  "phase5a_index_files_matched": 25
+}

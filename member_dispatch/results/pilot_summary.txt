@@ -1,0 +1,20 @@
+﻿Solomon VRPTW pilot: first 25 customers of C101, R101 and RC101.
+All requests known at time zero; capacity and service-start time windows are hard constraints.
+Primary objective: complete feasible service, then fewer vehicles, then shorter distance.
+Time and distance use benchmark units. OR-Tools has 10 seconds per instance.
+Independent floating-point route checker passed for all nine returned solutions.
+These are initial static routing baselines, not an experiment on real courier reassignment.
+No comparison to published 100-customer best-known scores is made for these 25-customer subsets.
+
+C101
+  nearest_feasible: served=25/25, vehicles=6, distance=370.23, seconds=0.001
+  cheapest_insertion: served=25/25, vehicles=3, distance=259.15, seconds=0.007
+  ortools: served=25/25, vehicles=3, distance=191.81, seconds=15.648
+R101
+  nearest_feasible: served=25/25, vehicles=14, distance=947.15, seconds=0.001
+  cheapest_insertion: served=25/25, vehicles=8, distance=764.78, seconds=0.005
+  ortools: served=25/25, vehicles=8, distance=618.33, seconds=10.002
+RC101
+  nearest_feasible: served=25/25, vehicles=9, distance=859.18, seconds=0.001
+  cheapest_insertion: served=25/25, vehicles=5, distance=580.34, seconds=0.006
+  ortools: served=25/25, vehicles=4, distance=462.16, seconds=10.004

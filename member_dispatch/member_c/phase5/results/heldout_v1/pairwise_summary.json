@@ -1,0 +1,166 @@
+[
+  {
+    "experiment": "A",
+    "from": "Delayed Baseline",
+    "to": "Basic C",
+    "records": 168,
+    "net_on_time": 150,
+    "rescue_count_delta": 150,
+    "tardiness_saved": 6784.6061297563165,
+    "depot_overtime_saved": 1564.2014668535578,
+    "distance_change": 3568.9746017987054,
+    "baseline_failure_count": 366,
+    "marginal_distance_per_net_rescue": 23.79316401199137,
+    "outcomes": {
+      "on_time": {
+        "tied": 95,
+        "improved": 73
+      },
+      "tardiness": {
+        "tied": 94,
+        "improved": 74
+      },
+      "depot": {
+        "tied": 118,
+        "improved": 50
+      }
+    }
+  },
+  {
+    "experiment": "A",
+    "from": "Delayed Baseline",
+    "to": "C-H2",
+    "records": 168,
+    "net_on_time": 159,
+    "rescue_count_delta": 159,
+    "tardiness_saved": 7261.47314962385,
+    "depot_overtime_saved": 1693.0517745975633,
+    "distance_change": 3984.598611107277,
+    "baseline_failure_count": 366,
+    "marginal_distance_per_net_rescue": 25.060368623316208,
+    "outcomes": {
+      "on_time": {
+        "tied": 90,
+        "improved": 78
+      },
+      "tardiness": {
+        "tied": 89,
+        "improved": 79
+      },
+      "depot": {
+        "tied": 114,
+        "improved": 54
+      }
+    }
+  },
+  {
+    "experiment": "A",
+    "from": "Basic C",
+    "to": "C-H2",
+    "records": 168,
+    "net_on_time": 9,
+    "rescue_count_delta": 9,
+    "tardiness_saved": 476.86701986753314,
+    "depot_overtime_saved": 128.85030774400565,
+    "distance_change": 415.62400930857154,
+    "baseline_failure_count": 366,
+    "marginal_distance_per_net_rescue": 46.18044547873017,
+    "outcomes": {
+      "on_time": {
+        "tied": 160,
+        "improved": 8
+      },
+      "tardiness": {
+        "tied": 160,
+        "improved": 8
+      },
+      "depot": {
+        "tied": 162,
+        "improved": 5,
+        "worsened": 1
+      }
+    }
+  },
+  {
+    "experiment": "B",
+    "from": "Delayed Baseline",
+    "to": "Basic C",
+    "records": 168,
+    "net_on_time": 173,
+    "rescue_count_delta": 173,
+    "tardiness_saved": 8274.69804401085,
+    "depot_overtime_saved": 1812.879879414835,
+    "distance_change": 3525.604515426689,
+    "baseline_failure_count": 416,
+    "marginal_distance_per_net_rescue": 20.379216852177393,
+    "outcomes": {
+      "on_time": {
+        "improved": 73,
+        "tied": 95
+      },
+      "tardiness": {
+        "improved": 75,
+        "tied": 93
+      },
+      "depot": {
+        "improved": 54,
+        "tied": 114
+      }
+    }
+  },
+  {
+    "experiment": "B",
+    "from": "Delayed Baseline",
+    "to": "C-H2",
+    "records": 168,
+    "net_on_time": 188,
+    "rescue_count_delta": 188,
+    "tardiness_saved": 9127.335519206004,
+    "depot_overtime_saved": 2022.773405468401,
+    "distance_change": 4188.619389729367,
+    "baseline_failure_count": 416,
+    "marginal_distance_per_net_rescue": 22.279890370900887,
+    "outcomes": {
+      "on_time": {
+        "improved": 82,
+        "tied": 86
+      },
+      "tardiness": {
+        "improved": 83,
+        "tied": 85
+      },
+      "depot": {
+        "improved": 60,
+        "tied": 108
+      }
+    }
+  },
+  {
+    "experiment": "B",
+    "from": "Basic C",
+    "to": "C-H2",
+    "records": 168,
+    "net_on_time": 15,
+    "rescue_count_delta": 15,
+    "tardiness_saved": 852.6374751951543,
+    "depot_overtime_saved": 209.89352605356606,
+    "distance_change": 663.014874302678,
+    "baseline_failure_count": 416,
+    "marginal_distance_per_net_rescue": 44.200991620178534,
+    "outcomes": {
+      "on_time": {
+        "tied": 153,
+        "improved": 15
+      },
+      "tardiness": {
+        "tied": 152,
+        "improved": 16
+      },
+      "depot": {
+        "tied": 158,
+        "improved": 8,
+        "worsened": 2
+      }
+    }
+  }
+]

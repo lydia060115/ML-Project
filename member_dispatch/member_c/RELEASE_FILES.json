@@ -1,0 +1,1279 @@
+{
+  "scope": "Paths relative to member_dispatch/member_c. Ledger and its Markdown index are the two release metadata files outside the per-file hash list.",
+  "payload_files": 249,
+  "payload_bytes": 114330740,
+  "files": {
+    ".gitattributes": {
+      "bytes": 89,
+      "sha256": "dd7d72fc6efa19e84e1c552e2f749640ce1e4c7b95632453228bdacdb4fe4033",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "analysis.py": {
+      "bytes": 5589,
+      "sha256": "b0dd6dab3952971bab858ae5b0a77498d03b8d69a68e3fd8a1763ca1c7a418fd",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "dependency_lock.json": {
+      "bytes": 20054,
+      "sha256": "7be5c2973b784536c46884d338106a3ff80f4c7d760e56ef8ccae35300a4ce39",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "DISPATCH_INTERFACE.md": {
+      "bytes": 6095,
+      "sha256": "2a9210f2bbb777bebba13cc97af40a2526b40d70dbb5e91b44cd25d50d6e5f28",
+      "purpose": "阶段或交付文档"
+    },
+    "inputs.py": {
+      "bytes": 7236,
+      "sha256": "4e7c5ddd2c25644c42575c69ff3eed876ab28a2b2fc932c7be9328e164f220c8",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "manifests/instance_split.json": {
+      "bytes": 5776,
+      "sha256": "c1baa3b98d373a7a3889740f2d9e5b2f5d32528eb036c10481ef15bd827fb2db",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "manifests/scenarios.json": {
+      "bytes": 142329,
+      "sha256": "e36fbd3882eaeb09304cb37cbce00095b1e8757ed439df657fdf802f00e1396b",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "MEMBER_C_FINAL_SUMMARY.md": {
+      "bytes": 4060,
+      "sha256": "f49c07cd1006b9b0c16ea002ed75475102d45b22e2f3ae92c11c154b1d01990d",
+      "purpose": "阶段或交付文档"
+    },
+    "PHASE0_DISPATCH_AUDIT.md": {
+      "bytes": 44688,
+      "sha256": "77f9a82cf429506add10d2d7b4eabc118e2e3a63dd7f7102a9b2e16324203715",
+      "purpose": "阶段或交付文档"
+    },
+    "PHASE1_DISPATCH_REPORT.md": {
+      "bytes": 19177,
+      "sha256": "baa457fc7d583f621e5ded784fdc02e5a82751dec64a6b1849072e146afc477f",
+      "purpose": "阶段或交付文档"
+    },
+    "phase2/eta.py": {
+      "bytes": 2249,
+      "sha256": "c4f45e23688f7fe2b5a8c34ce90929fa156ac43a8e4bd8744a0f135327f69ad6",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase2/evaluation.py": {
+      "bytes": 11585,
+      "sha256": "2884848ff1ac3bab4724657fbf66043d5d1976338bdd1056926296da5e8e5104",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase2/online.py": {
+      "bytes": 9815,
+      "sha256": "9896dfb978cfbe81e4257816db530eabe3fb02e9726bb6dfebe846b2f69f280a",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase2/PHASE2_BASIC_C_REPORT.md": {
+      "bytes": 16299,
+      "sha256": "debfb64ce23758d1919daf6e7eda2c5528d91009b9878ab56cf8c59b7107603d",
+      "purpose": "阶段或交付文档"
+    },
+    "phase2/policy.py": {
+      "bytes": 3649,
+      "sha256": "bc1b2701e859b14b85ca15df254217808d6c9b1ef3213a44e47e07d0f7f559ea",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase2/results/basic_v1/decision_runtime_seconds.json": {
+      "bytes": 30990,
+      "sha256": "e28b397baa63f5a3ba17b29827848dbee1a513cc295466ac55ece431125a16ba",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/decisions_and_candidates.jsonl": {
+      "bytes": 43927359,
+      "sha256": "2a59a2cc2c67381fdafeb2206e6c1974682f49ae643bcaa0d05071f845f7b503",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/development_traces.jsonl": {
+      "bytes": 4681736,
+      "sha256": "d419f0bbe7e20d8951a7c5f7344719c090d4b67475c6d2690ee60cb21389b19b",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/diagnostics_by_order.jsonl": {
+      "bytes": 420308,
+      "sha256": "3bc7d0e3d9517a901ba0da90161608d42bbcf89642bbe30f4199c67a6e7ef069",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/diagnostics_summary.json": {
+      "bytes": 1189,
+      "sha256": "d4b9d96a066b08c2aac3be9129799622ce573cdd91ce9a62940d7b7514559c21",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/01_on_time_comparison.png": {
+      "bytes": 65771,
+      "sha256": "ef83f1d7b64262e4ad55696f703bdba13afc2d1334c0a8c7138e03139bc0560d",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/02_actual_rescue_rates.png": {
+      "bytes": 39728,
+      "sha256": "d3e8ab8455b56e4e33366bf90edf2f2e4dea3c9784798cb04fb3e8fed7b58670",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/03_tardiness_comparison.png": {
+      "bytes": 46024,
+      "sha256": "788ae55825cae3a6a2c457c9a57546183f466b316dc455cd0a041c531a2ce3ba",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/04_distance_vs_rescue.png": {
+      "bytes": 62035,
+      "sha256": "f11838225e75f6fdad1c82cb1d1597d6693e0f0063c5a9ee1676a92bcd0a5145",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/05_rejection_diagnostics.png": {
+      "bytes": 49499,
+      "sha256": "61a409ffbe85d043b0427be59284afc49ea4d12e5c675f044f67f70089dc0705",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/06_family_gain_heatmap.png": {
+      "bytes": 55892,
+      "sha256": "0dc2776238db251d6520bba451038d4854773861b4ce5adcca0c644ef5a9d301",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/figures/07_route_comparison.png": {
+      "bytes": 159605,
+      "sha256": "c0b76eb35eea7692a6c3c399562e6fe5ed2bb621216fc114a89e57b8a4139080",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/frozen_risk_cohorts.jsonl": {
+      "bytes": 335100,
+      "sha256": "1659d0f8ec4caa8678dd6f5be3bad81180092cc5076456037c5a2ac47f8f5ee4",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/paired_metrics.csv": {
+      "bytes": 41448,
+      "sha256": "22c9667e7dcf7ded5bdc486dc2688206d1cb91a53b8ab475c679590de13e2e64",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/phase1_regression.json": {
+      "bytes": 343,
+      "sha256": "4caa84f254fe1f5f1100fd25f02173f4446ec31795d6248b719dba8d20b7445c",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/phase1_unit_tests.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/phase2_unit_tests.json": {
+      "bytes": 8266,
+      "sha256": "01885d28ffca1fc17f0a926df412b566256095597f54eeef16ccbbe6e064b3a1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/protection_verification.json": {
+      "bytes": 281,
+      "sha256": "a873d5be91837565454b088f40c32a7682400f1dfb89823215e5b2b678a22b78",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/provenance.json": {
+      "bytes": 1793,
+      "sha256": "b39ff01809b0d917e9d12a6ec802d85dffb5fbfb3a086fdbe5101fa365968443",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/repeatability.json": {
+      "bytes": 12525,
+      "sha256": "b2a5b1320114dd9b938f0e2d345aa385d3b8a5007a9e11fa0000a93268562a27",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/repeated_run_comparison.json": {
+      "bytes": 391,
+      "sha256": "de6d1ebb11f839cf2022274a4ce7f38bb74d12d7279c8a3ba94ceecad84beff4",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/representative_cases.json": {
+      "bytes": 259541,
+      "sha256": "7954200333e1a8d61fb22c9d2d6056cb3b882de51e6503950a80b6db6d41b7dc",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/summary.csv": {
+      "bytes": 12770,
+      "sha256": "03e6ae60714ef6f0011bd5b3c97e28741e1d97e994e8ee824864f3746b26b2c7",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/summary.json": {
+      "bytes": 51958,
+      "sha256": "96affe982f5d352327ae2ba4e70d60424b68ad889c7fc341032936536cff7e2d",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/transfers.jsonl": {
+      "bytes": 253981,
+      "sha256": "63cfb43fe0f3dfb9efe513c75ea1bd4e655789c4a4899d5a4e6d73445b6081fb",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/results/basic_v1/visualization_provenance.json": {
+      "bytes": 165,
+      "sha256": "5146747e714cae77c4cb83b8b3c26346edb5af873f6750e5b01a89b7094a8027",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase2/run_phase2.py": {
+      "bytes": 9585,
+      "sha256": "be359e28271a2121b7f9bdb866b16a1590c87b63758a5218548ead39094742ab",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase2/test_phase2.py": {
+      "bytes": 11175,
+      "sha256": "935f16ff2d2627cb9156236eb075f21e680882a7e0df9a398ea9ce216e5f8054",
+      "purpose": "测试与回归证据"
+    },
+    "phase2/visualize_phase2.py": {
+      "bytes": 12574,
+      "sha256": "82629341ef15fd2855f4186f59584d744ad2e0bc8da05a2a53b8b85a37924fc9",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/config.json": {
+      "bytes": 749,
+      "sha256": "c7070f3dcba9979c9613e6f6e1e99d5e46b31f85217ff773e1eb40d88a48c1e0",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/counterfactual.py": {
+      "bytes": 7921,
+      "sha256": "2b7e0db9c2cb076be5148b920256d10f2e088efa0ff704353e219f618157a10d",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/COUNTERFACTUAL_DIAGNOSIS.md": {
+      "bytes": 2380,
+      "sha256": "617ec42959df65428842e12dd2a8a927538c59abfc6502ef590daa12c2c4497f",
+      "purpose": "阶段或交付文档"
+    },
+    "phase3/enhanced.py": {
+      "bytes": 10428,
+      "sha256": "b64e4890df72dbf8a558911f4b0495c8a7caf10423175941532ccac3016c5d9d",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/joint.py": {
+      "bytes": 5846,
+      "sha256": "be494a5ee7184fa3655159eecc39a98451d18b08e3d1bba794c334bbecfd7dbd",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/output_sha256.json": {
+      "bytes": 7251,
+      "sha256": "4402e3bf9e62b3292c250a0c7db6fe1ca2dbb9ec17217572b1a0d29bc0fbfa55",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/PHASE3_ENHANCED_C_REPORT.md": {
+      "bytes": 15647,
+      "sha256": "541e8906304bda686b8abe90277f4812492a89c41621b512f00bdf43653e39db",
+      "purpose": "阶段或交付文档"
+    },
+    "phase3/results/counterfactual_v1/branches.jsonl.gz": {
+      "bytes": 1881856,
+      "sha256": "68050e42b3b2e1a3d99bc5dc31ac39f2e9abf0cfe6a63077de2d30c5f9eb8f30",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/counterfactual_v1/summary.json": {
+      "bytes": 7085,
+      "sha256": "07dc0d8fe2583a8e3c9b25aec689bd202343f3701b13c9a063c3c2cdd80dbf44",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/baseline_ontime_transfer_counterfactuals.jsonl": {
+      "bytes": 4535,
+      "sha256": "080444442d90f00fae4e12b0d4356e59858d29e99013fc748bb9ef1c2b1ab2c3",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/basic_c_regression.json": {
+      "bytes": 69,
+      "sha256": "e814c540763f1d56c4150faf3ad59d009bd3bea11af699bc87089ab90dd95249",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/decision_runtime_seconds.json": {
+      "bytes": 172906,
+      "sha256": "33c6fc22fffcb60e09182936c5a928ae12285227f865ce3d8ff0abdb0898a7e4",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/dynamic_traces.jsonl.gz": {
+      "bytes": 3826619,
+      "sha256": "dd43cca6b9cf85ae53a44786279e11f70ea767606319a0385494a6a490c53d25",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/01_rescue_rates.png": {
+      "bytes": 37507,
+      "sha256": "027a102ff582fbe564532ac41f6591ecd8c478bc22cca8de61b97147048616b5",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/02_time_losses.png": {
+      "bytes": 59686,
+      "sha256": "9aee2a14f09a9047b9387a9edef3ad799fa3d44cd654f2a8b9bab7b639b817f0",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/03_cost_per_rescue.png": {
+      "bytes": 33297,
+      "sha256": "5a5c46f5150d3987f952bc0184938bae8f67750ae590cfb6bbc55122842b2c2c",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/04_runtime.png": {
+      "bytes": 46338,
+      "sha256": "8d97c12356144faaaf19aab18ebf924be446529605c6492accf89e610140a482",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/05_candidate_diagnostics.png": {
+      "bytes": 69403,
+      "sha256": "b4b0dc00c8b9bbbccf484b10a5601dc96670630f1ed019b8d0b2e4455cc1a26c",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/06_family_level_gain.png": {
+      "bytes": 86395,
+      "sha256": "c8c5dacb8b5985cf11dbe63eb2cd8a268079b3f3f65316eb3b8d200f685912f2",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/07_pareto.png": {
+      "bytes": 75870,
+      "sha256": "9c8b13c97149d29e21d91f08685f208019730101b8ea8af818f2363d24069b14",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/figures/08_local_reordering.png": {
+      "bytes": 96552,
+      "sha256": "c7c35332d6e35add4dc682ba418fac9f53ee2b7777ba4a77c0735e8060736f7f",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/independent_repeat.json": {
+      "bytes": 287,
+      "sha256": "ec5a91a6b82dad540313e0f2510f0d57bfecfe86547603946b72c38dc2cc65b5",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/mechanism_verification.json": {
+      "bytes": 3313,
+      "sha256": "b05590cbb2f1e9367bdd050b66265613efbb790744ed0e827dfa8024bc48f93b",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/mechanisms.json": {
+      "bytes": 2236,
+      "sha256": "3de6da399baf0c382db1f21cb3b6a391a426ade73ef6320f4f8107cb5dd48ce2",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/paired_metrics.csv": {
+      "bytes": 248071,
+      "sha256": "b4ce1560e9757b0b2ac3d3d9f78eba361f6d36b048d296598fed90967d1f50fa",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/pairwise_contrasts.csv": {
+      "bytes": 71457,
+      "sha256": "8dcc8713a90a440ff1530a11d433b24f38ca5babce3724d1caf0618b4b69ffa1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/pairwise_summary.json": {
+      "bytes": 3461,
+      "sha256": "6a5523eb88d56eac896455cfd3760e737c42c3b27d2330df900616a8552a1f08",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/phase1_regression.json": {
+      "bytes": 343,
+      "sha256": "4caa84f254fe1f5f1100fd25f02173f4446ec31795d6248b719dba8d20b7445c",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/phase2_zero_rescue_cost_cases.csv": {
+      "bytes": 2970,
+      "sha256": "df96c05cc5ac5fef2ffdf27223416b1ebc3d634d3aa07271fb65d4767bafee59",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/protection_verification.json": {
+      "bytes": 189,
+      "sha256": "3175652a7646dd32e317b616ef214835ae3d555bdb2c75ac3f0d67f5d6ff50b6",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/provenance.json": {
+      "bytes": 2308,
+      "sha256": "18dd3cb896272430bbf2050922269a26b68ea25ba513fa631a5ebdfd4f71715f",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/representative_cases.json": {
+      "bytes": 921129,
+      "sha256": "5ddcbec5fa745b10089a03eb075c3dfc7d5ac0186fcf2f46eb200fdff59bd90d",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/rescue_sets_by_scenario.jsonl": {
+      "bytes": 2579386,
+      "sha256": "f4125c70a1f01aee1e1135898307fb7e2278cc4860999ce67957dc05b2798a5e",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/strategy_fingerprints.json": {
+      "bytes": 51663,
+      "sha256": "e423dd0944d2367549941542d795b78896121501f601e4d1d6ee572f9cffdc2e",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/summary.csv": {
+      "bytes": 70903,
+      "sha256": "5727dd8dcc5b8613af20170038506cc449a3c32bd1af6fc0804d16c2b7787440",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/summary.json": {
+      "bytes": 338885,
+      "sha256": "e2811c4b8a00e4f346d62ca71a11959e63ccbc4a968e5e777c149285f45e1283",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/test_phase1.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/test_phase2.json": {
+      "bytes": 8266,
+      "sha256": "01885d28ffca1fc17f0a926df412b566256095597f54eeef16ccbbe6e064b3a1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/test_phase3.json": {
+      "bytes": 6660,
+      "sha256": "78a59db6cac458d04f7072d7956a3a3ffed805ad6997b8cb03ca329aec64ceb6",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/transfers.jsonl": {
+      "bytes": 1096724,
+      "sha256": "efba8f485c282b253c3f948895c45b5b3984f33cb321156290b3f8bd97b6cfe6",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/results/enhanced_v1/visualization_provenance.json": {
+      "bytes": 182,
+      "sha256": "6297c98289961805fbf3e70e27244c92231c70a201b6b4a15b43fd370ff40f63",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase3/run_phase3.py": {
+      "bytes": 19133,
+      "sha256": "ffb0b81488d5d978f6620050a9eaaa24be9c9e1c2377c1d9db84d8b74275eb12",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase3/test_phase3.py": {
+      "bytes": 8998,
+      "sha256": "9f75437577a6ad7475eaa4f52b2dbf19556ec1ac8a5d6de0cec665dfeb43add8",
+      "purpose": "测试与回归证据"
+    },
+    "phase3/visualize_phase3.py": {
+      "bytes": 16607,
+      "sha256": "f33e9bef29a3b167ebabdae6a9f41f9b4db7a9621720f60267c2977c04972a50",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/analyse_phase4.py": {
+      "bytes": 12817,
+      "sha256": "2f53c0dc66023415d6957aca3998af373ab5e06a87d28b7904554323187de72c",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/config.json": {
+      "bytes": 971,
+      "sha256": "9702ee49a52fb61222fa6725112610267703dfa448f1fdc7ad1b1203ef46d709",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/hybrid.py": {
+      "bytes": 7898,
+      "sha256": "fe046353cadba31d573b539179e6179e2ff0b434f1f65c399c4b30f5299afcec",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/output_sha256.json": {
+      "bytes": 7851,
+      "sha256": "724b5e995f52e81592412ac6acc5dbca86806dba386fd8fee51de57fbce27447",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/paths.py": {
+      "bytes": 179,
+      "sha256": "ba6696ed12541901d5c6cd335989a8cdc2a18cb30b07bfe12af7c496e66cfbf1",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/PHASE4_REFINEMENT_REPORT.md": {
+      "bytes": 17765,
+      "sha256": "098ec68fec0e76c81b3f906d67ceb5f0d6892d7bcc208e4fe40dc7a190f594ff",
+      "purpose": "阶段或交付文档"
+    },
+    "phase4/PHASE5_PREREGISTRATION_DRAFT.md": {
+      "bytes": 4020,
+      "sha256": "5fed1a183fea3df09f4cc9c3cdcb17713918a35e05822fbed9b91223c5c53cb6",
+      "purpose": "阶段或交付文档"
+    },
+    "phase4/results/refinement_v1/adaptive_budget_audit.jsonl": {
+      "bytes": 20926,
+      "sha256": "b8b4f39affac0e957f1845176779ffbf69dbae6510b9cd84c3e8ea6f263cab68",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/analysis_provenance.json": {
+      "bytes": 186,
+      "sha256": "2a784291628e65c31f56a69d459701308e4d2df1a8f0dac9a5043a85b2dac19f",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/backward_compatibility.json": {
+      "bytes": 199,
+      "sha256": "94174e313fe633295b52030849f3533815531ee537b3400db3821ce741accedc",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/bootstrap.json": {
+      "bytes": 5775,
+      "sha256": "05b1e7ede4e61e4af4f93f0d21d03b346d55b5250ab2fe633a93fe200f8f98db",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/decision_runtime_seconds.json": {
+      "bytes": 271111,
+      "sha256": "13cb1ca7a3780f01f55f34442047d159dad2b2d18153736a62ab8e91e751ce4a",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/decisions_and_searches.jsonl.gz": {
+      "bytes": 478047,
+      "sha256": "f5025275ff46440718fde2956abd6923262a6aa84bb8e91bce625de79cf311ed",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/development_traces.jsonl.gz": {
+      "bytes": 5747935,
+      "sha256": "41cdb5fd748eb0ff44c5609d8b27e14294bf265271a27998c5a82bf064287d45",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/factorial_interaction.json": {
+      "bytes": 216,
+      "sha256": "d53848a18da885a55cacaa86311152150cc7f1bec04e17fdcd3163dcc515bedf",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/figures/01_service_ablation.png": {
+      "bytes": 63957,
+      "sha256": "a7f843d85c14d8ebbf77cfb8f0087c39798ca5e9d5104f30ea2f5b017fe401ac",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/figures/02_search_workload.png": {
+      "bytes": 96634,
+      "sha256": "0f728a4adebe28d854a79f7d7735c359f745147b7798fa463a47bb42ad16c125",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/figures/03_pareto_tradeoffs.png": {
+      "bytes": 102184,
+      "sha256": "470d146b14e3043d0efc7bdfaa9111a6ee46cfe483bc15a212e42884c638df40",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/figures/04_bootstrap.png": {
+      "bytes": 40260,
+      "sha256": "4689341ec3eed4dc1ef9864c9339a0b42dc2ce6f027c25fb23028bc47422a916",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/figures/05_family_level.png": {
+      "bytes": 41754,
+      "sha256": "2113387acbcc0e9b5a9488fb498b9f1a1c1c5206d47de2d97b1a33bc33ba9d61",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/fingerprints.json": {
+      "bytes": 92109,
+      "sha256": "da95ab7a0e02340fb6b5566047a0268f7a0d2926f24ae21e4541817b4bdef484",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/frozen_public_snapshot_proofs.jsonl": {
+      "bytes": 496832,
+      "sha256": "1d53ad54a89d3a286343f63d744ba70e63847c3fc5149e846f4ecd1a57850595",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/h2_selection.json": {
+      "bytes": 662,
+      "sha256": "c33de06166ea6ac041519d34c29cfc47ae9cedd37aae881b406a804ca41c5faf",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/independent_repeat.json": {
+      "bytes": 260,
+      "sha256": "a87145892c55dd5a1435669c08c1a293ccf34e9c1efcbe5da54a81336ee1a2a8",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/order_diagnostics.jsonl": {
+      "bytes": 5604950,
+      "sha256": "62e0be9d23fea2b29e173d86e6c52cd7299444d9a7636611ecc01988af27f5ab",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/paired_metrics.csv": {
+      "bytes": 422674,
+      "sha256": "0862547dd9c16e2c7b96899350ccb9f59c52ee8f5e316ef5a075cd10d69cdd56",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/pairwise_contrasts.csv": {
+      "bytes": 113160,
+      "sha256": "e71dbf150fbfb319865438972b39d5d9d295627019ce5c8163d56e8bf84dcf07",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/pairwise_summary.json": {
+      "bytes": 5006,
+      "sha256": "c17b279fc6c9535a07fae804b1e673b694dcbd0e3d6c9f02d8107091392cefb1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/pareto.json": {
+      "bytes": 4031,
+      "sha256": "01cea6c9d944d36f0fdf371ddd34252555c6d50eddf0acbcf10f7e71c6f48304",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/phase1_regression.json": {
+      "bytes": 343,
+      "sha256": "4caa84f254fe1f5f1100fd25f02173f4446ec31795d6248b719dba8d20b7445c",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/phase2_seven_cases.csv": {
+      "bytes": 4903,
+      "sha256": "6a5258776faa306a68cea53792768275befbf90f471dd47550a1d411e891b238",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/prior_bottleneck_cohorts.json": {
+      "bytes": 2033,
+      "sha256": "5a6ef8167dcf048fbaf0b1dea8c269e418b2b373d33f589539933e495ede0eec",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/protection_verification.json": {
+      "bytes": 174,
+      "sha256": "d18f45cacc53d49a92e17192f96928fb3991b91d57ce79af6c287cf727500474",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/provenance.json": {
+      "bytes": 1541,
+      "sha256": "9c5de89e0e1b69a95711fb2ec892c6bf3f42d0a1677b49d442dc0d09b596c327",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/representative_cases.json": {
+      "bytes": 2858282,
+      "sha256": "029590d8b868139df02d0ed7f555afe7d927fad5802357930b85c0bf28643f3b",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/search_profile.json": {
+      "bytes": 8792,
+      "sha256": "367d4c763f6e92637df91b9be2dd52e608fbc96594d8b4bec74ee1257c81d8bd",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/summary.csv": {
+      "bytes": 128789,
+      "sha256": "20c74ad7abb69aa159976ae4a5eabee0fc7475d1e0f2aeaeb561ca3d63266c25",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/summary.json": {
+      "bytes": 675812,
+      "sha256": "829ead45be6a6c49c32fd372563ceef58bd2e5899fe41d385e14790376c11a07",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/test_phase1.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/test_phase2.json": {
+      "bytes": 8266,
+      "sha256": "01885d28ffca1fc17f0a926df412b566256095597f54eeef16ccbbe6e064b3a1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/test_phase3.json": {
+      "bytes": 6660,
+      "sha256": "78a59db6cac458d04f7072d7956a3a3ffed805ad6997b8cb03ca329aec64ceb6",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/test_phase4.json": {
+      "bytes": 5754,
+      "sha256": "deb96b77c41d8f1a8f96d92eb6f22e6cab6a65eb4defbe2c69bb6ec5908f927e",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/trace_verification.json": {
+      "bytes": 387,
+      "sha256": "5917c85b49b370e6a9cf80f73cd2cfad1274628a397bb48d17df45d00e74f00f",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/results/refinement_v1/transfers.jsonl": {
+      "bytes": 355801,
+      "sha256": "a118f5c1dad790a767bc6d1a402cf397ff120588f620e922af13c46129c7446e",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "phase4/review.py": {
+      "bytes": 8090,
+      "sha256": "3012a65be5970ff48c1e66cf388b83ff25140ec46bd18b1ea961e07d6c665398",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/risk_trigger.py": {
+      "bytes": 1951,
+      "sha256": "f1730d63d925d86c2b4fac198135a09aa6f57faccac3263c6011651c12045c55",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/run_phase4.py": {
+      "bytes": 19340,
+      "sha256": "23a1df6f09f7090df7cc97f4370bf96798221f46ab6b30ff720e31d883198a00",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/search.py": {
+      "bytes": 7748,
+      "sha256": "00d3e3a5016bbcb12c217b857178e9388a2f361a33d73ff91428e98dd9f97b19",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase4/test_phase4.py": {
+      "bytes": 8959,
+      "sha256": "dae8f1dd2c03455ab3f2b1fb6c2c6c0c69d74b9c66a58564833da1b7a72ec35c",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/approval_gate.json": {
+      "bytes": 712,
+      "sha256": "ac1830453047a16551300f8cbc57005599e351df8fdd451521d150253607e1cd",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase5/APPROVAL_STATUS.md": {
+      "bytes": 1340,
+      "sha256": "44a42ac8dd05a74dd5bcd65857724fbe09802219f588cdab038a6d5563b8245c",
+      "purpose": "阶段或交付文档"
+    },
+    "phase5/APPROVAL_STATUS_PHASE5B.md": {
+      "bytes": 551,
+      "sha256": "8dbc42080fd722708093f983d91bb0fcec12a444f216f2527917446663b2bd99",
+      "purpose": "阶段或交付文档"
+    },
+    "phase5/final/analyse_evaluation.py": {
+      "bytes": 12117,
+      "sha256": "d4c6bc0cbf184a4497c9f4565aa2ddfb4082066d527a49b917c06ac85229c2a3",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/approval.json": {
+      "bytes": 737,
+      "sha256": "5e1a0a6f52d47b3cddf10b81ba6fd9adb2a29416712e1fd53f565a3ea1c3f8b4",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/audit.py": {
+      "bytes": 7573,
+      "sha256": "42b46bebe2c599950f97cabc291237fa80ef45e6c634a9de9313a7d4bc0504ad",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/dispatch_interface.py": {
+      "bytes": 10332,
+      "sha256": "bc1d217a2b6236beb27725d5674ca405ac399f46db8d917c8e66223b70fc2a09",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/evaluation_config.json": {
+      "bytes": 911,
+      "sha256": "5518b73d67de1c06cd46a16c43aa5d71660c96ec94d1ed7933bf9f3c0e4464ca",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/frozen.py": {
+      "bytes": 4549,
+      "sha256": "e479096b325fbf628411a5850d45860aa72b0b7f7dbfbbc9561603a4979a1792",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/present.py": {
+      "bytes": 12526,
+      "sha256": "458ddf2ef99075e7d1d7a5a6dd8134361bf4ad841c90d9f1f342837072023740",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/recheck.py": {
+      "bytes": 4582,
+      "sha256": "4a852a3819f7d70db09257d7cf4d284223f52c2579ce55332789c11e3b367e58",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/run_evaluation.py": {
+      "bytes": 13838,
+      "sha256": "959f2e19aa51088d3b8e719c3a692fbfa7a35da99c80c7634bd20f2650b5eef8",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/final/verify_artifacts.py": {
+      "bytes": 10111,
+      "sha256": "7db0b00e364602434c3ece2050ca6e38a4a16fdb559fc9e9d7e8b49aedf48b32",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/event_counts.json": {
+      "bytes": 1075,
+      "sha256": "d29d0dd475e716f3fead4fcabd1bc2a57b3647d9cb417b62db91994d7f02fef5",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/experiment_A.json": {
+      "bytes": 172675,
+      "sha256": "ce106682e19210911587ecf36a35c1b797fbfab96556df4e9662252d32fdb0a5",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/experiment_B.json": {
+      "bytes": 172216,
+      "sha256": "8449ba259c7870c9a908fadf452430a301753aec08df3137eb92b3dc49d04c0f",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/frozen_sha256.json": {
+      "bytes": 889,
+      "sha256": "589735de7f52bd50ce324687edec887de763d68ebb0f39c0dfef67a87378bf78",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/input_sha256.json": {
+      "bytes": 26632,
+      "sha256": "30f52b4e8cc260672fa450ac1899c1d0e3acb95c2162381c8f382d03ed52c9eb",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/normal_reference.json": {
+      "bytes": 9440,
+      "sha256": "f23e555e0d7aa3d9dbca50c4c77db80a8979b46e21aa551052c575c66fbee6a1",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/physical_event_map.json": {
+      "bytes": 216887,
+      "sha256": "906734bd53494803d0eec390b8114a01d846242947ce4104ee04f821c1787a73",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/freeze/strategy_freeze.json": {
+      "bytes": 2893,
+      "sha256": "bf591abfde81b97e5079d28a06127e3d92be29536bf6ccc2a583dda5478370f2",
+      "purpose": "冻结输入、正式实验与集成入口"
+    },
+    "phase5/output_sha256.json": {
+      "bytes": 3842,
+      "sha256": "cbff41f3797037c48e65e36d1c9d9c603c65b197bab1662c863ae0207ecfc282",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase5/PHASE5_FINAL_EVALUATION_REPORT.md": {
+      "bytes": 15433,
+      "sha256": "b01306b615a67e3529fb7fa9c8aef1277b1af1efce99972f1474d9608c0df330",
+      "purpose": "阶段或交付文档"
+    },
+    "phase5/PHASE5_PREREGISTRATION.md": {
+      "bytes": 8899,
+      "sha256": "d7016cac9d1995c1e38a680ba0a230bcbe39e6894ebae51552931f4e8ba3fcf2",
+      "purpose": "阶段或交付文档"
+    },
+    "phase5/PHASE5A_TECHNICAL_ACCEPTANCE.md": {
+      "bytes": 3716,
+      "sha256": "909c538094f4858d4242f8781a93af2f0f03f4ee2b451125f6ccd27978be885a",
+      "purpose": "阶段或交付文档"
+    },
+    "phase5/prepare_phase5.py": {
+      "bytes": 15449,
+      "sha256": "ba26ad6b5858ca0403b23eee8689a07ca2015c86d12d4fbd43c22eb2cf60b3ea",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "phase5/results/heldout_v1/A_paired_metrics.csv": {
+      "bytes": 226981,
+      "sha256": "3d3d0ee785a55c3272fe6a407bab3f00110ee7e57a1e8e7b67c08108b1159e6f",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/B_paired_metrics.csv": {
+      "bytes": 228149,
+      "sha256": "0d1f7f5904483b160bf7c54565b398110d6a5348113f9802b2688c4aeb7c56dc",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/bootstrap.json": {
+      "bytes": 6444,
+      "sha256": "45fa8460028518f7dcff2891589c6bb477bc6f2d5420dd29001e79cb698f9299",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/controlled_triplets.json": {
+      "bytes": 87899,
+      "sha256": "7fe1681738e8f7e9cf7f235f878e72e5523cd1acf892d2fcaf2f1213646b00a5",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/decision_runtime_seconds.json": {
+      "bytes": 190401,
+      "sha256": "8b3544980c7501c953a8139de086089b97f33388b06a04909b989b2b1a00800b",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/decisions_and_searches.jsonl.gz": {
+      "bytes": 168617,
+      "sha256": "9406dc87376d7bc013285f4421902aa7cc62789c7a2db2f6c9c24aa1d1922c16",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/determinism.json": {
+      "bytes": 234,
+      "sha256": "2e129968f46dbbab288240534831086579983543378787cbb17333912962a7e1",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/execution_audit.json": {
+      "bytes": 1176,
+      "sha256": "7495f23a8e33a98e170ffe53d80efcc7bb0c997ea44ee8f10303a3d7ed4d083b",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/figures/01_rescue_dev_heldout.png": {
+      "bytes": 45391,
+      "sha256": "fbfb93e82eb0f80d316a9ca7b51f031269aefabe9ab8eb4a4772be68ba8a847f",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/02_service_and_tardiness.png": {
+      "bytes": 99387,
+      "sha256": "b0aaa31f4b5a9401e4c41c742382787e211fb95078d24773c081703dbb5773ac",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/03_family_by_duration.png": {
+      "bytes": 63946,
+      "sha256": "ae4a5592b85f4b7c039cf9dbcd70eb055ab5e4215cf1db3432849b3757e9dc85",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/04_seed_dependence.png": {
+      "bytes": 68108,
+      "sha256": "aca759e5e1eb4912272d1cd51d67fc667e57c4e8618069c1dc7ef0a6dc87e76d",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/05_same_anchor_duration.png": {
+      "bytes": 158461,
+      "sha256": "64f20f79a43112d151ef2b1cad1be85095961afd07243823ad71d4d25f987a05",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/06_rescue_distance_pareto.png": {
+      "bytes": 62532,
+      "sha256": "4c25578a4434905f73f793566623d62432669853dd872bb4655097706f36b957",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/07_decision_tail.png": {
+      "bytes": 78348,
+      "sha256": "4445424262f256db4488ee7d444b30717b83e4d455ac2040546d03bf7e584fa8",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/08_cluster_bootstrap.png": {
+      "bytes": 68801,
+      "sha256": "a187262aab136f1c49ba2f92cef849bf4f58932ee8230fe75312042feaf1fde7",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/figures/09_representative_routes.png": {
+      "bytes": 284822,
+      "sha256": "8d7e8176a012f7e93788f1644147cf9e520cabc5135783282d41b5243ae1c000",
+      "purpose": "正式图表"
+    },
+    "phase5/results/heldout_v1/fingerprints.json": {
+      "bytes": 79767,
+      "sha256": "a57f5cb60c2849302ef29dfa535e84dae4f269466b39117e7a26ae5ddf43a8ad",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/independent_rebuild.jsonl": {
+      "bytes": 208010,
+      "sha256": "4a9ba239d70d4792abf89e23e8792cb311248b93d4213f0b9121b86e55fa8bc0",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/normal_and_baseline_traces.jsonl.gz": {
+      "bytes": 2253033,
+      "sha256": "14e53506a658bd05d4e5becec3a62071fcb5bd45de7c7242264b96f976957873",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/order_outcomes.jsonl": {
+      "bytes": 1071146,
+      "sha256": "b2ffe704b94c961b2c9464bfe52fc347601c49e3b32d784f711b535d203e1b51",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/pairwise_contrasts.csv": {
+      "bytes": 188498,
+      "sha256": "2a6d3cc403514ae45d39fdc0ae59a17d1f3eb039577ab745b2c9ad97d1284a40",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/pairwise_summary.json": {
+      "bytes": 3754,
+      "sha256": "fcc7b86ee85aecc4742b9570ccd38ee4e16b7eb761cd01ac0a27dd6cfe2023ef",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/persisted_archive_verification.json": {
+      "bytes": 323,
+      "sha256": "fca3bc24bcd0c6c8381ec8e66261c37de295022516b15403f0d4b3d0ed184b3c",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/physical_metrics.csv": {
+      "bytes": 327384,
+      "sha256": "f0f206b3e20c1aa5fe73c82a1504a1ba31d1820fda46bf94b970b4d94af44973",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/portability_preflight.json": {
+      "bytes": 1279,
+      "sha256": "0c2d7a6982b7a030af4999c6229d997290966847cb16eacafcc2df4e10913f59",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/prepolicy_freeze.json": {
+      "bytes": 697,
+      "sha256": "b9d6fb052080fdc9f3300bb6c1a20db646589c7f1276f02b603df2eb33b30b7c",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/protection_verification.json": {
+      "bytes": 258,
+      "sha256": "5f885d7d1a026c06b4972ad5d797ab1aec81086e03e7d2af027ccfae23e6d3e1",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/pruning_measurements.json": {
+      "bytes": 746,
+      "sha256": "7879a9671fa0815bb883703947b64b759672500906475caa3f935b031316eff4",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/public_pruning_proofs.jsonl": {
+      "bytes": 4825135,
+      "sha256": "26759d565982e04ec327a1e4b7897ca789dbbe923a65f49a03b7062e8da57f0b",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/representative_cases_index.json": {
+      "bytes": 22855,
+      "sha256": "6d40661ea4dd991dfa279be56f6dd4051de9f862262d3f3f9c139b6d3f2b8608",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/shared_risk_cohorts.jsonl": {
+      "bytes": 556342,
+      "sha256": "75f7ff9d0d65b1865ed7e95f14b4382d9c971f1cc9b1f4dc90bb39765e36fac2",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/strategy_traces.jsonl.gz": {
+      "bytes": 4228495,
+      "sha256": "de0574a96db6362e2e1078946adb9f9e7e285361c23806d02a95aed80b47c523",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/summary.csv": {
+      "bytes": 89151,
+      "sha256": "99021933ca469ba81c63417583fc294c37511618b79d4d04ec713667f9ea0ca2",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/summary.json": {
+      "bytes": 442252,
+      "sha256": "c7677661e6086b3b4898467a99d94f0e8dde0967294864f66c5bfc49a2b3f995",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/development_fingerprints.jsonl": {
+      "bytes": 59123,
+      "sha256": "8ea5aa9ba0dac80f5b2892d7ec8c0bd41ae8b187eb19350f0e589ce262f170de",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/unit_phase1.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/unit_phase2.json": {
+      "bytes": 8266,
+      "sha256": "01885d28ffca1fc17f0a926df412b566256095597f54eeef16ccbbe6e064b3a1",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/unit_phase3.json": {
+      "bytes": 6660,
+      "sha256": "78a59db6cac458d04f7072d7956a3a3ffed805ad6997b8cb03ca329aec64ceb6",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/unit_phase4.json": {
+      "bytes": 5754,
+      "sha256": "deb96b77c41d8f1a8f96d92eb6f22e6cab6a65eb4defbe2c69bb6ec5908f927e",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/technical/verification.json": {
+      "bytes": 1417,
+      "sha256": "7fcdb0ff8db610d23c739b18a39ab44077355b2ba96e2162ec4b97221f1c0815",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/transfers.jsonl": {
+      "bytes": 303549,
+      "sha256": "488ab5a1cb34c6141dcf75295686e0f710d43ab21349207a8e311f4c4f823015",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/unavailable_case_types.json": {
+      "bytes": 3,
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/results/heldout_v1/web_cases/block_notices.json": {
+      "bytes": 278,
+      "sha256": "04b7f134403a3d9529d3a71abf9172c87b8cba5ea1eb2367517e76dd19e2e647",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/web_cases/high_cost_or_worse.json": {
+      "bytes": 1068999,
+      "sha256": "832eab7bb757dee32d68f2da828ef709ff70a6466da9b74dd653117e7e719e0f",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/web_cases/joint_success.json": {
+      "bytes": 1716091,
+      "sha256": "09ef71862fa75532853c7d8b7c0d1e4eff39551cc851c5f7a77ce682d4386e71",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/web_cases/no_feasible.json": {
+      "bytes": 2001982,
+      "sha256": "4a4b68d422ddbc268423b95fff96651deb98e0c0a6367548855d932ec0d3193d",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/web_cases/public_proposal_request.json": {
+      "bytes": 49930,
+      "sha256": "782cc325a39c664f28ff00c57850442de9d81e952178b0ed78090222278587ba",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/web_cases/simple_success.json": {
+      "bytes": 1924915,
+      "sha256": "5bba8fce7002aa850252519ddd87ab0855f491a98282fb349081a55cff6ec35f",
+      "purpose": "真实网页回放或公开输入示例"
+    },
+    "phase5/results/heldout_v1/worst_decisions.json": {
+      "bytes": 851,
+      "sha256": "c0f1fbb06c2665913437226bc94e2a0bb107ec87cfe823a9b4893e9e520cfc40",
+      "purpose": "正式统计、轨迹或验收证据"
+    },
+    "phase5/verification/acceptance_status.json": {
+      "bytes": 427,
+      "sha256": "ae316b92df5014688c91e2e526119f54d04249ad028fc890806be2154b1c4183",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/candidate_equivalence.json": {
+      "bytes": 136,
+      "sha256": "3d2632665e63653cf7e0201363cf372b09450cc790cdbd2a0c003b0bc89f64c7",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/development_fingerprints.json": {
+      "bytes": 78033,
+      "sha256": "442e253f6dea207601f52df33f7f4040b6c1ac70bc6adc8a22af97cda651ea66",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/development_regression.json": {
+      "bytes": 643,
+      "sha256": "4f07e69f2978aa8d5251e22aaa06342406d1878630a45140fee4aeb0b02683e7",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/protection_verification.json": {
+      "bytes": 221,
+      "sha256": "64ed2a8e6b6f2460015edc6e0d628bd6e9ba562ead5893a44cb44fc8de9abad9",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/unit_phase1.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/unit_phase2.json": {
+      "bytes": 8266,
+      "sha256": "01885d28ffca1fc17f0a926df412b566256095597f54eeef16ccbbe6e064b3a1",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/unit_phase3.json": {
+      "bytes": 6660,
+      "sha256": "78a59db6cac458d04f7072d7956a3a3ffed805ad6997b8cb03ca329aec64ceb6",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/unit_phase4.json": {
+      "bytes": 5754,
+      "sha256": "deb96b77c41d8f1a8f96d92eb6f22e6cab6a65eb4defbe2c69bb6ec5908f927e",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verification/zero_transfer_regression.json": {
+      "bytes": 343,
+      "sha256": "4caa84f254fe1f5f1100fd25f02173f4446ec31795d6248b719dba8d20b7445c",
+      "purpose": "测试与回归证据"
+    },
+    "phase5/verify_phase5a.py": {
+      "bytes": 11294,
+      "sha256": "4bed18acb3d8b44c699749a973769b7482cfae183347d10c5e8186d5b2d944f0",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "README.md": {
+      "bytes": 6252,
+      "sha256": "a48d9aa7bda336c1b8249298600698a95d459ba02587835c59c3a66a10520c39",
+      "purpose": "阶段或交付文档"
+    },
+    "replay.py": {
+      "bytes": 9738,
+      "sha256": "a457c07ddd683c716aee8e1fcade48b14619c15f31ddf535a6995e700462dc73",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "requirements-release.txt": {
+      "bytes": 38,
+      "sha256": "4682848d34d136103d94ec0a775d25c2e308edde2af1c050b61c89ef4fee40fc",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "results/phase1_v1/delayed_baseline.jsonl": {
+      "bytes": 6582549,
+      "sha256": "51f551c5e36c57e1ce5b7d8d14de3545f9dcc7ca13a2f9b45bdbf13ef179d333",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/figures/01_on_time_rate.png": {
+      "bytes": 31884,
+      "sha256": "c2692178aae232ad341be1e9a0cba797fdd1dfe5a6917835d01b4f110d22bd8b",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/figures/02_total_tardiness.png": {
+      "bytes": 38135,
+      "sha256": "90f077a146ff22fe2e73508accc44dcc1b2865253deb42cb28fb9f4c3971ecf1",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/figures/03_family_heatmap.png": {
+      "bytes": 61153,
+      "sha256": "0b0749ec872f1d491d76f6d4d0198bfb8f112cd40a58cfa8e1d3fb767d6a775d",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/figures/04_depot_overtime.png": {
+      "bytes": 32888,
+      "sha256": "81ed20e34593d799038b8cdda1810d4b06be6a43d85329235f49c8740a0c5798",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/figures/05_rc101_timeline.png": {
+      "bytes": 85546,
+      "sha256": "efd3c76ce20a964186d0523031c77476c026985c6b0bb2c9592b1cc3e50da7fa",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/held_out_metrics.csv": {
+      "bytes": 23292,
+      "sha256": "9ec3b067ec704b179f58d3c2999c7c0fc3e76b90abe741542b69cf37b63d3473",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/normal_reference.jsonl": {
+      "bytes": 2170491,
+      "sha256": "d74ebb8a0f0f8c5b77b81009feb5bb42d3a82d349b11af884b72d6cbe9dd0977",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/provenance.json": {
+      "bytes": 1181,
+      "sha256": "9756b2697eb17c1246c3a17e97555b22af1e77b81b4d5f4592863224db317d50",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/repeatability.json": {
+      "bytes": 22304,
+      "sha256": "e07c9d4c7c3a5561300c93e37e106af86d0b99de0698ef166678fcf5049887a0",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/scenario_metrics.csv": {
+      "bytes": 90742,
+      "sha256": "54ff5e6dc2bc8142d97ac26ba10aff3f3ae14f6e6943a3406bcf3fcd5dbe24ef",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/summary.csv": {
+      "bytes": 16852,
+      "sha256": "1674f7de5f1b804b0958fd98fa30351a8ab17eb5da560da0b18e28a3c827e144",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/phase1_v1/summary.json": {
+      "bytes": 100594,
+      "sha256": "e8376226176cf219ac9c30a2414ea8adb89439fe57d2881b961322b58074b0d9",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/validation/b_zero_validation.json": {
+      "bytes": 12335,
+      "sha256": "37fcbe28d9a8cd144bf70cae97b976b577275ed80b157c127a52cf8012c60638",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/validation/d_small_sample.json": {
+      "bytes": 14725,
+      "sha256": "ae241e638e1ae5efef42cfcd73e6c7d09cb5878222bf1f8cce2d1f92a4c0aede",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "results/validation/representative_observations.json": {
+      "bytes": 279504,
+      "sha256": "4d3de215349a480f565d3b5fe3e1caf9e7089a6e4a56b39a38651e1ca556216d",
+      "purpose": "历史实验、消融、回归与溯源归档"
+    },
+    "run.py": {
+      "bytes": 10145,
+      "sha256": "ae3b96fda3db7ac858994b64473e6ba11e3e147ffe730e18753906b48ee9bd2a",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "schemas/dispatch_v0_1.json": {
+      "bytes": 7948,
+      "sha256": "93d49793031b3a89a2d6f1b4ebc5642dcb08b5588d3e7db8c118325961937dd4",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "scoring.py": {
+      "bytes": 3344,
+      "sha256": "d78aff95e6049f3c2c106dc8290bbf1bdc6878e4589177be3166648a4df1d1f9",
+      "purpose": "回放、策略、依赖、协议或评分"
+    },
+    "test_phase1.py": {
+      "bytes": 12337,
+      "sha256": "d72b782512edfb04f0fe82d370a56c518c0ef189ef1d1068c1a250e6ae7dc157",
+      "purpose": "测试与回归证据"
+    },
+    "test_results.json": {
+      "bytes": 10646,
+      "sha256": "8857759656a41a35d55c0d472c69ee8dd047ad12346cbfa99d3c95b67129efcc",
+      "purpose": "测试与回归证据"
+    },
+    "validation.py": {
+      "bytes": 8318,
+      "sha256": "296e36ef0d45d6f9bf153f6f1c7a645a71ee3556575e5d32b9e84011569c9034",
+      "purpose": "回放、策略、依赖、协议或评分"
+    }
+  },
+  "excluded_local_archives": {
+    "phase2/protected_before.json": {
+      "bytes": 1631567,
+      "sha256": "b6b6e21c231c5fe233e1142b5c8d75a0e5bba4aaf8963064ef425af81877ff4b",
+      "reason": "含原工作区路径的本地保护清单。提交验收摘要和源归档指纹"
+    },
+    "phase3/protected_before.json": {
+      "bytes": 1636609,
+      "sha256": "cdb66290c79187f56ae6ac2a330e8052c61c2d5c51c682e3aa5c93eb6d371606",
+      "reason": "含原工作区路径的本地保护清单。提交验收摘要和源归档指纹"
+    },
+    "phase3/results/enhanced_v1/candidates.jsonl.gz": {
+      "bytes": 64751108,
+      "sha256": "4934a16723ee2a2d229b4027d7d48320358a3efd78628a8e533b367bb05cf6b2",
+      "reason": "大型 Phase 3 候选原始归档，在本地完整保留。冻结脚本可重建"
+    },
+    "phase4/protected_before.json": {
+      "bytes": 1632841,
+      "sha256": "e9785c66d33a4a7edd001faaf65c8dac3a718f58dc6b2ab953d30d49169905c6",
+      "reason": "含原工作区路径的本地保护清单。提交验收摘要和源归档指纹"
+    },
+    "phase5/protected_before.json": {
+      "bytes": 1640156,
+      "sha256": "7c8014001d4411ea5565bb726624c6d4e8dc2305d32a0b9d601718f195e8b76e",
+      "reason": "含原工作区路径的本地保护清单。提交验收摘要和源归档指纹"
+    }
+  }
+}

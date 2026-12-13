@@ -1,0 +1,27 @@
+{
+  "chosen": "exact",
+  "checks": {
+    "no_rescue_loss": false,
+    "no_tardiness_deterioration": false,
+    "no_extra_distance": true,
+    "no_depot_deterioration": true,
+    "no_safety_violations": true,
+    "lower_p95": true
+  },
+  "exact": {
+    "rescued": 127,
+    "distance": 3089.849585656978,
+    "tardiness": 13827.893480427087,
+    "depot_overtime": 1388.542220238886,
+    "safety_violations": 0,
+    "p95": 0.055757564934901895
+  },
+  "adaptive": {
+    "rescued": 124,
+    "distance": 2989.1090582580628,
+    "tardiness": 14211.592209655691,
+    "depot_overtime": 1388.542220238886,
+    "safety_violations": 0,
+    "p95": 0.055614675278775394
+  }
+}

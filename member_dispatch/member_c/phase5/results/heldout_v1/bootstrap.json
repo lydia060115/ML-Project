@@ -1,0 +1,235 @@
+{
+  "method": "six-family stratified paired whole-instance percentile bootstrap; arms separate",
+  "iterations": 2000,
+  "seed": 4204,
+  "comparisons": [
+    {
+      "experiment": "A",
+      "from": "Delayed Baseline",
+      "to": "Basic C",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 150.0,
+          "lower_95": 121.0,
+          "upper_95": 179.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.4098360655737705,
+          "lower_95": 0.3361338702147526,
+          "upper_95": 0.49042574919885895,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 6784.6061297563165,
+          "lower_95": 5538.627053748965,
+          "upper_95": 7964.801151497457,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 1564.2014668535578,
+          "lower_95": 1142.7717354386682,
+          "upper_95": 1980.585040716172,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 3568.9746017987054,
+          "lower_95": 2490.498326949969,
+          "upper_95": 4619.178257162187,
+          "draws": 2000
+        }
+      }
+    },
+    {
+      "experiment": "A",
+      "from": "Delayed Baseline",
+      "to": "C-H2",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 159.0,
+          "lower_95": 133.0,
+          "upper_95": 185.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.4344262295081967,
+          "lower_95": 0.36853590519827634,
+          "upper_95": 0.5084381856259557,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 7261.47314962385,
+          "lower_95": 6086.883528077273,
+          "upper_95": 8374.954917596195,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 1693.0517745975633,
+          "lower_95": 1377.9598952983356,
+          "upper_95": 2007.3627652858531,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 3984.598611107277,
+          "lower_95": 3050.177766400974,
+          "upper_95": 4928.135150436589,
+          "draws": 2000
+        }
+      }
+    },
+    {
+      "experiment": "A",
+      "from": "Basic C",
+      "to": "C-H2",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 9.0,
+          "lower_95": 5.0,
+          "upper_95": 13.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.02459016393442623,
+          "lower_95": 0.012687957907657687,
+          "upper_95": 0.037682526661197695,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 476.86701986753314,
+          "lower_95": 252.49829719157495,
+          "upper_95": 701.2357425434914,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 128.85030774400565,
+          "lower_95": 21.814058383237864,
+          "upper_95": 235.88655710477343,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 415.62400930857154,
+          "lower_95": 225.28315058726525,
+          "upper_95": 624.2816208400252,
+          "draws": 2000
+        }
+      }
+    },
+    {
+      "experiment": "B",
+      "from": "Delayed Baseline",
+      "to": "Basic C",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 173.0,
+          "lower_95": 126.0,
+          "upper_95": 221.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.41586538461538464,
+          "lower_95": 0.33670822466764205,
+          "upper_95": 0.4898553521643026,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 8274.69804401085,
+          "lower_95": 6148.008130596519,
+          "upper_95": 10497.872108392796,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 1812.879879414835,
+          "lower_95": 1120.1329737234119,
+          "upper_95": 2534.589619327141,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 3525.604515426689,
+          "lower_95": 2274.3948081687063,
+          "upper_95": 4826.836001483345,
+          "draws": 2000
+        }
+      }
+    },
+    {
+      "experiment": "B",
+      "from": "Delayed Baseline",
+      "to": "C-H2",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 188.0,
+          "lower_95": 144.0,
+          "upper_95": 234.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.4519230769230769,
+          "lower_95": 0.3814150146875165,
+          "upper_95": 0.519704862103254,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 9127.335519206004,
+          "lower_95": 7115.741784932705,
+          "upper_95": 11282.540570081674,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 2022.773405468401,
+          "lower_95": 1434.9900538256416,
+          "upper_95": 2622.5242029597594,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 4188.619389729367,
+          "lower_95": 2858.714232880274,
+          "upper_95": 5613.563492168118,
+          "draws": 2000
+        }
+      }
+    },
+    {
+      "experiment": "B",
+      "from": "Basic C",
+      "to": "C-H2",
+      "instances": 14,
+      "metrics": {
+        "net_on_time": {
+          "estimate": 15.0,
+          "lower_95": 8.0,
+          "upper_95": 22.0,
+          "draws": 2000
+        },
+        "rescue_rate_delta": {
+          "estimate": 0.036057692307692304,
+          "lower_95": 0.017543859649122806,
+          "upper_95": 0.05811138014527845,
+          "draws": 2000
+        },
+        "tardiness_saved": {
+          "estimate": 852.6374751951543,
+          "lower_95": 515.6032463422847,
+          "upper_95": 1189.671704048024,
+          "draws": 2000
+        },
+        "depot_overtime_saved": {
+          "estimate": 209.89352605356606,
+          "lower_95": 43.62811676647567,
+          "upper_95": 376.15893534065646,
+          "draws": 2000
+        },
+        "distance_change": {
+          "estimate": 663.014874302678,
+          "lower_95": 223.1409629109446,
+          "upper_95": 1102.8893202216,
+          "draws": 2000
+        }
+      }
+    }
+  ]
+}

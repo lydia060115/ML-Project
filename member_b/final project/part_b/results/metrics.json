@@ -1,0 +1,280 @@
+{
+  "data_file": "0000 (1).parquet",
+  "data_sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+  "source_orders": 1424406,
+  "dependency_versions": {
+    "lightgbm": "4.6.0",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1"
+  },
+  "budget_per_region_round": 5,
+  "snapshot_minutes": 30,
+  "minimum_lead_minutes": 15,
+  "train": {
+    "dates_start_inclusive_end_exclusive": [
+      "2022-06-03",
+      "2022-06-17"
+    ],
+    "orders_in_cohort": 127368,
+    "late_orders_in_cohort": 5175,
+    "carry_in_orders": 0,
+    "orders_picked_up_at_or_after_end": 0,
+    "candidate_rows": 880886,
+    "region_rounds_with_candidates": 17143,
+    "eligible_orders": 122380,
+    "eligible_late": 5087
+  },
+  "model": {
+    "feature_names": [
+      "region_id",
+      "courier_id",
+      "aoi_type",
+      "lng",
+      "lat",
+      "snapshot_minute_of_day",
+      "weekday",
+      "accept_minute_of_day",
+      "minutes_since_accept",
+      "minutes_to_window_start",
+      "minutes_to_deadline",
+      "window_length_minutes",
+      "courier_pending"
+    ],
+    "params": {
+      "objective": "regression",
+      "metric": "rmse",
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_data_in_leaf": 100,
+      "seed": 42,
+      "deterministic": true,
+      "force_col_wise": true,
+      "num_threads": 4,
+      "verbosity": -1
+    },
+    "trees": 200
+  },
+  "weeks": {
+    "june": {
+      "dates_start_inclusive_end_exclusive": [
+        "2022-06-17",
+        "2022-06-24"
+      ],
+      "orders_in_cohort": 89653,
+      "late_orders_in_cohort": 5085,
+      "carry_in_orders": 574,
+      "orders_picked_up_at_or_after_end": 643,
+      "candidate_rows": 638185,
+      "region_rounds_with_candidates": 9656,
+      "eligible_orders": 86410,
+      "eligible_late": 4930,
+      "eta_error_on_candidate_snapshots": {
+        "count": 638185,
+        "mae_minutes": 92.69331900111092,
+        "rmse_minutes": 266.3786399011649,
+        "mean_error_minutes": -14.67120632162703
+      },
+      "earliest_deadline": {
+        "alerts": 24356,
+        "rounds_using_all_slots": 4629,
+        "identified_late": 2400,
+        "coverage": 0.486815415821501,
+        "precision": 0.09853834784036787,
+        "median_lead_minutes": 60.0,
+        "daily": [
+          {
+            "date": "06-17",
+            "eligible_late": 463,
+            "identified_late": 319
+          },
+          {
+            "date": "06-18",
+            "eligible_late": 926,
+            "identified_late": 442
+          },
+          {
+            "date": "06-19",
+            "eligible_late": 971,
+            "identified_late": 391
+          },
+          {
+            "date": "06-20",
+            "eligible_late": 768,
+            "identified_late": 358
+          },
+          {
+            "date": "06-21",
+            "eligible_late": 663,
+            "identified_late": 320
+          },
+          {
+            "date": "06-22",
+            "eligible_late": 568,
+            "identified_late": 289
+          },
+          {
+            "date": "06-23",
+            "eligible_late": 571,
+            "identified_late": 281
+          }
+        ]
+      },
+      "lightgbm_eta_regressor": {
+        "alerts": 24050,
+        "rounds_using_all_slots": 4561,
+        "identified_late": 2644,
+        "coverage": 0.5363083164300203,
+        "precision": 0.10993762993762994,
+        "median_lead_minutes": 90.0,
+        "daily": [
+          {
+            "date": "06-17",
+            "eligible_late": 463,
+            "identified_late": 330
+          },
+          {
+            "date": "06-18",
+            "eligible_late": 926,
+            "identified_late": 475
+          },
+          {
+            "date": "06-19",
+            "eligible_late": 971,
+            "identified_late": 461
+          },
+          {
+            "date": "06-20",
+            "eligible_late": 768,
+            "identified_late": 419
+          },
+          {
+            "date": "06-21",
+            "eligible_late": 663,
+            "identified_late": 363
+          },
+          {
+            "date": "06-22",
+            "eligible_late": 568,
+            "identified_late": 295
+          },
+          {
+            "date": "06-23",
+            "eligible_late": 571,
+            "identified_late": 301
+          }
+        ]
+      }
+    },
+    "july": {
+      "dates_start_inclusive_end_exclusive": [
+        "2022-07-08",
+        "2022-07-15"
+      ],
+      "orders_in_cohort": 64259,
+      "late_orders_in_cohort": 1071,
+      "carry_in_orders": 605,
+      "orders_picked_up_at_or_after_end": 484,
+      "candidate_rows": 470495,
+      "region_rounds_with_candidates": 10032,
+      "eligible_orders": 61707,
+      "eligible_late": 1046,
+      "eta_error_on_candidate_snapshots": {
+        "count": 470495,
+        "mae_minutes": 89.5434617765636,
+        "rmse_minutes": 487.9248721333422,
+        "mean_error_minutes": -1.0265883277278645
+      },
+      "earliest_deadline": {
+        "alerts": 23181,
+        "rounds_using_all_slots": 4374,
+        "identified_late": 832,
+        "coverage": 0.7954110898661568,
+        "precision": 0.03589146283594323,
+        "median_lead_minutes": 90.0,
+        "daily": [
+          {
+            "date": "07-08",
+            "eligible_late": 131,
+            "identified_late": 113
+          },
+          {
+            "date": "07-09",
+            "eligible_late": 151,
+            "identified_late": 101
+          },
+          {
+            "date": "07-10",
+            "eligible_late": 162,
+            "identified_late": 120
+          },
+          {
+            "date": "07-11",
+            "eligible_late": 155,
+            "identified_late": 128
+          },
+          {
+            "date": "07-12",
+            "eligible_late": 199,
+            "identified_late": 154
+          },
+          {
+            "date": "07-13",
+            "eligible_late": 148,
+            "identified_late": 130
+          },
+          {
+            "date": "07-14",
+            "eligible_late": 100,
+            "identified_late": 86
+          }
+        ]
+      },
+      "lightgbm_eta_regressor": {
+        "alerts": 22846,
+        "rounds_using_all_slots": 4299,
+        "identified_late": 853,
+        "coverage": 0.8154875717017208,
+        "precision": 0.037336951763984945,
+        "median_lead_minutes": 120.0,
+        "daily": [
+          {
+            "date": "07-08",
+            "eligible_late": 131,
+            "identified_late": 113
+          },
+          {
+            "date": "07-09",
+            "eligible_late": 151,
+            "identified_late": 111
+          },
+          {
+            "date": "07-10",
+            "eligible_late": 162,
+            "identified_late": 132
+          },
+          {
+            "date": "07-11",
+            "eligible_late": 155,
+            "identified_late": 124
+          },
+          {
+            "date": "07-12",
+            "eligible_late": 199,
+            "identified_late": 159
+          },
+          {
+            "date": "07-13",
+            "eligible_late": 148,
+            "identified_late": 130
+          },
+          {
+            "date": "07-14",
+            "eligible_late": 100,
+            "identified_late": 84
+          }
+        ]
+      }
+    }
+  }
+}

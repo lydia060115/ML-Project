@@ -1,0 +1,32 @@
+[
+  {
+    "scenario": "clean",
+    "rows": 2600831,
+    "max_abs_difference": 0.0,
+    "keys_and_scores_equal": true
+  },
+  {
+    "scenario": "noise_only",
+    "rows": 2600831,
+    "max_abs_difference": 0.0,
+    "keys_and_scores_equal": true
+  },
+  {
+    "scenario": "missing_only",
+    "rows": 2600831,
+    "max_abs_difference": 0.0,
+    "keys_and_scores_equal": true
+  },
+  {
+    "scenario": "outage_only",
+    "rows": 2600831,
+    "max_abs_difference": 0.0,
+    "keys_and_scores_equal": true
+  },
+  {
+    "scenario": "mixed",
+    "rows": 2600831,
+    "max_abs_difference": 0.0,
+    "keys_and_scores_equal": true
+  }
+]

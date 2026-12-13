@@ -1,0 +1,5 @@
+# Reproducibility audits check actual file bytes, including the model text.
+* -text
+*.parquet binary
+*.zip binary
+*.png binary

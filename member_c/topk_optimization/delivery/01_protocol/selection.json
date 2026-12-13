@@ -1,0 +1,188 @@
+{
+  "experiment_plan_sha256": "29c0f3eb1490bd02cc636bf54095da2454bf24635e4dd0f9e57f70b3c720178b",
+  "winner": "order_weighted",
+  "decision": "new_candidate",
+  "ranking": [
+    {
+      "model": "order_weighted",
+      "all_guardrails_pass": true,
+      "guardrails": {
+        "window_1_clean": true,
+        "window_2_clean": true,
+        "window_1_mixed_early": true,
+        "window_2_mixed_early": true
+      },
+      "clean_delta_vs_original_pp": {
+        "window_1": 0.39940089865202194,
+        "window_2": 0.5126073704627321
+      },
+      "mixed_early_delta_vs_enhanced_pp": {
+        "window_1": 0.7239141288067898,
+        "window_2": 1.1360487669714603
+      },
+      "coverage_vs_best_control_pp": {
+        "window_1_noise_only": 0.34947578632051923,
+        "window_1_mixed_corruption": 0.23714428357463804,
+        "window_2_noise_only": 0.5726424679043133,
+        "window_2_mixed_corruption": 0.48489886395123305
+      },
+      "exact_coverage_vs_best_control_pp": {
+        "window_1_noise_only": "700/2003",
+        "window_1_mixed_corruption": "475/2003",
+        "window_2_noise_only": "6200/10827",
+        "window_2_mixed_corruption": "1750/3609"
+      },
+      "min_delta_pp": 0.23714428357463804,
+      "mean_delta_pp": 0.4110403504376759,
+      "mean_alerts": 166149.58333333334,
+      "exact_min_delta_pp": "475/2003",
+      "exact_mean_delta_pp": "35656075/86745924",
+      "minimum_gate_pass": true,
+      "mean_gate_pass": true,
+      "new_candidate_eligible": true,
+      "rank": 1,
+      "selected": true,
+      "reasons": []
+    },
+    {
+      "model": "enhanced",
+      "all_guardrails_pass": true,
+      "guardrails": {
+        "window_1_clean": true,
+        "window_2_clean": true,
+        "window_1_mixed_early": true,
+        "window_2_mixed_early": true
+      },
+      "clean_delta_vs_original_pp": {
+        "window_1": 0.29955067398901647,
+        "window_2": 0.1801052923247437
+      },
+      "mixed_early_delta_vs_enhanced_pp": {
+        "window_1": 0.0,
+        "window_2": 0.0
+      },
+      "coverage_vs_best_control_pp": {
+        "window_1_noise_only": 0.0,
+        "window_1_mixed_corruption": 0.0,
+        "window_2_noise_only": 0.0,
+        "window_2_mixed_corruption": 0.0
+      },
+      "exact_coverage_vs_best_control_pp": {
+        "window_1_noise_only": "0",
+        "window_1_mixed_corruption": "0",
+        "window_2_noise_only": "0",
+        "window_2_mixed_corruption": "0"
+      },
+      "min_delta_pp": 0.0,
+      "mean_delta_pp": 0.0,
+      "mean_alerts": 167242.29166666666,
+      "exact_min_delta_pp": "0",
+      "exact_mean_delta_pp": "0",
+      "minimum_gate_pass": null,
+      "mean_gate_pass": null,
+      "new_candidate_eligible": false,
+      "rank": 2,
+      "selected": false,
+      "reasons": [
+        "lower_preference_under_frozen_selection"
+      ]
+    },
+    {
+      "model": "original",
+      "all_guardrails_pass": false,
+      "guardrails": {
+        "window_1_clean": true,
+        "window_2_clean": true,
+        "window_1_mixed_early": false,
+        "window_2_mixed_early": false
+      },
+      "clean_delta_vs_original_pp": {
+        "window_1": 0.0,
+        "window_2": 0.0
+      },
+      "mixed_early_delta_vs_enhanced_pp": {
+        "window_1": -1.4228657014478283,
+        "window_2": -1.8195252609217696
+      },
+      "coverage_vs_best_control_pp": {
+        "window_1_noise_only": -0.07488766849725412,
+        "window_1_mixed_corruption": -0.5366949575636545,
+        "window_2_noise_only": -0.1801052923247437,
+        "window_2_mixed_corruption": -0.7388935069733075
+      },
+      "exact_coverage_vs_best_control_pp": {
+        "window_1_noise_only": "-150/2003",
+        "window_1_mixed_corruption": "-1075/2003",
+        "window_2_noise_only": "-650/3609",
+        "window_2_mixed_corruption": "-8000/10827"
+      },
+      "min_delta_pp": -0.7388935069733075,
+      "mean_delta_pp": -0.38264535633973995,
+      "mean_alerts": 166843.70833333334,
+      "exact_min_delta_pp": "-8000/10827",
+      "exact_mean_delta_pp": "-33192925/86745924",
+      "minimum_gate_pass": null,
+      "mean_gate_pass": null,
+      "new_candidate_eligible": false,
+      "rank": 3,
+      "selected": false,
+      "reasons": [
+        "guardrail_failed:window_1_mixed_early",
+        "guardrail_failed:window_2_mixed_early"
+      ]
+    },
+    {
+      "model": "lambdarank",
+      "all_guardrails_pass": false,
+      "guardrails": {
+        "window_1_clean": true,
+        "window_2_clean": false,
+        "window_1_mixed_early": true,
+        "window_2_mixed_early": false
+      },
+      "clean_delta_vs_original_pp": {
+        "window_1": -0.14977533699450823,
+        "window_2": -1.0113604876697146
+      },
+      "mixed_early_delta_vs_enhanced_pp": {
+        "window_1": 0.29955067398901647,
+        "window_2": -1.3022998060404545
+      },
+      "coverage_vs_best_control_pp": {
+        "window_1_noise_only": -0.1872191712431353,
+        "window_1_mixed_corruption": -0.12481278082875687,
+        "window_2_noise_only": -1.1683753579015423,
+        "window_2_mixed_corruption": -1.0713955851112957
+      },
+      "exact_coverage_vs_best_control_pp": {
+        "window_1_noise_only": "-375/2003",
+        "window_1_mixed_corruption": "-250/2003",
+        "window_2_noise_only": "-12650/10827",
+        "window_2_mixed_corruption": "-11600/10827"
+      },
+      "min_delta_pp": -1.1683753579015423,
+      "mean_delta_pp": -0.6379507237711826,
+      "mean_alerts": 166450.20833333334,
+      "exact_min_delta_pp": "-12650/10827",
+      "exact_mean_delta_pp": "-55339625/86745924",
+      "minimum_gate_pass": false,
+      "mean_gate_pass": false,
+      "new_candidate_eligible": false,
+      "rank": 4,
+      "selected": false,
+      "reasons": [
+        "guardrail_failed:window_2_clean",
+        "guardrail_failed:window_2_mixed_early",
+        "negative_minimum_delta",
+        "nonpositive_mean_delta"
+      ]
+    }
+  ],
+  "stronger_baseline_coverage": {
+    "window_1_noise_only": 0.9739141288067898,
+    "window_1_mixed_corruption": 0.9729156265601597,
+    "window_2_noise_only": 0.9448138911979311,
+    "window_2_mixed_corruption": 0.943474646716542
+  },
+  "arithmetic": "Coverage, deltas, gate and comparisons use exact fractions of integer counts."
+}

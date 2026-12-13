@@ -1,0 +1,15 @@
+{
+  "status": "PASS_TECHNICAL_PHASE5A",
+  "unit_tests": {
+    "phase1": 18,
+    "phase2": 23,
+    "phase3": 18,
+    "phase4": 16
+  },
+  "unit_total": 75,
+  "no_policy_regression_cases": 224,
+  "development_cases_per_strategy": 126,
+  "held_out_policy_runs": 0,
+  "formal_authorization": "awaiting_user_confirmation",
+  "verified_manifest_hash_index_sha256": "589735de7f52bd50ce324687edec887de763d68ebb0f39c0dfef67a87378bf78"
+}

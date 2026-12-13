@@ -1,0 +1,71 @@
+{
+  "status": "PASS",
+  "evidence_version": "LR-v2",
+  "file_count": 79,
+  "model_sha256": "64217fffc04a288afb5cccb3e23f41dcb8497b9a72a61fca9fed9d79553a78b9",
+  "test_zip_sha256": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+  "lr_frozen_checkpoint_supplied": true,
+  "row_level_lr_predictions_replayed": true,
+  "inference_scope": "Historical Mixed only; the other six saved tables checked structurally and by hashes",
+  "rows": 2600831,
+  "max_probability_error": 0.0,
+  "ordered_alert_rows_matched": 185841,
+  "identified_late": 7547,
+  "known_late": 8170,
+  "coverage_pct": 92.37454100367196,
+  "known_precision_pct": 4.060998380335879,
+  "daily_counts_reconstructed_from_order_alerts": true,
+  "paired_comparisons": [
+    {
+      "model": "B4",
+      "comparator": "EDF",
+      "new_hits": 469,
+      "lost_hits": 252,
+      "net_hits": 217,
+      "gain_pp": 2.656058751529988,
+      "lower95_pp": 1.3553196454942507,
+      "upper95_pp": 3.787250161186331
+    },
+    {
+      "model": "B4",
+      "comparator": "LR",
+      "new_hits": 454,
+      "lost_hits": 243,
+      "net_hits": 211,
+      "gain_pp": 2.5826193390452876,
+      "lower95_pp": 1.5194500327517728,
+      "upper95_pp": 3.4956057470786623
+    },
+    {
+      "model": "Order-weighted C",
+      "comparator": "EDF",
+      "new_hits": 442,
+      "lost_hits": 332,
+      "net_hits": 110,
+      "gain_pp": 1.346389228886169,
+      "lower95_pp": -0.8188853759394605,
+      "upper95_pp": 3.04343420136686
+    },
+    {
+      "model": "Order-weighted C",
+      "comparator": "LR",
+      "new_hits": 423,
+      "lost_hits": 319,
+      "net_hits": 104,
+      "gain_pp": 1.2729498164014688,
+      "lower95_pp": -0.8500930320714127,
+      "upper95_pp": 2.808487117259269
+    }
+  ],
+  "other_three_alert_tables": "saved evidence checked against outcomes; their models were not refitted",
+  "model_retrained": false,
+  "data_published": false,
+  "runtime": {
+    "numpy": "2.5.5",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1",
+    "joblib": "1.6.0",
+    "threadpoolctl": "3.8.0"
+  }
+}

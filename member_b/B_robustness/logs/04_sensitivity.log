@@ -1,0 +1,40 @@
+Generator parity verified across 2,568,244 rows: 1,162,748 affected and 13,552 in outage.
+B2 and B3 have identical decision trees, scoring metadata, and clean and mixed ETAs. Reusing B2 sensitivity replay for B3.
+Cached clean scores and replay references for 4 models.
+ 1/36 noise_only light seed=20261124: 432,882 affected, K=5 B0=80.26% B3=80.24%, 11.7s
+ 2/36 noise_only light seed=20261125: 431,908 affected, K=5 B0=79.97% B3=80.23%, 12.0s
+ 3/36 noise_only light seed=20261126: 435,282 affected, K=5 B0=80.24% B3=80.44%, 11.7s
+ 4/36 random_missing_only light seed=20261124: 249,567 affected, K=5 B0=79.44% B3=79.68%, 10.5s
+ 5/36 random_missing_only light seed=20261125: 250,680 affected, K=5 B0=79.73% B3=79.91%, 10.8s
+ 6/36 random_missing_only light seed=20261126: 251,472 affected, K=5 B0=79.40% B3=79.63%, 10.3s
+ 7/36 continuous_outage_only light seed=20261124: 6,860 affected, K=5 B0=79.98% B3=80.22%, 9.0s
+ 8/36 continuous_outage_only light seed=20261125: 6,798 affected, K=5 B0=79.99% B3=80.26%, 9.0s
+ 9/36 continuous_outage_only light seed=20261126: 6,872 affected, K=5 B0=79.99% B3=80.26%, 9.0s
+10/36 mixed_corruption light seed=20261124: 643,889 affected, K=5 B0=79.50% B3=79.75%, 13.9s
+11/36 mixed_corruption light seed=20261125: 646,365 affected, K=5 B0=79.30% B3=79.95%, 13.9s
+12/36 mixed_corruption light seed=20261126: 651,020 affected, K=5 B0=79.69% B3=80.17%, 14.9s
+13/36 noise_only moderate seed=20261124: 831,510 affected, K=5 B0=79.95% B3=79.93%, 16.9s
+14/36 noise_only moderate seed=20261125: 830,597 affected, K=5 B0=80.15% B3=80.41%, 16.5s
+15/36 noise_only moderate seed=20261126: 826,057 affected, K=5 B0=80.11% B3=80.15%, 16.9s
+16/36 random_missing_only moderate seed=20261124: 486,730 affected, K=5 B0=78.91% B3=79.41%, 14.0s
+17/36 random_missing_only moderate seed=20261125: 487,299 affected, K=5 B0=79.41% B3=79.69%, 12.9s
+18/36 random_missing_only moderate seed=20261126: 487,517 affected, K=5 B0=79.08% B3=79.50%, 12.7s
+19/36 continuous_outage_only moderate seed=20261124: 13,552 affected, K=5 B0=79.99% B3=80.16%, 11.0s
+20/36 continuous_outage_only moderate seed=20261125: 13,923 affected, K=5 B0=79.91% B3=80.17%, 6.3s
+21/36 continuous_outage_only moderate seed=20261126: 13,923 affected, K=5 B0=79.93% B3=80.31%, 5.9s
+22/36 mixed_corruption moderate seed=20261124: 1,162,748 affected, K=5 B0=78.73% B3=79.45%, 9.9s
+23/36 mixed_corruption moderate seed=20261125: 1,169,274 affected, K=5 B0=78.90% B3=79.58%, 16.1s
+24/36 mixed_corruption moderate seed=20261126: 1,166,820 affected, K=5 B0=79.51% B3=79.50%, 19.4s
+25/36 noise_only heavy seed=20261124: 1,499,404 affected, K=5 B0=79.98% B3=79.76%, 21.3s
+26/36 noise_only heavy seed=20261125: 1,498,215 affected, K=5 B0=80.11% B3=80.15%, 21.6s
+27/36 noise_only heavy seed=20261126: 1,494,079 affected, K=5 B0=79.44% B3=79.68%, 21.2s
+28/36 random_missing_only heavy seed=20261124: 923,440 affected, K=5 B0=78.50% B3=79.04%, 16.6s
+29/36 random_missing_only heavy seed=20261125: 923,836 affected, K=5 B0=78.35% B3=79.48%, 16.7s
+30/36 random_missing_only heavy seed=20261126: 927,233 affected, K=5 B0=78.84% B3=79.72%, 16.3s
+31/36 continuous_outage_only heavy seed=20261124: 28,216 affected, K=5 B0=79.97% B3=80.26%, 9.8s
+32/36 continuous_outage_only heavy seed=20261125: 27,179 affected, K=5 B0=79.70% B3=80.19%, 10.0s
+33/36 continuous_outage_only heavy seed=20261126: 27,154 affected, K=5 B0=80.04% B3=80.29%, 9.7s
+34/36 mixed_corruption heavy seed=20261124: 1,889,611 affected, K=5 B0=78.18% B3=78.94%, 26.9s
+35/36 mixed_corruption heavy seed=20261125: 1,891,913 affected, K=5 B0=78.08% B3=78.71%, 27.2s
+36/36 mixed_corruption heavy seed=20261126: 1,888,167 affected, K=5 B0=79.01% B3=79.09%, 25.5s
+Sensitivity collected 432 scenario/model/budget records in 574.1s.

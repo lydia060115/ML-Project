@@ -1,0 +1,48 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 186 Stepping 2, GenuineIntel",
+    "cpu_count": 16,
+    "python": "3.13.5",
+    "lightgbm": "4.7.0",
+    "pandas": "2.2.3",
+    "numpy": "2.1.3"
+  },
+  "threads": 4,
+  "view_rows": 2600831,
+  "sample_rows": 100000,
+  "sample_stride": 26,
+  "warmup_passes": 2,
+  "timed_passes": 3,
+  "statistic": "median of the timed passes",
+  "arms": [
+    {
+      "arm": "with",
+      "features": 7,
+      "passes_s": [
+        0.2241,
+        0.1943,
+        0.1926
+      ],
+      "median_s": 0.1943,
+      "rows_per_second": 514720,
+      "model_bytes": 849460,
+      "trees": 240
+    },
+    {
+      "arm": "without",
+      "features": 6,
+      "passes_s": [
+        0.1523,
+        0.1522,
+        0.1497
+      ],
+      "median_s": 0.1522,
+      "rows_per_second": 657185,
+      "model_bytes": 846578,
+      "trees": 240
+    }
+  ],
+  "with_minus_without_pct": 27.66,
+  "note": "features selected per pass; region_id passed as float codes, the same for both arms"
+}

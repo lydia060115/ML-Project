@@ -1,0 +1,54 @@
+{
+  "format": "top10_window_eta_v1",
+  "selected": "edge_blend",
+  "region_categories": [
+    0,
+    5,
+    6,
+    8,
+    12,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    28,
+    30,
+    31,
+    35,
+    36,
+    39,
+    42,
+    43,
+    47,
+    49,
+    53,
+    54,
+    56,
+    59,
+    61,
+    62,
+    67
+  ],
+  "components": [
+    {
+      "recipe": "edge_mean",
+      "file": "edge_mean.txt",
+      "sha256": "6ba04e5d3a038533ec1d841766e32a6fdefbcc038cad81774e3b7a5dd800f082"
+    },
+    {
+      "recipe": "edge_schedule_median",
+      "file": "edge_schedule_median.txt",
+      "sha256": "83a080b870273b0fd7ff95086a241f9404263b2375f33ae7ce94e0cdc7529691"
+    }
+  ],
+  "training_cutoff": "2022-08-20",
+  "selection_cutoff": "2022-09-25",
+  "score": "estimated_pickup_eta_minutes - remaining",
+  "eta_floor_minutes": 0,
+  "plan_sha256": "426e2e369715760339869fa54d95216581ac38ecf36eb4287fed726225b1f946",
+  "selection_sha256": "dd4c927863d7d7f4deb6b8d2c5714de5250d13826d56f2e7d5908f4661395b55"
+}

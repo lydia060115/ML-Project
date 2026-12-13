@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "matching_strategy_physical_pairs": 552,
+  "actions_candidates_and_actual_trajectories": true,
+  "timing_excluded": true,
+  "source_sha256": "a57f5cb60c2849302ef29dfa535e84dae4f269466b39117e7a26ae5ddf43a8ad"
+}

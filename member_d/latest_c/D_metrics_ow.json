@@ -1,0 +1,388 @@
+{
+  "meta": {
+    "protocol": "lade-p-sh-pickup-alert-v1",
+    "known_late_orders": 7218,
+    "trained_by": "C's topk_optimization recipe (fit_optimization.py, experiment_plan.json @ 4e84430)",
+    "note": "D's ablation on the order-weighted refit C ships; only courier_open_orders removed",
+    "params": {
+      "n_estimators": 240,
+      "learning_rate": 0.05,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "n_jobs": 4,
+      "random_state": 42,
+      "order_weighted": true
+    },
+    "split": "validation"
+  },
+  "with_workload": {
+    "features": [
+      "remaining",
+      "waiting",
+      "clock_sin",
+      "clock_cos",
+      "window_minutes",
+      "region_id",
+      "courier_open_orders"
+    ],
+    "results": {
+      "5": {
+        "alerts": 108658,
+        "known_alerts": 108098,
+        "identified_late": 5755,
+        "known_late_coverage": 0.7973122748683846,
+        "known_alert_precision": 0.05323872782105127,
+        "confirmed_hit_share_all_alerts": 0.05296434684974875,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "alerts": 172335,
+        "known_alerts": 171775,
+        "identified_late": 6866,
+        "known_late_coverage": 0.9512330285397617,
+        "known_alert_precision": 0.03997089215543589,
+        "confirmed_hit_share_all_alerts": 0.03984100734035454,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "alerts": 241914,
+        "known_alerts": 241354,
+        "identified_late": 7188,
+        "known_late_coverage": 0.9958437240232751,
+        "known_alert_precision": 0.02978197999618817,
+        "confirmed_hit_share_all_alerts": 0.02971303851782038,
+        "median_lead_minutes": 180.0
+      }
+    }
+  },
+  "without_workload": {
+    "features": [
+      "remaining",
+      "waiting",
+      "clock_sin",
+      "clock_cos",
+      "window_minutes",
+      "region_id"
+    ],
+    "results": {
+      "5": {
+        "alerts": 107579,
+        "known_alerts": 107019,
+        "identified_late": 5362,
+        "known_late_coverage": 0.742865059573289,
+        "known_alert_precision": 0.05010325269344696,
+        "confirmed_hit_share_all_alerts": 0.049842441368668604,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "alerts": 172633,
+        "known_alerts": 172073,
+        "identified_late": 6623,
+        "known_late_coverage": 0.9175671931282904,
+        "known_alert_precision": 0.03848947830281334,
+        "confirmed_hit_share_all_alerts": 0.038364623218040586,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "alerts": 244328,
+        "known_alerts": 243768,
+        "identified_late": 7139,
+        "known_late_coverage": 0.9890551399279579,
+        "known_alert_precision": 0.029286042466607595,
+        "confirmed_hit_share_all_alerts": 0.029218918830424673,
+        "median_lead_minutes": 150.0
+      }
+    }
+  },
+  "delta": {
+    "5": {
+      "coverage_pp": 5.44,
+      "hits": 393,
+      "alerts": -1079
+    },
+    "10": {
+      "coverage_pp": 3.37,
+      "hits": 243,
+      "alerts": 298
+    },
+    "20": {
+      "coverage_pp": 0.68,
+      "hits": 49,
+      "alerts": 2414
+    }
+  },
+  "workload": {
+    "definition": "region candidate volume in the order's first eligible half-hour",
+    "buckets": {
+      "10": [
+        {
+          "bucket": "1-20",
+          "rounds": 22917,
+          "known_late_orders": 431,
+          "with_workload_hits": 431,
+          "without_workload_hits": 431,
+          "with_workload_coverage": 1.0,
+          "without_workload_coverage": 1.0,
+          "delta_pp": 0.0
+        },
+        {
+          "bucket": "21-50",
+          "rounds": 12672,
+          "known_late_orders": 894,
+          "with_workload_hits": 894,
+          "without_workload_hits": 894,
+          "with_workload_coverage": 1.0,
+          "without_workload_coverage": 1.0,
+          "delta_pp": 0.0
+        },
+        {
+          "bucket": "51-100",
+          "rounds": 7939,
+          "known_late_orders": 2116,
+          "with_workload_hits": 2101,
+          "without_workload_hits": 2115,
+          "with_workload_coverage": 0.9929111531190926,
+          "without_workload_coverage": 0.9995274102079396,
+          "delta_pp": -0.66
+        },
+        {
+          "bucket": "101+",
+          "rounds": 7149,
+          "known_late_orders": 3777,
+          "with_workload_hits": 3440,
+          "without_workload_hits": 3183,
+          "with_workload_coverage": 0.910775747948107,
+          "without_workload_coverage": 0.8427323272438443,
+          "delta_pp": 6.8
+        }
+      ]
+    },
+    "note": "same attribution as the group cross table in latest_c/"
+  },
+  "weekly": {
+    "definition": "order attributed to the first eligible week; denominators sum to 7,218",
+    "validation_days": 36,
+    "buckets": {
+      "5": [
+        {
+          "week": "2022-08-20..2022-08-27",
+          "days": 7,
+          "known_late_orders": 1131,
+          "with_workload_hits": 959,
+          "without_workload_hits": 965,
+          "with_workload_coverage": 0.847922192749779,
+          "without_workload_coverage": 0.8532272325375774,
+          "delta_pp": -0.53
+        },
+        {
+          "week": "2022-08-27..2022-09-03",
+          "days": 7,
+          "known_late_orders": 1176,
+          "with_workload_hits": 969,
+          "without_workload_hits": 946,
+          "with_workload_coverage": 0.8239795918367347,
+          "without_workload_coverage": 0.8044217687074829,
+          "delta_pp": 1.96
+        },
+        {
+          "week": "2022-09-03..2022-09-10",
+          "days": 7,
+          "known_late_orders": 1527,
+          "with_workload_hits": 1238,
+          "without_workload_hits": 1113,
+          "with_workload_coverage": 0.8107400130975769,
+          "without_workload_coverage": 0.7288801571709234,
+          "delta_pp": 8.19
+        },
+        {
+          "week": "2022-09-10..2022-09-17",
+          "days": 7,
+          "known_late_orders": 1954,
+          "with_workload_hits": 1460,
+          "without_workload_hits": 1257,
+          "with_workload_coverage": 0.7471852610030706,
+          "without_workload_coverage": 0.6432958034800409,
+          "delta_pp": 10.39
+        },
+        {
+          "week": "2022-09-17..2022-09-24",
+          "days": 7,
+          "known_late_orders": 1172,
+          "with_workload_hits": 940,
+          "without_workload_hits": 913,
+          "with_workload_coverage": 0.8020477815699659,
+          "without_workload_coverage": 0.7790102389078498,
+          "delta_pp": 2.3
+        },
+        {
+          "week": "2022-09-24..2022-09-25",
+          "days": 1,
+          "known_late_orders": 258,
+          "with_workload_hits": 189,
+          "without_workload_hits": 168,
+          "with_workload_coverage": 0.7325581395348837,
+          "without_workload_coverage": 0.6511627906976745,
+          "delta_pp": 8.14
+        }
+      ],
+      "10": [
+        {
+          "week": "2022-08-20..2022-08-27",
+          "days": 7,
+          "known_late_orders": 1131,
+          "with_workload_hits": 1122,
+          "without_workload_hits": 1119,
+          "with_workload_coverage": 0.9920424403183024,
+          "without_workload_coverage": 0.9893899204244032,
+          "delta_pp": 0.27
+        },
+        {
+          "week": "2022-08-27..2022-09-03",
+          "days": 7,
+          "known_late_orders": 1176,
+          "with_workload_hits": 1143,
+          "without_workload_hits": 1126,
+          "with_workload_coverage": 0.9719387755102041,
+          "without_workload_coverage": 0.9574829931972789,
+          "delta_pp": 1.45
+        },
+        {
+          "week": "2022-09-03..2022-09-10",
+          "days": 7,
+          "known_late_orders": 1527,
+          "with_workload_hits": 1467,
+          "without_workload_hits": 1425,
+          "with_workload_coverage": 0.9607072691552063,
+          "without_workload_coverage": 0.9332023575638507,
+          "delta_pp": 2.75
+        },
+        {
+          "week": "2022-09-10..2022-09-17",
+          "days": 7,
+          "known_late_orders": 1954,
+          "with_workload_hits": 1785,
+          "without_workload_hits": 1658,
+          "with_workload_coverage": 0.913510747185261,
+          "without_workload_coverage": 0.8485158648925282,
+          "delta_pp": 6.5
+        },
+        {
+          "week": "2022-09-17..2022-09-24",
+          "days": 7,
+          "known_late_orders": 1172,
+          "with_workload_hits": 1113,
+          "without_workload_hits": 1076,
+          "with_workload_coverage": 0.9496587030716723,
+          "without_workload_coverage": 0.9180887372013652,
+          "delta_pp": 3.16
+        },
+        {
+          "week": "2022-09-24..2022-09-25",
+          "days": 1,
+          "known_late_orders": 258,
+          "with_workload_hits": 236,
+          "without_workload_hits": 219,
+          "with_workload_coverage": 0.9147286821705426,
+          "without_workload_coverage": 0.8488372093023255,
+          "delta_pp": 6.59
+        }
+      ],
+      "20": [
+        {
+          "week": "2022-08-20..2022-08-27",
+          "days": 7,
+          "known_late_orders": 1131,
+          "with_workload_hits": 1130,
+          "without_workload_hits": 1130,
+          "with_workload_coverage": 0.9991158267020336,
+          "without_workload_coverage": 0.9991158267020336,
+          "delta_pp": 0.0
+        },
+        {
+          "week": "2022-08-27..2022-09-03",
+          "days": 7,
+          "known_late_orders": 1176,
+          "with_workload_hits": 1173,
+          "without_workload_hits": 1175,
+          "with_workload_coverage": 0.9974489795918368,
+          "without_workload_coverage": 0.9991496598639455,
+          "delta_pp": -0.17
+        },
+        {
+          "week": "2022-09-03..2022-09-10",
+          "days": 7,
+          "known_late_orders": 1527,
+          "with_workload_hits": 1525,
+          "without_workload_hits": 1518,
+          "with_workload_coverage": 0.9986902423051736,
+          "without_workload_coverage": 0.9941060903732809,
+          "delta_pp": 0.46
+        },
+        {
+          "week": "2022-09-10..2022-09-17",
+          "days": 7,
+          "known_late_orders": 1954,
+          "with_workload_hits": 1934,
+          "without_workload_hits": 1892,
+          "with_workload_coverage": 0.9897645854657113,
+          "without_workload_coverage": 0.9682702149437052,
+          "delta_pp": 2.15
+        },
+        {
+          "week": "2022-09-17..2022-09-24",
+          "days": 7,
+          "known_late_orders": 1172,
+          "with_workload_hits": 1170,
+          "without_workload_hits": 1167,
+          "with_workload_coverage": 0.9982935153583617,
+          "without_workload_coverage": 0.9957337883959044,
+          "delta_pp": 0.26
+        },
+        {
+          "week": "2022-09-24..2022-09-25",
+          "days": 1,
+          "known_late_orders": 258,
+          "with_workload_hits": 256,
+          "without_workload_hits": 257,
+          "with_workload_coverage": 0.9922480620155039,
+          "without_workload_coverage": 0.9961240310077519,
+          "delta_pp": -0.39
+        }
+      ]
+    },
+    "two_week_windows": {
+      "10": [
+        {
+          "window": "2022-08-20..2022-09-02 (first two weeks)",
+          "days": 14,
+          "known_late_orders": 2307,
+          "with_workload_hits": 2265,
+          "without_workload_hits": 2245,
+          "with_workload_coverage": 0.9818,
+          "without_workload_coverage": 0.9731,
+          "delta_pp": 0.87
+        },
+        {
+          "window": "2022-09-03..2022-09-16 (middle two weeks)",
+          "days": 14,
+          "known_late_orders": 3481,
+          "with_workload_hits": 3252,
+          "without_workload_hits": 3083,
+          "with_workload_coverage": 0.9342,
+          "without_workload_coverage": 0.8857,
+          "delta_pp": 4.85
+        },
+        {
+          "window": "2022-09-17..2022-10-01 (closing eight days)",
+          "days": 8,
+          "known_late_orders": 1430,
+          "with_workload_hits": 1349,
+          "without_workload_hits": 1295,
+          "with_workload_coverage": 0.9434,
+          "without_workload_coverage": 0.9056,
+          "delta_pp": 3.78
+        }
+      ]
+    }
+  }
+}

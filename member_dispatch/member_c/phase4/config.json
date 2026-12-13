@@ -1,0 +1,28 @@
+{
+  "version": "phase4-refinement-v1",
+  "decision_interval": 10,
+  "hold_standard": 30,
+  "hold_short": 10,
+  "time_tolerance": 1e-07,
+  "joint_legacy_cap": 200,
+  "adaptive": {
+    "caps": [
+      50,
+      100,
+      200
+    ],
+    "margin_low": 10,
+    "margin_medium": 30,
+    "rule": "direct target Slack <=10:50, <=30:100, otherwise 200"
+  },
+  "risk_rule": "standard-only risk requires consecutive distinct ticks; either estimate after release is the observed anchor",
+  "bootstrap": {
+    "iterations": 2000,
+    "seed": 4204,
+    "unit": "instance",
+    "stratified_by_family": true
+  },
+  "h2_selection": "choose adaptive only if paired aggregate rescues at least exact, no distance/tardiness/depot deterioration, no safety violations and lower P95; otherwise choose exact",
+  "scope": "42 Development, 126 Development disruptions only for strategy runs",
+  "screening": "exact fixed candidate ordering and charged budget; adaptive cap changes search space"
+}

@@ -1,0 +1,21 @@
+{
+  "snapshots": 170,
+  "positive_candidate_snapshots": 123,
+  "feasible_candidate_snapshots": 13,
+  "charged_each_method": 50617,
+  "legacy_full_route_assessments": 50617,
+  "exact_full_route_assessments": 24,
+  "exact_screen_rejected": 50593,
+  "ordered_feasible_candidate_sets_and_deterministic_choice_match": true,
+  "same_snapshot_scan_seconds": {
+    "legacy": 1.9086751961149275,
+    "exact": 0.2878700001165271
+  },
+  "timing_notes": "Separate offline scan of the identical stored public states; method order alternated. Excludes parsing and scoring.",
+  "official_design_decision_seconds": {
+    "A|Basic C": 5.9105965085327625,
+    "A|C-H2": 11.199380799662322,
+    "B|Basic C": 5.128499290905893,
+    "B|C-H2": 9.431244799867272
+  }
+}

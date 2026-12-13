@@ -1,0 +1,7 @@
+Main results verified for 36 rows, 216 weekly rows, and 24 contrasts
+The repeated supplied scenario matches A's full main replay for all four models
+Sensitivity verified for 432 rows and 2592 weekly rows on shared scenario inputs
+Frozen model B2_c75 and both 2,568,244-row group score files verified
+All four existing B baseline artifacts match their original archive
+Verified 4 report figures
+Delivery verification passed

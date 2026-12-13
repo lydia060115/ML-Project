@@ -1,0 +1,254 @@
+{
+  "protocol": "D's single-column attribution, window 1, replayed on C's order-weighted recipe (c @ 4e84430)",
+  "split": "validation",
+  "window": {
+    "start_inclusive": "2022-07-16",
+    "end_exclusive": "2022-08-20"
+  },
+  "training_period": {
+    "start_inclusive": "2022-05-03",
+    "end_exclusive": "2022-07-16"
+  },
+  "candidates": 2237927,
+  "orders": 284225,
+  "known_late_orders": 4006,
+  "construction": "one telemetry column taken from the corrupted view, keys/remaining/clock/window/labels/row order from the clean view",
+  "views": {
+    "d_clean": {
+      "waiting": "clean",
+      "courier_open_orders": "clean"
+    },
+    "d_wait_corrupted": {
+      "waiting": "corrupted",
+      "courier_open_orders": "clean"
+    },
+    "d_orders_corrupted": {
+      "waiting": "clean",
+      "courier_open_orders": "corrupted"
+    },
+    "d_both_corrupted": {
+      "waiting": "corrupted",
+      "courier_open_orders": "corrupted"
+    }
+  },
+  "cells": {
+    "with_d_clean": {
+      "5": {
+        "coverage_pct": 87.1193,
+        "hits": 3490,
+        "alerts": 102148,
+        "median_lead_minutes": 120.0
+      },
+      "10": {
+        "coverage_pct": 97.7034,
+        "hits": 3914,
+        "alerts": 158646,
+        "median_lead_minutes": 150.0
+      },
+      "20": {
+        "coverage_pct": 99.9501,
+        "hits": 4004,
+        "alerts": 217484,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "without_d_clean": {
+      "5": {
+        "coverage_pct": 82.9256,
+        "hits": 3322,
+        "alerts": 101492,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "coverage_pct": 96.7549,
+        "hits": 3876,
+        "alerts": 159206,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "coverage_pct": 99.8752,
+        "hits": 4001,
+        "alerts": 219552,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "with_d_wait_corrupted": {
+      "5": {
+        "coverage_pct": 87.3689,
+        "hits": 3500,
+        "alerts": 102191,
+        "median_lead_minutes": 120.0
+      },
+      "10": {
+        "coverage_pct": 97.7034,
+        "hits": 3914,
+        "alerts": 158687,
+        "median_lead_minutes": 150.0
+      },
+      "20": {
+        "coverage_pct": 99.9501,
+        "hits": 4004,
+        "alerts": 217531,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "without_d_wait_corrupted": {
+      "5": {
+        "coverage_pct": 82.3764,
+        "hits": 3300,
+        "alerts": 101805,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "coverage_pct": 96.4803,
+        "hits": 3865,
+        "alerts": 159506,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "coverage_pct": 99.9251,
+        "hits": 4003,
+        "alerts": 219917,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "with_d_orders_corrupted": {
+      "5": {
+        "coverage_pct": 86.3954,
+        "hits": 3461,
+        "alerts": 102304,
+        "median_lead_minutes": 120.0
+      },
+      "10": {
+        "coverage_pct": 97.1792,
+        "hits": 3893,
+        "alerts": 158856,
+        "median_lead_minutes": 150.0
+      },
+      "20": {
+        "coverage_pct": 99.9251,
+        "hits": 4003,
+        "alerts": 217490,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "without_d_orders_corrupted": {
+      "5": {
+        "coverage_pct": 82.9256,
+        "hits": 3322,
+        "alerts": 101492,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "coverage_pct": 96.7549,
+        "hits": 3876,
+        "alerts": 159206,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "coverage_pct": 99.8752,
+        "hits": 4001,
+        "alerts": 219552,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "with_d_both_corrupted": {
+      "5": {
+        "coverage_pct": 86.1208,
+        "hits": 3450,
+        "alerts": 102384,
+        "median_lead_minutes": 120.0
+      },
+      "10": {
+        "coverage_pct": 97.1293,
+        "hits": 3891,
+        "alerts": 158896,
+        "median_lead_minutes": 150.0
+      },
+      "20": {
+        "coverage_pct": 99.9501,
+        "hits": 4004,
+        "alerts": 217533,
+        "median_lead_minutes": 180.0
+      }
+    },
+    "without_d_both_corrupted": {
+      "5": {
+        "coverage_pct": 82.3764,
+        "hits": 3300,
+        "alerts": 101805,
+        "median_lead_minutes": 90.0
+      },
+      "10": {
+        "coverage_pct": 96.4803,
+        "hits": 3865,
+        "alerts": 159506,
+        "median_lead_minutes": 120.0
+      },
+      "20": {
+        "coverage_pct": 99.9251,
+        "hits": 4003,
+        "alerts": 219917,
+        "median_lead_minutes": 180.0
+      }
+    }
+  },
+  "gaps": {
+    "d_clean": {
+      "with_coverage_pct": 97.7034,
+      "without_coverage_pct": 96.7549,
+      "coverage_gap_pp": 0.9485,
+      "net_hits": 38,
+      "k5_gap_pp": 4.1937,
+      "k20_gap_pp": 0.0749
+    },
+    "d_wait_corrupted": {
+      "with_coverage_pct": 97.7034,
+      "without_coverage_pct": 96.4803,
+      "coverage_gap_pp": 1.2231,
+      "net_hits": 49,
+      "k5_gap_pp": 4.9925,
+      "k20_gap_pp": 0.025
+    },
+    "d_orders_corrupted": {
+      "with_coverage_pct": 97.1792,
+      "without_coverage_pct": 96.7549,
+      "coverage_gap_pp": 0.4243,
+      "net_hits": 17,
+      "k5_gap_pp": 3.4698,
+      "k20_gap_pp": 0.0499
+    },
+    "d_both_corrupted": {
+      "with_coverage_pct": 97.1293,
+      "without_coverage_pct": 96.4803,
+      "coverage_gap_pp": 0.649,
+      "net_hits": 26,
+      "k5_gap_pp": 3.7444,
+      "k20_gap_pp": 0.025
+    }
+  },
+  "invariance": {
+    "without d_clean vs d_orders_corrupted": {
+      "rows": 2237927,
+      "max_abs_diff": 0.0,
+      "holds": true
+    },
+    "without d_wait_corrupted vs d_both_corrupted": {
+      "rows": 2237927,
+      "max_abs_diff": 0.0,
+      "holds": true
+    }
+  },
+  "bundle_audit": {
+    "missing_candidate_fields": 0,
+    "invalid_time_order": 0,
+    "rows_with_duplicate_order_id": 0,
+    "eligible_orders": 284225,
+    "eligible_late_orders": 4006,
+    "unknown_outcomes": 566,
+    "eligible_orders_accepted_before_start": 549,
+    "eligible_orders_without_pickup_observed_before_end": 573,
+    "region_rounds_with_candidates": 49736,
+    "candidate_rows": 2237927
+  }
+}

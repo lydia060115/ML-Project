@@ -1,0 +1,26 @@
+train: 5,453,640 unique aligned keys, 2,480,812 affected rows, 4,919 verified outages
+validation: 2,568,244 unique aligned keys, 1,162,748 affected rows, 1,821 verified outages
+Traceback (most recent call last):
+  File "<WORKSPACE>\B_robustness\data_audit.py", line 301, in <module>
+    main()
+    ~~~~^^
+  File "<WORKSPACE>\B_robustness\data_audit.py", line 291, in main
+    report["validation_outcomes"] = audit_outcomes(
+                                    ~~~~~~~~~~~~~~^
+        args.clean, args.corrupted, manifest["validation_outcomes_sha256"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        orders["validation"], benchmark["validation"],
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORKSPACE>\B_robustness\data_audit.py", line 235, in audit_outcomes
+    require(not outcomes.isna().any().any() and outcomes.order_id.is_unique, "Incomplete or duplicate outcomes")
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\data_audit.py", line 29, in require
+    raise ValueError(message)
+ValueError: Incomplete or duplicate outcomes
+Retry after verifying that the 560 unknown validation outcomes legitimately have null late status. The audit now requires a non-null late label exactly when label_known is true.
+train: 5,453,640 unique aligned keys, 2,480,812 affected rows, 4,919 verified outages
+validation: 2,568,244 unique aligned keys, 1,162,748 affected rows, 1,821 verified outages
+validation outcomes: 323,731 byte-identical orders, 7,218 known late, 560 unknown
+Data integrity audit passed. Wrote <WORKSPACE>\B_robustness\B_robustness_audit.json

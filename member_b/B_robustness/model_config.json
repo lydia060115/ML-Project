@@ -1,0 +1,82 @@
+{
+  "selected_model": "B2",
+  "selected_variant": "B2_c75",
+  "selected_B2_variant": "B2_c75",
+  "model_file": "B_robust_model.txt",
+  "model_sha256": "2a5ccbf3be8879e6d69b3d21de59d6dc9a71103ff99ed838df043218e82778bd",
+  "feature_order": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "region_categories": [
+    0,
+    5,
+    6,
+    8,
+    12,
+    15,
+    17,
+    19,
+    20,
+    21,
+    23,
+    24,
+    26,
+    28,
+    30,
+    31,
+    35,
+    36,
+    39,
+    42,
+    43,
+    47,
+    49,
+    53,
+    54,
+    56,
+    59,
+    61,
+    62,
+    67
+  ],
+  "base_features": [
+    "remaining",
+    "waiting",
+    "clock_sin",
+    "clock_cos",
+    "window_minutes",
+    "region_id",
+    "courier_open_orders"
+  ],
+  "candidate_key": [
+    "region_id",
+    "snapshot",
+    "order_id"
+  ],
+  "allowed_nan_features": [
+    "waiting",
+    "courier_open_orders"
+  ],
+  "unknown_region_policy": "Reject outside the frozen region categories",
+  "missing_strategy": "Native LightGBM NaN handling",
+  "missing_indicators": [],
+  "target": "pickup_eta_target",
+  "prediction_unit": "minutes",
+  "score_formula": "predicted_pickup_eta - remaining",
+  "fit_parameters": {
+    "n_estimators": 120,
+    "learning_rate": 0.08,
+    "num_leaves": 31,
+    "n_jobs": 4,
+    "random_state": 42,
+    "verbosity": -1
+  },
+  "corrupted_training_fraction": 0.75,
+  "formal_test_scored": false
+}

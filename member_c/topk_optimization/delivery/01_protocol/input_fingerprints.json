@@ -1,0 +1,167 @@
+{
+  "experiment_plan_sha256": "29c0f3eb1490bd02cc636bf54095da2454bf24635e4dd0f9e57f70b3c720178b",
+  "files": {
+    "raw_shanghai": {
+      "bytes": 98191560,
+      "sha256": "b2e52986c9e3f9c9b62bf966cfa54db2034337922a9b6baa2aede12a663179a2",
+      "base": "data_root",
+      "relative_path": "final project/final project/0000 (1).parquet"
+    },
+    "clean_train": {
+      "bytes": 40194579,
+      "sha256": "9c9575d8eb4c95316937534844de61e3f621a39b760aee898f68516927d8982f",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/outputs/pickup_benchmark/train_snapshots.parquet"
+    },
+    "clean_validation": {
+      "bytes": 15208857,
+      "sha256": "7b06ca4ad20338a80fb471280463eea3cce7a9604bacd0fed0ca131da2c70ed4",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/outputs/pickup_benchmark/validation_snapshots.parquet"
+    },
+    "clean_outcomes": {
+      "bytes": 2352403,
+      "sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/outputs/pickup_benchmark/validation_outcomes.parquet"
+    },
+    "clean_metadata": {
+      "bytes": 22315,
+      "sha256": "6bee6ecfde0f619815ae4779d738ed2e9aca8f4a1a8f971fabbecabce458ae77",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/outputs/pickup_benchmark/A_metrics.json"
+    },
+    "mixed_train": {
+      "bytes": 49771661,
+      "sha256": "5c7b6f43b4310042e47b52bab2eb74099ea1397e3d7a894abe45b3f43fbc360f",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/train_snapshots.parquet"
+    },
+    "mixed_validation": {
+      "bytes": 19658681,
+      "sha256": "6130c1eb8b2ed07b2414eaba8dbaf13fba12335f17e54020b6e599ea890068b4",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/validation_snapshots.parquet"
+    },
+    "mixed_outcomes": {
+      "bytes": 2352403,
+      "sha256": "02724b47d1234e21fc2e2e929e7375d89be360c32bd827e7308771ae6a0e2e1a",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/validation_outcomes.parquet"
+    },
+    "mixed_flags": {
+      "bytes": 8465369,
+      "sha256": "5c3bfafca1236b280ae2429e542b170e439cf8845f2507fcf0561f0d58144b2a",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/validation_corruption_flags.parquet"
+    },
+    "mixed_train_flags": {
+      "bytes": 18093906,
+      "sha256": "8b284a05c4b32fd88073823b4d48a58ad5ac38520259150c6985b0ccae2a9a63",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/train_corruption_flags.parquet"
+    },
+    "mixed_outage_windows": {
+      "bytes": 41278,
+      "sha256": "d2ee6f422154f655d2492c1e7980324161d097ec47d0455ba299cd35f4449b76",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/validation_outage_windows.parquet"
+    },
+    "corruption_manifest": {
+      "bytes": 3964,
+      "sha256": "ccae26522ff4c15e0779b75c90715eae0b932f5bc265a4be75c70a3935d6ed2e",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/corruption_manifest.json"
+    },
+    "corruption_generator": {
+      "bytes": 14080,
+      "sha256": "a5781f8cbe9c8ab18bf1dd6131518532fdf673858493e1d807fcf00e5030d1b9",
+      "base": "data_root",
+      "relative_path": "含噪音中断数据/pickup_corrupted_v1/make_corrupted_pickup_dataset.py"
+    },
+    "a_grader": {
+      "bytes": 13021,
+      "sha256": "1e476a8f82294b800dd3f5dc2aaea274e47cf98e11f004ce564c8333ec35e0fb",
+      "base": "data_root",
+      "relative_path": "DS4023_test_A/code/pickup_benchmark.py"
+    },
+    "a_helper": {
+      "bytes": 16329,
+      "sha256": "b1af0bfd343ab79663862b025dbd87f93b5897e3eff102e30867af8b071b0a72",
+      "base": "data_root",
+      "relative_path": "DS4023_test_A/code/pickup_pilot.py"
+    },
+    "a_validation_reference_grader": {
+      "bytes": 10679,
+      "sha256": "6c78fb1d1addd1985f80a18904e07252b7e9ceb266c3bf381d947433a2372b23",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/work/pickup_benchmark.py"
+    },
+    "a_validation_reference_helper": {
+      "bytes": 16329,
+      "sha256": "b1af0bfd343ab79663862b025dbd87f93b5897e3eff102e30867af8b071b0a72",
+      "base": "data_root",
+      "relative_path": "DS4023_A_validation_bundle/work/pickup_pilot.py"
+    },
+    "a_historical_archive": {
+      "bytes": 131546337,
+      "sha256": "c359f3dbfbce090bab431c05a0ff54f907bc2651d776e9ffcbbb87db0f1b3cbc",
+      "base": "data_root",
+      "relative_path": "DS4023_test_A.zip"
+    },
+    "original_model": {
+      "bytes": 844822,
+      "sha256": "e00984011bb483336777ef94110bbba2c8b5a16d67cfe90d84c85c1f00c7622e",
+      "base": "repository",
+      "relative_path": "member_c/results/C_model.txt"
+    },
+    "original_record": {
+      "bytes": 1962,
+      "sha256": "2f4ea09fe37298d3cfca578521ab959f20701f9fc1061c11e7bd6ea7f6420efb",
+      "base": "repository",
+      "relative_path": "member_c/results/C_training_record.json"
+    },
+    "enhanced_model": {
+      "bytes": 848219,
+      "sha256": "f27d4592a1f6e170cdd4e9edade2a881aa106879149bdd5159712dc508983f51",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Improved_C_model.txt"
+    },
+    "enhanced_record": {
+      "bytes": 1617,
+      "sha256": "2868b1774a6e8485284126914cb60b85af11a1cbe989abb13ff4776a1fe86c1d",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Improved_C_training_record.json"
+    },
+    "c_historical_comparison": {
+      "bytes": 11825,
+      "sha256": "720bc75e1f871e4d68bc47f49d5a10d7c4e7ddf97bced75021639f5dc8ceecc3",
+      "base": "repository",
+      "relative_path": "member_c/robustness/enhanced_test_results/Enhanced_C_test_comparison.json"
+    },
+    "original_scores": {
+      "bytes": 21330353,
+      "sha256": "d6b482c0e8b1c73ff97d368cbe638464b87f0459a56fd1c823ee4cab96140311",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Original_C_corrupted_scores.parquet"
+    },
+    "original_metrics": {
+      "bytes": 10117,
+      "sha256": "ae7d6ea85af6abcf453c690c48a7a51089abcc0dfa9121f8eb2cb1f0b012ac38",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Original_C_corrupted_metrics.json"
+    },
+    "enhanced_scores": {
+      "bytes": 21834511,
+      "sha256": "3bb633c38197b7e2bcbd93a558f1da6fcdefd6544fb2bc69d3aed7e8cdbb04fb",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Improved_C_corrupted_scores.parquet"
+    },
+    "enhanced_metrics": {
+      "bytes": 10133,
+      "sha256": "5befe5a53c3fe26a173e343cd6f5fd850d14b129229d150cdf5d4a3f5ad8e8ef",
+      "base": "repository",
+      "relative_path": "member_c/robustness/Improved_C_corrupted_metrics.json"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+2026-11-24 16:16:17,170 INFO Checked validation inputs (2,568,244 rows per view)
+2026-11-24 16:16:18,396 INFO Phase 1: replay the unchanged B0 LightGBM model
+2026-11-24 16:16:25,648 INFO B0 clean     coverages K5/K10/K20: 80.0222%/95.5389%/99.7368% in 7.2s
+2026-11-24 16:16:36,433 INFO B0 corrupted coverages K5/K10/K20: 78.7337%/94.8878%/99.6952% in 10.8s
+2026-11-24 16:16:36,673 INFO Verified saved B0 scores and all published A replay metrics: {'candidate_scores_compared': 2568244, 'bit_exact_scores': True, 'max_score_absolute_difference': 0.0, 'allowed_absolute_tolerance': 1e-09, 'all_group_ranking_and_weekly_metrics_exact': True, 'original_model_sha256': '4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796', 'original_scores_sha256': '6a47b5cdce75b466c3b1ac9cbaf2c2e192067642c521acb9de7af35105110be3'}
+2026-11-24 16:16:36,684 INFO Phases 2 and 3: train same-budget feature corruption controls and run A replay
+2026-11-24 16:16:44,144 INFO Checked train inputs (5,453,640 rows per view)
+2026-11-24 16:16:44,706 INFO Fitting B1 (5,453,640 rows, 5,453,640 corrupted-view rows, indicators=False)
+2026-11-24 16:16:45,051 ERROR Experiment failed
+Traceback (most recent call last):
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 311, in main
+    run(args.smoke, args.raw_data)
+    ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 258, in run
+    booster, attempt = train_candidate(name, fraction, mask, train, categories, models_dir)
+                       ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\B_robustness\run_experiments.py", line 149, in train_candidate
+    booster = fit_model(train["clean"], train["corrupted"], categories, corrupt_mask=mask, indicators=indicators)
+  File "<WORKSPACE>\B_robustness\models.py", line 86, in fit_model
+    return lgb.LGBMRegressor(**PARAMETERS).fit(features, clean[TARGET]).booster_
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\.robustness_env\lightgbm\sklearn.py", line 1398, in fit
+    super().fit(
+    ~~~~~~~~~~~^
+        X,
+        ^^
+    ...<11 lines>...
+        init_model=init_model,
+        ^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORKSPACE>\.robustness_env\lightgbm\sklearn.py", line 1049, in fit
+    self._Booster = train(
+                    ~~~~~^
+        params=params,
+        ^^^^^^^^^^^^^^
+    ...<6 lines>...
+        callbacks=callbacks,
+        ^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORKSPACE>\.robustness_env\lightgbm\engine.py", line 297, in train
+    booster = Booster(params=params, train_set=train_set)
+  File "<WORKSPACE>\.robustness_env\lightgbm\basic.py", line 3656, in __init__
+    train_set.construct()
+    ~~~~~~~~~~~~~~~~~~~^^
+  File "<WORKSPACE>\.robustness_env\lightgbm\basic.py", line 2590, in construct
+    self._lazy_init(
+    ~~~~~~~~~~~~~~~^
+        data=self.data,
+        ^^^^^^^^^^^^^^^
+    ...<9 lines>...
+        position=self.position,
+        ^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORKSPACE>\.robustness_env\lightgbm\basic.py", line 2123, in _lazy_init
+    data, feature_name, categorical_feature, self.pandas_categorical = _data_from_pandas(
+                                                                       ~~~~~~~~~~~~~~~~~^
+        data=data,
+        ^^^^^^^^^^
+    ...<2 lines>...
+        pandas_categorical=self.pandas_categorical,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "<WORKSPACE>\.robustness_env\lightgbm\basic.py", line 868, in _data_from_pandas
+    _pandas_to_numpy(data, target_dtype=target_dtype),
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<WORKSPACE>\.robustness_env\lightgbm\basic.py", line 817, in _pandas_to_numpy
+    return data.to_numpy(dtype=target_dtype, copy=False)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<USER_HOME>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py", line 2081, in to_numpy
+    result = self._mgr.as_array(dtype=dtype, copy=copy, na_value=na_value)
+  File "<USER_HOME>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\internals\managers.py", line 1885, in as_array
+    arr = self._interleave(dtype=dtype, na_value=na_value)
+  File "<USER_HOME>\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\internals\managers.py", line 1918, in _interleave
+    result = np.empty(self.shape, dtype=dtype)
+numpy._core._exceptions._ArrayMemoryError: Unable to allocate 291. MiB for an array with shape (7, 5453640) and data type float64
+Retry after Windows allocation failure. Release validation objects before training and use one audited column-major float64 matrix with equivalent category codes.
+2026-11-24 16:18:39,573 INFO Checked validation inputs (2,568,244 rows per view)
+2026-11-24 16:18:40,773 INFO Phase 1: replay the unchanged B0 LightGBM model
+2026-11-24 16:18:49,199 INFO B0 clean     coverages K5/K10/K20: 80.0222%/95.5389%/99.7368% in 8.4s
+2026-11-24 16:18:59,417 INFO B0 corrupted coverages K5/K10/K20: 78.7337%/94.8878%/99.6952% in 10.2s
+2026-11-24 16:18:59,593 INFO Verified saved B0 scores and all published A replay metrics: {'candidate_scores_compared': 2568244, 'bit_exact_scores': True, 'max_score_absolute_difference': 0.0, 'allowed_absolute_tolerance': 1e-09, 'all_group_ranking_and_weekly_metrics_exact': True, 'original_model_sha256': '4931d994595f9fa71b7b60b0d2891cf31b61b0474a302296e62cd7af74191796', 'original_scores_sha256': '6a47b5cdce75b466c3b1ac9cbaf2c2e192067642c521acb9de7af35105110be3'}
+2026-11-24 16:18:59,680 INFO Phases 2 and 3: train same-budget feature corruption controls and run A replay
+2026-11-24 16:19:00,855 INFO Loaded audited aligned training views (5,453,640 candidates, 7 matrix columns)
+2026-11-24 16:19:01,230 INFO Fitting B1 (5,453,640 rows, 5,453,640 corrupted-view rows, indicators=False)
+2026-11-24 16:19:12,437 INFO B1 fit and saved in 11.2s
+2026-11-24 16:19:12,466 INFO Fitting B2_c25 (5,453,640 rows, 1,363,410 corrupted-view rows, indicators=False)
+2026-11-24 16:19:23,613 INFO B2_c25 fit and saved in 11.1s
+2026-11-24 16:19:23,649 INFO Fitting B2_c50 (5,453,640 rows, 2,726,820 corrupted-view rows, indicators=False)
+2026-11-24 16:19:35,384 INFO B2_c50 fit and saved in 11.7s
+2026-11-24 16:19:35,427 INFO Fitting B2_c75 (5,453,640 rows, 4,090,230 corrupted-view rows, indicators=False)
+2026-11-24 16:19:46,888 INFO B2_c75 fit and saved in 11.5s
+2026-11-24 16:19:48,625 INFO Checked validation inputs (2,568,244 rows per view)
+2026-11-24 16:20:01,125 INFO B1 clean     coverages K5/K10/K20: 79.9113%/95.6082%/99.7506% in 10.4s
+2026-11-24 16:20:11,681 INFO B1 corrupted coverages K5/K10/K20: 79.2048%/95.4558%/99.7229% in 10.6s
+2026-11-24 16:20:22,784 INFO B2_c25 clean     coverages K5/K10/K20: 80.0914%/95.6636%/99.7645% in 11.1s
+2026-11-24 16:20:33,334 INFO B2_c25 corrupted coverages K5/K10/K20: 79.3433%/95.3450%/99.7506% in 10.5s
+2026-11-24 16:20:44,083 INFO B2_c50 clean     coverages K5/K10/K20: 79.9667%/95.6221%/99.7368% in 10.7s
+2026-11-24 16:20:56,326 INFO B2_c50 corrupted coverages K5/K10/K20: 79.5373%/95.2896%/99.7368% in 12.2s
+2026-11-24 16:21:11,934 INFO B2_c75 clean     coverages K5/K10/K20: 80.2854%/95.6082%/99.7368% in 15.6s
+2026-11-24 16:21:27,379 INFO B2_c75 corrupted coverages K5/K10/K20: 79.4541%/95.5389%/99.7368% in 15.4s
+2026-11-24 16:21:29,288 INFO Loaded audited aligned training views (5,453,640 candidates, 10 matrix columns)
+2026-11-24 16:21:29,299 INFO Fitting B3 (5,453,640 rows, 4,090,230 corrupted-view rows, indicators=True)
+2026-11-24 16:21:45,240 INFO B3 fit and saved in 15.9s
+2026-11-24 16:21:47,757 INFO Checked validation inputs (2,568,244 rows per view)
+2026-11-24 16:22:05,212 INFO B3 clean     coverages K5/K10/K20: 80.2854%/95.6082%/99.7368% in 14.4s
+2026-11-24 16:22:20,656 INFO B3 corrupted coverages K5/K10/K20: 79.4541%/95.5389%/99.7368% in 15.4s
+2026-11-24 16:22:20,670 INFO Selection: B2=B2_c75. Deployment candidate B2 (B2_c75)
+2026-11-24 16:22:33,044 INFO Saved frozen scores, full comparisons, weekly results, and controlled ablations
